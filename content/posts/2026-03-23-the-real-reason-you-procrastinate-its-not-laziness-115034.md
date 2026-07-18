@@ -8,7 +8,7 @@ tags:
   - "alchemy"
   - "consciousness"
   - "transformation"
-description: "The real reason you procrastinate (it's not laziness) — mental alchemy and perception architecture by Elle Vida. Perception precedes reality."
+description: "Procrastination isn't about laziness—it's a coping mechanism for anxiety and fear. Learn the science behind why you avoid tasks and evidence-based strategies to overcome it for good."
 cover:
   image: "/generic-post-images/mystical-mystical_alchemist_standing_in_a_warm_g_2_04cc1f02_1013.jpg"
   alt: "The real reason you procrastinate (it's not laziness)"

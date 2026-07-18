@@ -8,7 +8,7 @@ tags:
   - "consciousness"
   - "inner work"
   - "spiritual technology"
-description: "The 369 Method: Tesla's Manifestation Secret. Perception is Creation — Elle Vida on perceptive authorship, not manifestation. Sparklebox philosophy essay."
+description: "Discover the 369 method based on Nikola Tesla's numerology principles. Learn how this manifestation technique uses repetition to focus your intentions and attract goals."
 cover:
   image: "/generic-post-images/leonardo-32.jpg"
   alt: "The 369 Method: Tesla's Manifestation Secret"

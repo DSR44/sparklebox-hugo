@@ -62,6 +62,15 @@ What would you do tomorrow if you trusted that your body isn't sabotaging you—
 The answer isn't to know more. The answer is to love yourself while you know, and to let that love be what finally moves your feet.
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "Why do I procrastinate even when I know what to do?"
+    a: "Procrastination often stems from a gap between your conscious knowledge and your subconscious perception. Your mind may perceive the task as threatening to your identity or comfort, creating resistance despite logical understanding."
+  - q: "How does perception architecture affect my ability to take action?"
+    a: "Perception architecture is the mental framework through which you interpret tasks and challenges. If this framework is built on fear or past failure, it can override your logical knowledge and prevent action."
+  - q: "Can changing my perception really help me stop overthinking and start doing?"
+    a: "Yes, mental alchemy involves consciously reshaping your perception of a task from a threat to an opportunity. This shift can dissolve the internal resistance that causes overthinking and inaction."
+  - q: "Why does knowing the right steps not guarantee I will follow through?"
+    a: "Knowledge operates on a logical level, while action is driven by emotion and perception. If your subconscious perceives the steps as misaligned with your core beliefs or safety, it will create barriers to follow-through."
 
 ---
 

@@ -82,6 +82,15 @@ And if you sense, beneath the static, a small anticipation humming—something g
 Let it remain half-sentence, half-bloom, a frequency you have only just begun to hear.  
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How does clarity differ from a mindset?"
+    a: "Clarity is described as a frequency band rather than a static mindset, meaning it's a measurable state of cognitive alignment you can tune into. A mindset is a fixed belief system, while a frequency is a dynamic, adjustable state of being."
+  - q: "Why do most people operate on the wrong frequency for clarity?"
+    a: "Most people are tuned to frequencies of distraction, overthinking, or external noise, which drown out the signal of true clarity. This misalignment often comes from habitual thought patterns and environmental clutter."
+  - q: "Can you actively tune into a clarity frequency?"
+    a: "Yes, the article suggests you can upgrade your cognitive frequency through specific practices that quiet mental noise and align your attention. It's about shifting your state, not just changing your thoughts."
+  - q: "What are signs that you're on the wrong frequency band?"
+    a: "Signs include chronic indecision, mental fog, feeling overwhelmed by choices, and a sense of being disconnected from your intuition. These indicate your cognitive 'receiver' is picking up static instead of clear signals."
 
 ---
 

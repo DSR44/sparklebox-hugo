@@ -19,6 +19,16 @@ keywords:
   - "perception"
   - "healing"
   - "body wisdom"
+faqs:
+  - q: "Why do I still feel pain after doing everything right?"
+    a: "Pain often persists because our perception architecture—how we interpret events—can override even the most correct actions. Mental alchemy teaches us to transform these perceptions to align with our desired reality."
+  - q: "How can changing my perception reduce emotional pain?"
+    a: "By consciously reshaping how you frame experiences, you alter the emotional response they trigger. This mental shift can dissolve lingering hurt, even when circumstances haven't changed."
+  - q: "Is it possible to heal even if I followed all the steps correctly?"
+    a: "Yes, healing isn't just about external actions; it's about internal recalibration. When you adjust your perception, you create space for pain to release, regardless of past efforts."
+  - q: "Why does doing everything right not guarantee I won't get hurt?"
+    a: "Because reality is shaped by perception, not just actions. If your inner narrative remains wounded, pain can persist—true change requires reprogramming how you see and process events."
+
 ---
 They say time heals, but time doesn't touch the wound. It just teaches the pain to speak more quietly.
 

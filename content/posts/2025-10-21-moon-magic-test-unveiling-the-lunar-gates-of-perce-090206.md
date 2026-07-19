@@ -36,6 +36,15 @@ The moon's magic is not something that can be learned through books or taught in
 As we conclude our journey into the moon's mystical realm, we are left with a sense of awe and wonder at the magic that lies just beyond our doorstep. The moon's gates of perception have been opened, revealing a world of mystery and enchantment that awaits our exploration. As we return to our daily lives, we carry with us the memory of this journey, a memory that will guide us as we navigate the twists and turns of our own inner lives. The moon's magic will continue to whisper in our ears, reminding us of the wisdom that lies within, a wisdom that will illuminate our path and guide us home to the deepest recesses of our own hearts.
 
 In the end, the moon's magic is not something that we can possess or own. It is a gift that is offered to us, a gift that we must receive with an open heart and mind. As we accept this gift, we are called to surrender our attachment to the familiar and embark on a journey into the unknown. The moon's magic will be our guide, illuminating the path ahead and revealing the secrets that lie within. And as we walk this path, we will come to realize that the moon's magic is not just a external force, but an internal one, a spark that lies within our own hearts, waiting to be fanned into a flame.
+faqs:
+  - q: "How does the Moon Magic Test work?"
+    a: "The Moon Magic Test is a mental alchemy exercise designed by Elle Vida to help you explore and restructure your perception architecture. It guides you through identifying your personal 'Lunar Gates'—the subconscious filters through which you interpret reality."
+  - q: "Who is Elle Vida and what is her approach to perception?"
+    a: "Elle Vida is a practitioner and writer focused on mental alchemy and perception architecture. Her work centers on the principle that 'perception precedes reality,' using frameworks like the Lunar Gates to help individuals consciously reshape their inner experience."
+  - q: "Can you explain the concept of 'Lunar Gates of Perception'?"
+    a: "The 'Lunar Gates of Perception' are metaphorical gateways representing the subconscious filters and biases that shape how we experience the world. The test helps you identify which gates are most active in your psyche, allowing for greater self-awareness and intentional change."
+  - q: "Where can I take the Moon Magic Test online?"
+    a: "The Moon Magic Test is presented as an interactive blog post on Sparklebox, authored by Elle Vida. You can engage with the test directly within the article to begin your exploration of perception architecture."
 
 ---
 

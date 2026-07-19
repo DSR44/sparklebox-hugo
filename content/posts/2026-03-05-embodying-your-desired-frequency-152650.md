@@ -48,6 +48,15 @@ Perception is not a mirror of the world. It is the doorway through which the wor
 You don't need to become someone else. You don't need to fix yourself. You only need to notice: What am I repeatedly perceiving myself to be? That question alone can open a door. And once curiosity returns, reality is already shifting.
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How can I start embodying my desired frequency?"
+    a: "Begin by understanding the cognitive frequency bands discussed in The Frequency Upgrade series. The $19 Frequency Field Test workbook provides a structured method to identify and practice shifting your mental and energetic state."
+  - q: "Why is working on cognitive frequency important for personal growth?"
+    a: "Adjusting your cognitive frequency is about changing the baseline operating state of your mind and emotions, which directly influences your perception, actions, and results. It's a foundational step toward consistent change."
+  - q: "How does Elle Vida's Frequency Field Test workbook help?"
+    a: "The workbook offers a practical, step-by-step assessment and practice regimen to help you identify your current frequency and use exercises to embody a new, desired one. It's designed to make the concepts from the blog series actionable."
+  - q: "Can changing my frequency really impact my daily life?"
+    a: "Yes, your cognitive frequency acts as a filter for your reality, affecting your mood, focus, and opportunities. Actively working to embody a higher frequency can lead to noticeable shifts in how you experience and engage with your daily life."
 
 ---
 

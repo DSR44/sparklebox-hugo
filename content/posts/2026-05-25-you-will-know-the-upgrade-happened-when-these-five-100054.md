@@ -58,6 +58,16 @@ The question isn't whether these changes will come. They're already arriving, mo
 Or will you keep testing the water instead of swimming?
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How can I tell if my cognitive frequency has been upgraded?"
+    a: "You'll notice subtle shifts in your daily experience, such as increased mental clarity, a stronger sense of intuition, and a natural pull towards higher-vibration activities and people."
+  - q: "What are the signs of a frequency upgrade according to Elle Vida?"
+    a: "Elle Vida identifies five quiet changes, including shifts in your perception of time, a deeper connection to your inner voice, and a noticeable reduction in reactive emotional patterns."
+  - q: "Why do frequency upgrades feel like quiet changes instead of big events?"
+    a: "Because true upgrades often integrate gradually into your baseline consciousness, making the new state feel normal and sustainable rather than like a fleeting high."
+  - q: "Can you experience a frequency upgrade without realizing it?"
+    a: "Yes, it's common to only recognize the upgrade in hindsight, when you reflect on how differently you now respond to situations that once triggered stress or confusion."
+
 ---
 **⚡ The Frequency Protocol is opening.**
 

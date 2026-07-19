@@ -42,6 +42,16 @@ One of the coolest things about sacred geometry is the way it shows up in the hu
 I was talking to a friend the other day, and she mentioned that she's been feeling really disconnected from the universe lately. Like, she feels like she's just going through the motions, and she's not really feeling that sense of wonder and awe that she used to feel. And I'm like, yeah, I know what you mean. We all go through periods like that, where we feel like we're just sleepwalking through life. But the thing is, the universe is always speaking to us – we just need to learn how to listen. And sometimes, that means slowing down, taking a step back, and looking for the patterns and codes that are hidden in plain sight.
 
 At the end of the day, sacred geometry is all about connection – connection to the universe, connection to ourselves, connection to each other. It's like we're all just threads in this vast, cosmic tapestry, and we need to learn how to weave our threads together in a way that creates a beautiful, harmonious pattern. And yeah, it's not always easy – but it's worth it, because when we do, we'll be able to see the universe in a whole new light. We'll be able to see the hidden codes and patterns that govern its behavior, and we'll be able to live in harmony with the natural world. And that's a pretty amazing feeling, if you ask me.
+faqs:
+  - q: "How does sacred geometry relate to mental alchemy?"
+    a: "Sacred geometry provides the symbolic framework and patterns that mental alchemy uses to transform perception and consciousness. By understanding these universal codes, you can reprogram your mind's architecture to perceive reality differently."
+  - q: "Can sacred geometry actually change how I see the world?"
+    a: "Yes, studying sacred geometry helps you recognize the underlying patterns in nature and reality, which shifts your perception at a fundamental level. As Elle Vida explains, perception precedes reality—changing how you see changes what you experience."
+  - q: "Why is sacred geometry called the hidden code of the universe?"
+    a: "Sacred geometry reveals the mathematical and proportional patterns that underlie all natural forms, from galaxies to DNA. These recurring ratios and shapes suggest an intelligent design or universal blueprint that connects everything in existence."
+  - q: "How do I start applying sacred geometry principles in daily life?"
+    a: "Begin by observing geometric patterns in nature—spirals, fractals, and symmetries—and meditating on shapes like the Flower of Life or Metatron's Cube. This practice builds perceptual awareness, helping you align your inner world with universal harmony."
+
 ---
 ✨ **Elle Vida | Sparklebox**
 

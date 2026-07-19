@@ -15,6 +15,16 @@ cover:
   alt: "I built a system that turns the frequency upgrade from a feeling into a permanent recalibration"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false
+faqs:
+  - q: "How does my perception affect the reality around me?"
+    a: "Your perception acts as a resonant frequency that shapes how reality responds to you, essentially setting the terms of your interaction with it."
+  - q: "How is this permanent recalibration different from just meditating more?"
+    a: "Unlike adding temporary practices, this system rewrites the underlying baseline frequency, so your default state changes without constant effort."
+  - q: "Why do most attempts to raise my vibration fail?"
+    a: "They fail because they treat frequency as a feeling to be chased rather than a foundational state to be recalibrated, leading to temporary shifts at best."
+  - q: "How can I tell if my frequency upgrade has become permanent?"
+    a: "You'll notice a consistent, effortless resonance with desired realities, not just in moments of practice but as your automatic way of being."
+
 ---
 
 Perception isn't just how you see reality—it's how reality sees you back.

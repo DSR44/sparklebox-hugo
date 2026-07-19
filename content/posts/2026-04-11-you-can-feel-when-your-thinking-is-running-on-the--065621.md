@@ -21,6 +21,16 @@ keywords:
   - "perception"
   - "cognitive upgrade"
   - "theta state"
+faqs:
+  - q: "How can you recognize when your thought patterns are off track?"
+    a: "You often feel a persistent, low-grade sense of internal friction or mental fog, like your thoughts are working against you rather than for you. This feeling signals your cognitive 'channel' isn't aligned with the task or situation."
+  - q: "Are there simple ways to identify your own unhelpful thinking loops?"
+    a: "Yes, pay attention to repetitive worries, instant negative predictions, or the feeling of being mentally stuck. Keeping a brief thought journal for a week can make these automatic patterns very clear."
+  - q: "What's a first step to shift your mental frequency when you notice it?"
+    a: "A powerful first step is to simply name the pattern you're in, such as 'I'm in worry mode' or 'This is catastrophizing.' The act of labeling creates a bit of space between you and the thought, giving you a choice."
+  - q: "Can changing your thinking channel improve daily frustration?"
+    a: "Absolutely. Shifting to a more useful channel, like from judgment to curiosity or from problem-obsession to solution-focus, directly reduces mental frustration and helps you engage with situations more effectively."
+
 ---
 
 For years I treated thoughts like the enemy. Swap the negative ones for positive ones and everything would finally click. I spent years treating my mind like a bad radio station — scanning for a clearer signal, frustrated when the static kept creeping back in.

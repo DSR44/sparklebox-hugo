@@ -59,6 +59,15 @@ As we close this journey together, I invite you to take one final step. To commi
 And so, my friend, I leave you with this: may you walk in the light of your own inner wisdom, may you embody the power of your own energy, and may you live a life of ease, flow, and receptivity. May you remember that you are not broken, but simply overstimulated. And may you always trust in the journey, with all its mysteries, wonders, and surprises. 🌙
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How can I reclaim my energy when I feel spiritually exhausted?"
+    a: "Start by shifting your perception from depletion to possibility—recognizing that your energy is not lost but misdirected. Practices like mindful breathing, gentle movement, and setting intentional boundaries help redirect your focus toward ease and renewal."
+  - q: "What does 'perception is creation' mean in the context of energy work?"
+    a: "It means your beliefs and focus actively shape your energetic reality—viewing yourself as exhausted reinforces that state, while perceiving yourself as capable of ease invites it. By consciously choosing empowering thoughts, you begin to create a more vibrant, aligned experience."
+  - q: "Can spiritual practices really help with physical fatigue and burnout?"
+    a: "Yes, when integrated mindfully—spiritual tools like meditation, energy healing, or journaling address the root causes of fatigue, such as stress or misalignment, rather than just symptoms. They support holistic recovery by reconnecting you with your body's innate wisdom and resilience."
+  - q: "How do I start embodying ease instead of just talking about it?"
+    a: "Begin with small, consistent actions like pausing to breathe deeply, honoring your body's signals, and releasing the need to overperform. Embodying ease means practicing self-compassion daily and allowing rest without guilt, gradually shifting from struggle to flow."
 
 ---
 

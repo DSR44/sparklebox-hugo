@@ -15,6 +15,16 @@ cover:
   alt: "After the frequency upgrade: what reality looks like when your perception has been mathematically recalibrated"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false
+faqs:
+  - q: "How does a frequency upgrade change the way you experience daily life?"
+    a: "After a frequency upgrade, ordinary situations may feel richer and more synchronized, with an increased awareness of patterns and connections you previously overlooked."
+  - q: "Can a mathematical recalibration of perception make reality feel different?"
+    a: "Yes, it can alter your subjective experience, making events and interactions seem to align more frequently, as if operating within a new set of underlying rules."
+  - q: "How do you know if your perception has been mathematically recalibrated?"
+    a: "You might notice recurring synchronicities, a heightened sense of intuition, or a feeling that your internal state more directly influences external outcomes."
+  - q: "What should you expect after undergoing a frequency upgrade?"
+    a: "Expect a period of adjustment as your old reference points dissolve, often followed by a deeper clarity and a sense of navigating reality with greater coherence."
+
 ---
 
 For years I believed the world was broken. Not metaphorically — literally cracked. Like the sky was a screen and somewhere along the way, the signal had been dropped. I spent years looking for the right channel. Therapy, routines, manifesting, detoxing, boundary-setting. I did the work. I said the affirmations. I visualised. I felt it real. And still, the same Tuesday kept happening.

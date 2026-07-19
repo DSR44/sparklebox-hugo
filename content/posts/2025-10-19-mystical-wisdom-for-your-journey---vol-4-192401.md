@@ -38,6 +38,16 @@ One practical way to cultivate this sense of inner beauty is through the practic
 As I sit in stillness, surrounded by the whispers of ancient wisdom, I'm reminded that beauty is not just a physical quality, but a **mirror** that reflects the depths of our own souls. It's a reminder that we have the power to *transmute* our own lead, to *become* the radiant light of our true essence — and to embody the beauty that's been within us all along.
 
 In the words of the Egyptian mystics, "The body is a temple, a sacred vessel for the soul." May we honor this wisdom, and cultivate the beauty that's within us — may we *feel* our own depths, and emerge transformed, like the phoenix from the ashes. For in the end, it's not just about physical beauty, but about the *transmute* of the soul — the alchemical process of transforming our deepest fears and doubts into the radiant light of our true essence.
+faqs:
+  - q: "How does Elle Vida's concept of perceptive authorship differ from manifestation?"
+    a: "Elle Vida argues that perceptive authorship is about actively shaping your reality through conscious perception and interpretation, rather than passively attracting outcomes. It's a creative, engaged process of meaning-making, not a wishful one."
+  - q: "Can you explain the Sparklebox philosophy essay on perception as creation?"
+    a: "The essay explores the idea that our perception is not a passive reception of reality but an active, creative force that shapes our experience. It suggests we are authors of our reality through how we choose to perceive and frame the world."
+  - q: "Where can I find the previous volumes of Mystical Wisdom for Your Journey?"
+    a: "Volumes 1 through 3 are available on the Sparklebox blog. You can navigate to them using the blog's archive or search function on the Sparklebox website."
+  - q: "Who is Elle Vida and what is her main philosophical idea?"
+    a: "Elle Vida is a contributor to Sparklebox whose work focuses on consciousness and reality creation. Her central idea is 'perceptive authorship,' which posits that we create our lived experience through the active lens of our perception."
+
 ---
 ✨ **Elle Vida | Sparklebox**
 

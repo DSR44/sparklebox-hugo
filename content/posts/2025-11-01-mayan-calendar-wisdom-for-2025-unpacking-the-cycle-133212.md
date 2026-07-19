@@ -44,6 +44,15 @@ The thing about non-duality is that it's not just a philosophical concept; it's 
 So, what's the takeaway from all this? The Mayan calendar wisdom is not just about predicting the future; it's about understanding the underlying patterns and cycles that govern our lives. In 2025, we have a unique opportunity to tap into the blue storm energy and ride the waves of transformation. We just need to stay open, flexible, and attuned to the intrinsic time that's guiding us toward our deepest desires and passions.
 
 And yeah, it's not going to be easy. There will be challenges and uncertainties, as the old systems and structures begin to crumble. But we should also be prepared for the breakthroughs and revelations that come with transformation. The Mayans knew that we'd be facing a collective crisis of meaning in the 21st century, and they left us a blueprint for navigating the chaos. All we need to do is tune into the cycles, trust in the intrinsic time, and ride the waves of the blue storm energy.
+faqs:
+  - q: "How does the Mayan calendar relate to 2025 predictions?"
+    a: "The Mayan calendar operates on multiple cycles of time, and 2025 falls within a specific period that emphasizes themes of transformation and mental alchemy. Elle Vida's work suggests these cycles influence collective perception and personal growth opportunities."
+  - q: "Can the Mayan calendar help with personal development in 2025?"
+    a: "Yes, by understanding the energetic themes of the current Mayan cycle, you can align your intentions and actions with the prevailing cosmic rhythm. This practice of perception architecture can help you navigate changes more consciously and effectively."
+  - q: "Where can I learn more about mental alchemy and Mayan wisdom?"
+    a: "Elle Vida's blog 'Sparklebox' offers insights into integrating Mayan calendar wisdom with modern mental alchemy practices. Her work focuses on how shifting your perception can directly shape your reality and personal experience."
+  - q: "Why is perception considered so important in Mayan calendar teachings?"
+    a: "In this framework, perception is seen as the foundational layer that precedes and shapes your experienced reality. By consciously working with the cycles of time, you can architect your perception to create more aligned and intentional outcomes."
 
 ---
 

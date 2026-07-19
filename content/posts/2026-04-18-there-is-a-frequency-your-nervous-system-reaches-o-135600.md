@@ -50,7 +50,15 @@ The statistic said ninety-two percent. But here's what it couldn't measure: how 
 You don't need to become someone who accesses Alpha Prime. You need to become someone who stops leaving it every time it arrives. The doorway isn't locked. You just keep choosing the humming over the symphony. But even now, reading this, something in you is already leaning toward the space between your thoughts. The question is: will you let yourself fall into it this time, or will you catch yourself reaching for the edge?
 
 © 2026 Sparklebox | Written by Elle Vida
-
+faqs:
+  - q: "How does the nervous system reach a different frequency when it stops optimising?"
+    a: "When the nervous system stops constantly optimising for efficiency and control, it can shift into a more receptive, coherent state often associated with deep rest or flow, allowing access to a different physiological and energetic frequency."
+  - q: "Why do most people only feel this frequency once?"
+    a: "Most people experience this state only once because it typically occurs spontaneously during moments of profound surrender or crisis, and the mind's habit of seeking control and optimisation usually prevents it from recreating the conditions intentionally."
+  - q: "Can you intentionally access this non-optimising frequency?"
+    a: "Yes, with practices that quiet the analytical mind and release habitual tension—such as certain meditation techniques, breathwork, or somatic experiencing—you can learn to intentionally access this receptive state more frequently."
+  - q: "What are the benefits of reaching this nervous system frequency?"
+    a: "Accessing this frequency can lead to enhanced creativity, deeper intuition, reduced anxiety, and a greater sense of connection and coherence between mind and body, as it allows the system to reset and self-organise without constant mental interference."
 
 ---
 

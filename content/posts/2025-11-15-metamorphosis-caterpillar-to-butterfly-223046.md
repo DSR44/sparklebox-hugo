@@ -48,6 +48,16 @@ As we gaze into the mirror of our soul, we are met with a reflection of our deep
 As we come to the end of our journey together, I invite you to take a deep breath, to feel the sensation of your feet on the ground, and to trust that you are exactly where you need to be. It's not about reaching a destination, it's about embracing the journey - the twists and turns, the ups and downs. Like the butterfly that emerges from its cocoon, you are being called to spread your wings, to soar into the unknown, and to trust that you will be carried on the winds of transformation. And so, dear friends, let us close this chapter together, but not before we take one final breath, and whisper to ourselves: I am ready to unfold, to transform, and to emerge anew.
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How does Elle Vida define perceptive authorship?"
+    a: "Elle Vida defines perceptive authorship as the active process of shaping reality through the lens of one's own perception, rather than passively manifesting external outcomes. It emphasizes that our internal viewpoint fundamentally creates our experience."
+  - q: "What is the difference between perceptive authorship and manifestation?"
+    a: "Perceptive authorship focuses on how your perception actively constructs your reality, while manifestation often implies attracting external circumstances. The philosophy argues that creation happens through the authorship of your viewpoint, not by drawing things to you."
+  - q: "How does the caterpillar to butterfly metaphor relate to this philosophy?"
+    a: "The metamorphosis metaphor illustrates a fundamental, internal transformation of form and perception. It shows that the butterfly's reality is created by its new being, not by the caterpillar trying to manifest wings."
+  - q: "Why does Sparklebox use the term 'authorship' instead of 'creation'?"
+    a: "Sparklebox uses 'authorship' to emphasize the conscious, narrative role we play in writing our own experience through perception. It suggests we are the authors of our reality, not just passive creators or attractors."
+
 ---
 ✨ **Explore more from Sparklebox:**
 

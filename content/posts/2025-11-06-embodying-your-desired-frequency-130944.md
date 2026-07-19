@@ -65,6 +65,16 @@ Take a few moments each day to breathe into your desired frequency. Assume the f
 It's not about the destination; it's about the journey. It's not about becoming something; it's about unfolding into the embodiment of what you already are. And so, my friend, I leave you with this gentle invitation: embark on the journey of frequency embodiment, and watch as your reality transforms into a reflection of your highest self. 
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How can I embody my desired frequency?"
+    a: "Start by identifying the specific thoughts, emotions, and behaviors that match your desired state, then practice them consistently until they become your default. The Frequency Field Test workbook provides structured exercises to help you track and shift your cognitive patterns."
+  - q: "Who is Elle Vida and what is The Frequency Upgrade?"
+    a: "Elle Vida is a coach and author who explores how cognitive frequency bands affect our reality. The Frequency Upgrade is her program that teaches techniques to consciously shift your mental and emotional frequency."
+  - q: "Where can I find the Frequency Field Test workbook?"
+    a: "The $19 Frequency Field Test workbook is available for purchase directly through Elle Vida's website or the Sparklebox platform where her content is featured."
+  - q: "Why does embodying a frequency require more than just thinking positively?"
+    a: "True embodiment involves aligning your subconscious beliefs, nervous system, and daily actions with your desired state, not just surface-level positive thoughts. This holistic alignment creates lasting change in your lived experience."
+
 ---
 ✨ **Explore more from Sparklebox:**
 

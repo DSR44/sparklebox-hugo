@@ -15,6 +15,16 @@ cover:
   alt: "The world reorganises itself when you operate at Alpha Prime — and once you see it you cannot unsee it"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false
+faqs:
+  - q: "How does operating at Alpha Prime change your perception of the world?"
+    a: "Operating at Alpha Prime shifts your internal frequency, causing the external world to reorganize itself around your new state of being. The physical reality remains the same, but your experience of it transforms completely."
+  - q: "Can you explain the phrase 'the world reorganises itself' in the context of Alpha Prime?"
+    a: "This phrase means that when you align with your highest potential (Alpha Prime), your perception and interaction with reality fundamentally shift. Opportunities, synchronicities, and experiences begin to reflect this elevated state back to you."
+  - q: "Why is it said that once you see it you cannot unsee it?"
+    a: "This refers to the irreversible nature of the Alpha Prime awareness. Once you experience this heightened state of consciousness and see how reality responds to it, returning to your previous limited perspective becomes impossible."
+  - q: "How can someone begin to operate at Alpha Prime?"
+    a: "Operating at Alpha Prime starts with cultivating deep self-awareness and aligning your thoughts, emotions, and actions with your highest potential. It involves consistent inner work to shift your baseline state of being."
+
 ---
 
 The world remains the same and everything changes at once.  

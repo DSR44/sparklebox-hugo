@@ -45,6 +45,15 @@ Here's your practice:
 The truth bomb that will set you free is this: your emotional labor is not a weakness, but a strength. It's a sign that you're tapped into the ancient wisdom of the goddess, and that you have the power to transmute your emotions into a source of guidance and insight. By embracing this wisdom, you'll not only break free from the cycle of emotional labor, but you'll also become a portal for others, shining a light on the path to sovereignty and self-love.
 
 In the words of the ancient Sumerian hymns, "The goddess is not just a figure of the past, but a living, breathing presence that resides within us all." As you embark on this journey of remembering, you'll come to realize that the memory keeper's dilemma is not a problem to be solved, but a sacred initiation into the mysteries of the divine feminine. You'll discover that your emotional labor is not a burden, but a portal to the wisdom of the ages, guiding you toward a life of embodied sovereignty and radiant self-love.
+faqs:
+  - q: "How does Elle Vida's concept of perceptive authorship differ from manifestation?"
+    a: "Elle Vida's perceptive authorship focuses on actively shaping your reality through conscious perception and narrative, rather than passively attracting outcomes. It's about becoming the author of your experience, not just a magnet for desires."
+  - q: "Where can I find the previous volumes of Mystical Wisdom for Your Journey?"
+    a: "Volumes 1 and 2 are available on the Sparklebox blog. You can find them by searching the blog archives or using the site's search function with the series title."
+  - q: "Why is this philosophy essay considered 'mystical wisdom'?"
+    a: "It blends practical perception techniques with deeper, almost spiritual insights about consciousness and reality creation. The term 'mystical' acknowledges the profound, sometimes non-linear nature of this inner work."
+  - q: "Can perceptive authorship be applied to everyday life challenges?"
+    a: "Yes, absolutely. It's a practical framework for reframing daily situations, relationships, and personal goals by consciously choosing the narrative and meaning you assign to your experiences."
 
 ---
 

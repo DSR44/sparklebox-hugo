@@ -36,6 +36,15 @@ As I close this reflection, I'm reminded of the importance of approaching this d
 Perception is not a mirror of the world. It is the doorway through which the world arrives. And it's up to us to choose which doorway we want to open, and which world we want to create. 
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How can I tell if I'm feeling fear or intuition?"
+    a: "Fear often feels urgent, heavy, and repetitive, while intuition tends to be calm, clear, and comes as a quiet knowing. Pay attention to the physical sensations in your body—fear typically creates tension, while intuition feels like a gentle nudge."
+  - q: "Why does fear sometimes feel like a gut feeling?"
+    a: "Fear can mimic intuition because both trigger strong physical responses in the body. However, fear is usually tied to past trauma or future worries, while intuition is present-focused and neutral in tone."
+  - q: "Can intuition be mistaken for anxiety?"
+    a: "Yes, anxiety and intuition can feel similar because both involve heightened awareness. The key difference is that anxiety is often scattered and reactive, while intuition is specific, steady, and doesn't demand immediate action."
+  - q: "How do I strengthen my ability to trust my intuition?"
+    a: "Start by practicing mindfulness to quiet mental noise and notice subtle signals. Keep a journal of intuitive hits and outcomes to build evidence and confidence in your inner guidance over time."
 
 ---
 

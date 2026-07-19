@@ -62,6 +62,15 @@ You just haven't given it the right syntax.
 Let me give you three micro-rituals that act as frequency elevators.  
 None take more than five minutes.  
 Each one is a compiler command.
+faqs:
+  - q: "How do brain waves impact mental clarity and focus?"
+    a: "Different cognitive frequency bands, like beta and gamma waves, are linked to states of focus and insight. Managing your brain's frequency can help 'compile' clearer thoughts, similar to how a program organizes data."
+  - q: "Can you train your brain to enter a state of high clarity?"
+    a: "Yes, practices like mindfulness, focused deep work, and cognitive exercises can help regulate your brain's frequency bands. This skill is a core part of achieving a more compiled and organized mental state."
+  - q: "What is the role of gamma waves in achieving peak mental performance?"
+    a: "Gamma waves are the fastest brain frequency band and are strongly associated with peak perception, problem-solving, and moments of sudden clarity or insight."
+  - q: "How long does it take to see benefits from frequency-based mental training?"
+    a: "Changes in mental clarity can often begin within a few weeks of consistent practice, as regular training helps your brain more readily access and sustain optimal frequency states."
 
 ---
 

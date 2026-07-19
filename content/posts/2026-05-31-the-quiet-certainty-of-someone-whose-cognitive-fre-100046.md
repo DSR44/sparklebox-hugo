@@ -15,6 +15,16 @@ cover:
   alt: "The quiet certainty of someone whose cognitive frequency has been calibrated"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false
+faqs:
+  - q: "How do you know when your cognitive frequency is calibrated?"
+    a: "You'll notice a quiet, unshakeable certainty in your decisions and reactions, rather than seeking external validation or feeling anxious about outcomes. It's a calm clarity that doesn't need to be announced."
+  - q: "Can calibrating your cognitive frequency reduce overthinking?"
+    a: "Yes, calibration often quiets mental noise by aligning your thoughts with a more coherent, stable pattern. This leads to less circular thinking and more intuitive, grounded responses."
+  - q: "What's the difference between confidence and quiet certainty?"
+    a: "Confidence can be performative and situation-dependent, while quiet certainty is an internal, consistent state of knowing that doesn't fluctuate with external circumstances. It's less about proving and more about being."
+  - q: "How does The Frequency Upgrade help achieve this state?"
+    a: "The program provides tools and frameworks to identify and shift ingrained mental and emotional patterns, helping to recalibrate your baseline cognitive frequency toward greater coherence and calm assurance."
+
 ---
 
 For years I believed certainty was loud. That the people who had figured something out spoke with volume, with the kind of authority that silenced rooms. I watched them present their lives like polished presentations, all edges smoothed, all doubts edited out. I tried to copy the performance. I practiced saying "I know" in mirrors. I rehearsed confidence until it felt like armor.

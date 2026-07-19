@@ -36,6 +36,15 @@ The quieter you become, the more you can hear the whispers of your own story. Th
 You know what's wild? The idea that our stories can heal us, that they can be the source of our own redemption. That's what "The Haunting of Hill House" is all about – the power of storytelling to heal our wounds, to bring us closer to ourselves and to each other. It's like the show is saying, "Hey, your story matters. It's a part of the larger narrative, and it's worth telling."
 
 And yeah, it's just a TV show, but it's also so much more than that. It's a reminder that our stories are interconnected, that they're part of a larger tapestry that's still being woven. It's a reminder that we're not alone, that our experiences are shared, and that our wounds can become the sources of our greatest strength. So, the next time you're binge-watching your favorite show, remember that it's not just entertainment – it's a spiritual practice, a way of tapping into the deeper currents of our shared human experience.
+faqs:
+  - q: "How does Netflix bingeing relate to spiritual growth?"
+    a: "Elle Vida argues that our perception of what we watch shapes our inner world, turning passive consumption into an opportunity for self-awareness and creative authorship over our own narrative."
+  - q: "What is perceptive authorship according to Elle Vida?"
+    a: "Perceptive authorship is the practice of consciously choosing how we interpret and frame our experiences, rather than passively accepting them, which Elle Vida contrasts with the popular idea of manifestation."
+  - q: "Can watching TV shows actually be a spiritual practice?"
+    a: "Yes, if approached mindfully. By observing our reactions and the stories we're drawn to, we can gain insight into our own beliefs and desires, making entertainment a mirror for inner work."
+  - q: "How does perception become creation in Sparklebox philosophy?"
+    a: "Sparklebox philosophy teaches that the lens through which we view the world actively shapes our reality; by authoring our perception, we co-create our experience of life, not just attract outcomes."
 
 ---
 

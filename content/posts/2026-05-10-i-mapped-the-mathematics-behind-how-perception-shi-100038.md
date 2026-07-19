@@ -16,6 +16,16 @@ cover:
   alt: "I mapped the mathematics behind how perception shifts — here is the first thing I found"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false
+faqs:
+  - q: "How does Elle Vida mathematically map perception shifts?"
+    a: "Elle Vida uses a framework that connects cognitive frequency to measurable patterns in how we interpret reality, forming the basis of her analysis."
+  - q: "Can you explain the concept of cognitive frequency in The Frequency Upgrade?"
+    a: "Cognitive frequency refers to the measurable rate or pattern at which an individual's consciousness and perceptual filters operate, influencing their reality."
+  - q: "What causes a person's perception of reality to shift mid-experience?"
+    a: "A shift occurs when an individual's cognitive frequency changes, often triggered by new information, a change in focus, or an internal state adjustment that redefines their immediate experience."
+  - q: "How can understanding the math of perception shifts improve daily life?"
+    a: "By recognizing the mathematical patterns, you can learn to consciously observe and influence your own cognitive frequency, leading to more intentional experiences and reduced reactive patterns."
+
 ---
 The coffee had gone cold forty-three minutes ago. I was still holding the mug, tracing the same hairline crack in the ceramic with my thumb, watching the morning light shift from white to gold across the kitchen tiles. My laptop screen had dimmed to black—when I tapped the spacebar, the spreadsheet glowed back to life: seven hundred and twelve rows of perception data, each cell a tiny measurement of how reality bends when no one is looking.
 

@@ -1,6 +1,16 @@
 ---
 title: "All Posts"
 description: "Every Sparklebox essay by Elle Vida — The Path (Map + Reset), perception architecture, mental alchemy, and consciousness tools."
+faqs:
+  - q: "How does Elle Vida's 'The Path' framework help with personal transformation?"
+    a: "The Path combines a Map for navigating your current reality with a Reset process for releasing old patterns. It provides practical tools to consciously redesign your mental and emotional landscape."
+  - q: "Can you explain perception architecture in simple terms?"
+    a: "Perception architecture is the idea that your beliefs and focus actively construct your experience of reality. By adjusting these internal frameworks, you can change what you perceive and how you interact with the world."
+  - q: "What are some examples of mental alchemy techniques Elle Vida teaches?"
+    a: "Techniques include reframing limiting beliefs, transforming emotional energy through conscious attention, and using symbolic thought to shift your internal state. The goal is to turn psychological lead into gold."
+  - q: "Where can I find all of Elle Vida's essays on consciousness tools?"
+    a: "All of her essays are published on the Sparklebox blog under the 'All Posts' section. This page serves as a complete archive of her work on perception, mental alchemy, and consciousness."
+
 ---
 
 Every article on **Sparklebox** is written for seekers who want depth — not affirmation spam, not surface-level wellness, not "love and light" without architecture.

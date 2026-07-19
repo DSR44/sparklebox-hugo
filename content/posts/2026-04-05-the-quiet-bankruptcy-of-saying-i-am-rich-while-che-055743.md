@@ -19,6 +19,16 @@ keywords:
   - "perception"
   - "healing"
   - "body wisdom"
+faqs:
+  - q: "How does saying 'I am rich' while checking your overdraft relate to perception?"
+    a: "It highlights the disconnect between verbal affirmation and lived reality, suggesting that true creation begins with honest self-perception rather than empty declarations."
+  - q: "Can perceptive authorship help with financial manifestation?"
+    a: "Yes, by aligning your internal narrative with your actual circumstances, you create a foundation for authentic change rather than perpetuating a cycle of denial."
+  - q: "Why is manifestation sometimes called 'quiet bankruptcy'?"
+    a: "This phrase critiques the practice of affirming wealth while ignoring financial stress, which can lead to emotional and practical exhaustion without real progress."
+  - q: "What does Elle Vida mean by 'perception is creation'?"
+    a: "She argues that how you perceive and author your own story directly shapes your reality, making conscious awareness more powerful than repetitive affirmations."
+
 ---
 The woman next to me on the subway keeps whispering “money flows easily to me” while her thumb refreshes a balance that hasn’t changed in three days. She doesn’t notice I can see her screen. I wonder if she’s praying or lying.
 

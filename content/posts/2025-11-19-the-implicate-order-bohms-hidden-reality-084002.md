@@ -8,7 +8,7 @@ tags:
   - "alchemy"
   - "consciousness"
   - "transformation"
-description: "The implicate order: Bohm's hidden reality. Perception is Creation — Elle Vida on perceptive authorship, not manifestation. Sparklebox philosophy essay."
+description: "Explore David Bohm's implicate order theory — the radical idea that reality is an undivided wholeness. Discover the hidden structure beneath our universe."
 cover:
   image: "/generic-post-images/leonardo-30.jpg"
   alt: "The implicate order: Bohm's hidden reality"

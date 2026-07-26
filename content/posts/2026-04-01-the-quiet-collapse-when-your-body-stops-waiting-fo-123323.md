@@ -19,6 +19,16 @@ keywords:
   - "perception"
   - "healing"
   - "body wisdom"
+faqs:
+  - q: "How does mental alchemy relate to physical health?"
+    a: "Mental alchemy is the process of transforming your perception and inner state, which directly influences your body's stress responses and overall well-being. By changing your mental framework, you can alter the physical reality your body experiences."
+  - q: "Can changing my perception actually prevent a physical collapse?"
+    a: "Yes, because perception architecture shapes your nervous system's reactions and hormonal balance. Proactively restructuring how you interpret stressors can reduce the cumulative wear on your body, helping to prevent burnout or breakdown."
+  - q: "Why does the body 'stop waiting' according to Elle Vida?"
+    a: "This phrase describes the point where accumulated mental and emotional strain manifests physically, as the body can no longer compensate for unaddressed perceptual stress. It's the moment when internal dissonance becomes an external symptom."
+  - q: "What are practical steps to start rebuilding perception architecture?"
+    a: "Begin by observing your automatic thought patterns and emotional reactions without judgment, then consciously choose alternative interpretations. Practices like mindfulness, cognitive reframing, and somatic awareness help rewire your default perceptual pathways."
+
 ---
 The notification arrived at 3:47 AM. Not a text, not an email—your left shoulder simply decided it had carried enough. By morning, your arm hangs like a question mark you can't straighten, and somewhere in the panic, a stranger thought surfaces: *maybe this was always the plan.*
 

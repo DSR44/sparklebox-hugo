@@ -42,6 +42,15 @@ In the end, it's not the darkness that defines us, but our willingness to embrac
 As I close my eyes, and breathe in the stillness, I'm reminded of the ancient wisdom that has guided me thus far – that the only way to truly find ourselves is to first, lose ourselves in the darkness. And so, I'll carry this wisdom with me, like a beacon in the night, a reminder that the only way to truly transform is to first, surrender to the unknown.
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How does the nigredo stage relate to personal transformation?"
+    a: "The nigredo represents the initial phase of inner alchemy where old beliefs and identities dissolve, creating space for new growth. It's a necessary 'dark night' that precedes profound change and self-awareness."
+  - q: "Can embracing the dark night of transformation improve mental resilience?"
+    a: "Yes, by consciously engaging with the nigredo, you build psychological resilience and learn to navigate uncertainty. This process strengthens your ability to adapt and perceive challenges as opportunities for growth."
+  - q: "Why is perception architecture important in mental alchemy?"
+    a: "Perception architecture refers to how we structure our inner reality, which directly shapes our external experiences. By redesigning this framework during the nigredo, you can transform how you interpret and respond to life events."
+  - q: "How do I know if I'm experiencing the nigredo phase?"
+    a: "Common signs include feelings of confusion, loss of meaning, or a sense of being in a metaphorical 'fog.' These symptoms indicate that old patterns are breaking down, making way for deeper self-understanding and renewal."
 
 ---
 

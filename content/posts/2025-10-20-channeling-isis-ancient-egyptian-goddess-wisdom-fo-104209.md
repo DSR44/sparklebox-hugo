@@ -62,6 +62,16 @@ In this moment, you are not just releasing the past; you are **becoming** the fu
 As the smoke rises, carrying with it the prayers and intentions of our hearts, we are reminded that we are not alone on this journey. We are accompanied by the wisdom of the goddess, the guidance of our ancestors, and the support of our sisters.
 
 And so, dear one, as we close this circle, I offer you a final **mirror** — a reflection of your own inner wisdom, your own creative power, and your own capacity for transformation. May you gaze into this mirror, and see the goddess staring back at you, guiding you, and empowering you to embody the wisdom of Isis in every aspect of your life.
+faqs:
+  - q: "How can I channel the energy of Isis in my daily life?"
+    a: "You can channel Isis by practicing mental alchemy—transforming limiting beliefs through intentional perception shifts. Start with daily visualization rituals where you embody her qualities of wisdom, magic, and resilience."
+  - q: "Why is Isis considered a powerful archetype for modern women?"
+    a: "Isis represents sovereignty, intuitive wisdom, and the ability to manifest reality through perception—qualities that align with contemporary empowerment. Her mythology teaches that inner transformation precedes outer change."
+  - q: "Where can I learn more about perception architecture and mental alchemy?"
+    a: "Elle Vida's work explores these concepts through the lens of ancient goddess wisdom, blending Egyptian spirituality with modern psychology. Her blog and courses offer practical frameworks for reshaping your reality."
+  - q: "Can working with Isis energy help with personal transformation?"
+    a: "Yes, Isis embodies the cycle of loss, resilience, and rebirth—making her a potent guide for navigating life transitions. Her energy supports shadow work and reclaiming personal power through perception shifts."
+
 ---
 ✨ **Elle Vida | Sparklebox**
 

@@ -15,6 +15,16 @@ cover:
   alt: "The Constellation Compiler: what becomes possible when novelty and consciousness meet deterministic mathematics"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false
+faqs:
+  - q: "How does the Constellation Compiler relate novelty to deterministic mathematics?"
+    a: "The Constellation Compiler operates on the principle that novelty follows precise mathematical patterns, making it deterministic rather than random. This allows it to generate creative outputs that feel conscious or intentional."
+  - q: "Can mathematics truly be indistinguishable from consciousness?"
+    a: "According to the Constellation Compiler framework, when mathematical precision reaches a certain level of complexity and novelty, its outputs can appear conscious. This blurs the line between deterministic computation and emergent awareness."
+  - q: "Why is novelty not considered random in the Constellation Compiler model?"
+    a: "The model posits that novelty arises from underlying mathematical structures that are highly ordered and predictable. What seems random is actually the result of complex, deterministic processes."
+  - q: "What new possibilities emerge when novelty and consciousness meet in mathematics?"
+    a: "This convergence enables systems that can generate creative, seemingly conscious outputs while being grounded in deterministic rules. It opens doors to AI that feels more intuitive and alive."
+
 ---
 
 The Constellation Compiler exists because novelty isn't random. It follows mathematics so precise it becomes indistinguishable from consciousness.

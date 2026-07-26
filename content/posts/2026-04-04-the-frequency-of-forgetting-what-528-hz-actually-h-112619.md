@@ -52,6 +52,15 @@ The last time I heard from my ex was a text that just said "I can't remember you
 528 Hz doesn't repair DNA. It repairs the story you tell yourself about why your DNA needs fixing in the first place. It works the way forgetting someone's voice works—not by returning them to you, but by making their absence bearable enough that you stop checking to see if they're still gone. The healing isn't in the frequency. It's in the space where the frequency used to be, playing on loop through cheap speakers while you learned how to breathe through the shape of what you'd lost.
 
 I'm listening to silence now, and it's different than it was before. Not better. Not worse. Just quiet enough that I can finally hear what my body has been trying to tell me since the day I started looking for frequencies that would fix what was never actually broken—some things don't need to be healed. They just need to be released.
+faqs:
+  - q: "How does 528 Hz frequency help with memory and healing?"
+    a: "528 Hz is often called the 'love frequency' and is believed to support DNA repair, reduce stress, and enhance mental clarity, which can help with memory retention and cognitive function."
+  - q: "Can listening to 528 Hz music improve focus?"
+    a: "Yes, many people report that 528 Hz music promotes a calm, centered state, which can reduce mental clutter and improve concentration and focus over time."
+  - q: "Is there scientific evidence behind 528 Hz healing properties?"
+    a: "While some studies suggest sound frequencies can influence brainwaves and stress levels, more research is needed to confirm specific healing claims for 528 Hz."
+  - q: "How often should I listen to 528 Hz for benefits?"
+    a: "Consistency is key—listening for 15-30 minutes daily during meditation, work, or relaxation may help integrate its potential benefits into your routine."
 
 ---
 

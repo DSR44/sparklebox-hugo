@@ -47,6 +47,15 @@ Take one of these patterns, and imagine that it's a thread in the tapestry of yo
 As you go about your day, imagine that you're embodying this new tapestry, this new frequency. Feel the sensation of your feet touching the ground, the sensation of your heart beating in your chest. Know that you're not just walking through the world; you're walking through the world as a sovereign being, one who is attuned to their deepest truth and highest potential.
 
 The moment you stop trying to "get back to normal" and instead, surrender to the crucible of your worst year, you'll discover that it's been a portal to a new dimension, one where your true power, your true wisdom, and your true sovereignty await. You're not emerging from the darkness; you're emerging as the darkness, transmuted into light, into the radiance of your true self.
+faqs:
+  - q: "How can a difficult year have spiritual meaning?"
+    a: "A challenging year often acts as a 'dark crucible,' a transformative period designed to burn away what no longer serves you and forge greater strength, clarity, and purpose."
+  - q: "Why does Elle Vida focus on perceptive authorship instead of manifestation?"
+    a: "Perceptive authorship emphasizes consciously shaping your reality through the lens of your perception and narrative, rather than just attracting external outcomes, making you the active author of your experience."
+  - q: "Can you explain the idea that 'perception is creation'?"
+    a: "This concept suggests that the story you tell yourself about your experiences actively shapes your reality; changing your perception of events can fundamentally change their impact and meaning in your life."
+  - q: "How do I find purpose after going through my worst year?"
+    a: "Purpose often emerges from integrating the lessons of hardship, recognizing the resilience you've built, and using that hard-won wisdom to guide your next chapter with greater authenticity and depth."
 
 ---
 

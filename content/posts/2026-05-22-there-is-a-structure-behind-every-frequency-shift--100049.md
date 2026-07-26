@@ -46,6 +46,15 @@ Your throat is softening now. You can feel it. This isn't because you read somet
 The self-help industry sells you the idea that you need to become someone else to shift your frequency. The structure they never mention is that frequency elevation happens when you become more precisely yourself — even when yourself includes terror, grief, rage. These frequencies contain more creative power than any forced positive emotion. They are honest. They are coherent. They are alive.
 
 What if the tightness in your throat isn't a blockage to clear? What if it's the doorway you were looking for?
+faqs:
+  - q: "How does the self-help industry get frequency shifting wrong?"
+    a: "It promotes quick fixes and positive thinking alone, overlooking the consistent, grounded structure required for genuine change."
+  - q: "What is the alternative structure Elle Vida mentions for frequency shifts?"
+    a: "The structure is built on sustainable routines and honest self-assessment, rather than chasing instant emotional highs."
+  - q: "Can you give an example of a structure-based frequency upgrade?"
+    a: "A daily practice of focused attention and boundary-setting creates lasting energetic shifts, unlike sporadic motivation."
+  - q: "Why is the frequency shift structure the opposite of what's typically sold?"
+    a: "Because it emphasizes discipline and patience over quick, feel-good solutions, which often don't lead to real transformation."
 
 ---
 

@@ -15,6 +15,16 @@ cover:
   alt: "The reason most frequency work fades is because it has no mathematical anchor — here is what an anchor looks like"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false
+faqs:
+  - q: "Why does frequency work often stop working over time?"
+    a: "Most frequency practices lack a mathematical anchor, meaning they aren't tied to a stable, measurable framework, so their effects can fade without consistent reinforcement."
+  - q: "How can I make my frequency practice more lasting?"
+    a: "By grounding your practice in a mathematical anchor, such as specific numerical patterns or ratios, you create a stable foundation that helps the effects endure beyond temporary shifts."
+  - q: "What does a mathematical anchor look like in frequency work?"
+    a: "It typically involves using precise numbers, sequences, or geometric ratios that align with natural laws, providing a consistent reference point for your intentions or energy work."
+  - q: "Can you give an example of a mathematical anchor for frequency practice?"
+    a: "Yes, using sacred geometry like the Fibonacci sequence or specific sound frequencies tied to mathematical ratios (such as 432 Hz) can serve as a reliable anchor to stabilize your practice."
+
 ---
 
 For years I blamed myself when frequency work faded — convinced I wasn’t doing it “hard enough.”  

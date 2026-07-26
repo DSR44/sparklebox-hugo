@@ -49,6 +49,15 @@ As I write these words, I am reminded of my own journey of reclamation. I am rem
 So, my dear friends, I invite you to join me on this journey of reclamation. I invite you to rise up, to express your rage, and to reclaim your power. I invite you to embody the dark feminine, to wear your black, your leather, and your boldness. I invite you to look in the mirror, to see the fierce gaze of the wild woman staring back at you, and to remember your true nature. You are the storm, you are the fire, and you are the earth. You are the goddess, you are the witch, and you are the wild woman. Remember, your rage is medicine, your boundaries are non-negotiable, and your power is undeniable. 
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How can embracing the dark feminine help me reclaim my power?"
+    a: "Embracing the dark feminine involves acknowledging and integrating your shadow aspects, like rage and grief, which are often suppressed. This process allows you to reclaim the energy tied to these emotions, transforming them into sources of personal strength and authentic expression."
+  - q: "Why is rage considered a sacred part of feminine rebellion?"
+    a: "Rage is seen as sacred because it is a powerful, instinctual response to injustice and personal boundaries being violated. Channeling this rage constructively becomes an act of rebellion, fueling the courage to challenge oppressive systems and honor your own truth."
+  - q: "Can you explain what 'perceptive authorship' means in the context of the dark feminine?"
+    a: "Perceptive authorship refers to the practice of consciously choosing how you perceive and narrate your own experiences, especially those involving pain or shadow. By authoring your story from a place of empowered perception, you actively create your reality rather than being a passive victim of it."
+  - q: "Where do I start if I want to explore my own dark feminine energy?"
+    a: "A powerful starting point is to begin journaling about the emotions you typically avoid, such as anger or deep sadness, without judgment. You can also explore creative outlets like art or movement to safely express and connect with this often-hidden part of yourself."
 
 ---
 

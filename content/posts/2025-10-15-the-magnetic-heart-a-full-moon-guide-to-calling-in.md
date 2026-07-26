@@ -44,6 +44,16 @@ The actual alchemy of calling in a soulmate involves a deep understanding of how
 **3. The Integration**: Embodiment is key – take time each day to connect with your body and listen to its wisdom. Practice yoga, meditation, or simply take a few deep breaths and notice the sensations in your body. As you do this, remember that you are not just a physical being, but a vibrational one, and that your energy is constantly shifting and evolving. Take a moment to reflect on how you can embody more self-love and self-awareness in your daily life – perhaps it's by setting healthy boundaries, prioritizing self-care, or simply being more mindful of your thoughts and emotions.
 
 As you embark on this journey of calling in your soulmate, remember that the true magic happens within. It's not about finding someone else; it's about becoming the lover you've been seeking, and embodying the frequency of love and self-love. The moment you stop looking for validation outside of yourself, you start becoming the magnetic heart that attracts a complementary vibration – and this is where the real alchemy happens. You are the portal to your own depth and wisdom, and when you embody this truth, you become a magnet for love, connection, and transformation.
+faqs:
+  - q: "How does the full moon help attract a soulmate?"
+    a: "The full moon's energy is believed to amplify intentions and release emotional blocks, creating a magnetic pull for aligned connections. This guide uses mental alchemy to shift your perception, which precedes and shapes your reality."
+  - q: "Can changing my perception really bring a soulmate into my life?"
+    a: "Yes, according to perception architecture principles, your internal reality and beliefs directly influence the external experiences you attract. By alchemizing your mindset, you become a vibrational match for your desired partnership."
+  - q: "What is mental alchemy in the context of love and attraction?"
+    a: "Mental alchemy is the process of transmuting limiting beliefs and emotional patterns into empowered states of being. In this guide, it's used to reprogram your subconscious to naturally call in a soulmate connection."
+  - q: "When is the best time to perform a full moon soulmate ritual?"
+    a: "The ideal time is during the peak of the full moon phase, as its energy is at its most potent for manifestation and release. This guide provides specific steps to align your ritual with the lunar cycle for maximum effect."
+
 ---
 ✨ **Elle Vida | Sparklebox**
 

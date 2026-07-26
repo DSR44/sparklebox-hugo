@@ -19,6 +19,16 @@ cover:
   image: "/generic-post-images/leonardo-37.jpg"
   alt: "Mystical Alchemy Teachings from Ancient Tribes | Elle Vida – Sparklebox"
   caption: "Elle Vida | Sparklebox"
+faqs:
+  - q: "How does Elle Vida connect ancient alchemy to modern creative practice?"
+    a: "Elle Vida reframes alchemy as a perceptive art, suggesting that ancient tribes used it to transform inner perception rather than just physical materials. This approach positions creation as an act of authorship over one's own reality."
+  - q: "Can you explain the concept of 'perception is creation' from the blog?"
+    a: "The phrase means that how we perceive and frame our reality actively shapes and creates our experience, moving beyond passive manifestation. It emphasizes taking authorship of your inner narrative as the primary creative act."
+  - q: "Where did the mystical alchemy teachings Elle Vida discusses originate?"
+    a: "The teachings are drawn from the wisdom of various ancient tribes, whose practices focused on spiritual and perceptual transformation. These traditions viewed alchemy as a path to understanding the nature of reality and self."
+  - q: "Is this approach similar to the law of attraction or manifestation?"
+    a: "No, Elle Vida specifically distinguishes it from manifestation, focusing instead on perceptive authorship. The emphasis is on actively shaping your perception and narrative, rather than attracting external outcomes."
+
 ---
 
 ## 🌟 Mystical Alchemy Teachings from Ancient Tribes 🌟

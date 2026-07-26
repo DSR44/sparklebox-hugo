@@ -71,6 +71,15 @@ In the words of the great mystic, "The divine is not something that is outside o
 And so, dear friend, let us discover this divine presence within us, let us embody the energy of the inner goddess, and let us shine our light for all to see.
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How can I overcome self-doubt and embrace my inner goddess?"
+    a: "Start by challenging negative self-talk and replacing it with affirmations that celebrate your strengths. The blog suggests viewing perception as creation, meaning you can author a new, empowered self-narrative."
+  - q: "What does 'perception is creation' mean in the context of self-empowerment?"
+    a: "It means the way you perceive yourself directly shapes your reality and power. By consciously choosing a self-perception of worthiness and strength, you actively create a more empowered life experience."
+  - q: "Who is Elle Vida and what is her approach to self-worship?"
+    a: "Elle Vida is the author featured in the blog post who discusses 'perceptive authorship.' Her approach involves consciously crafting your self-perception as an act of creation to move from self-doubt to self-worship."
+  - q: "Can embracing your inner goddess help unleash personal power?"
+    a: "Yes, the blog posits that connecting with your inner goddess is a key step in reclaiming your power. It involves recognizing your inherent worth and authority, which fuels confidence and action."
 
 ---
 

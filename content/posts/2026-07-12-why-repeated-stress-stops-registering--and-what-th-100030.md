@@ -15,6 +15,16 @@ cover:
   image: "/pinterest-images/adapt-02-why-repeated-stress-stops-registering-and-what-that-costs-yo.png"
   alt: "Why repeated stress stops registering — and what that costs your baseline"
 draft: false
+faqs:
+  - q: "Why does repeated stress stop feeling stressful over time?"
+    a: "Your brain uses sensory gating to filter out constant stimuli, essentially turning down the volume on stressors it perceives as unchanging. This neurological accommodation means the stress doesn't disappear—it just stops consciously registering, allowing its physiological effects to accumulate silently."
+  - q: "How does sensory gating affect my body's stress response?"
+    a: "Sensory gating causes your nervous system to adapt to chronic stressors, so you no longer feel a strong fight-or-flight reaction. However, the underlying hormonal and inflammatory stress signals continue, which can gradually erode your health baseline without your awareness."
+  - q: "Can my brain get used to stress without me realizing it?"
+    a: "Yes, through neurological accommodation, your brain reduces its conscious awareness of familiar, repeated stressors to conserve energy. This adaptation is efficient but dangerous, as the stress still impacts your body, leading to a phenomenon sometimes called 'allostatic load'."
+  - q: "What are the hidden costs of adapting to constant stress?"
+    a: "The main cost is a degraded baseline of health, where chronic, unregistered stress contributes to issues like fatigue, inflammation, and weakened immunity. Because you don't feel acutely stressed, you're less likely to address the root cause, allowing the damage to progress quietly."
+
 ---
 
 For years I treated sensitivity like a defect. Too reactive. Too easily flooded. So I built walls, toughened up, told myself I was finally handling it better.

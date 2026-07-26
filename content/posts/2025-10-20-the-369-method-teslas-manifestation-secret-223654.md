@@ -49,6 +49,16 @@ To integrate the 369 method into your daily life, try the following practice:
 * Reflect on your experiences with the 369 method — how have your desires manifested, and what have you learned about yourself and the universe?
 
 By following this practice, you can tap into the power of the 369 method — and unlock the secrets of manifestation and creation. Remember, the universe is always responding to your intentions — and by aligning your thoughts and emotions with your deepest desires, you can bring about profound transformation and change. **Then so it is.**
+faqs:
+  - q: "How do you practice the 369 manifestation method?"
+    a: "Write your chosen affirmation 3 times in the morning, 6 times in the afternoon, and 9 times before bed. This repetition is designed to deeply embed your intention into your subconscious mind."
+  - q: "Why did Nikola Tesla consider the numbers 3, 6, and 9 so important?"
+    a: "Tesla believed these numbers held the key to the universe's energy and frequency. He saw them as fundamental patterns underlying creation, which the method later adapted for focusing personal intention."
+  - q: "Can the 369 method help with attracting specific goals?"
+    a: "Yes, the method is designed to help you focus your thoughts and energy on a specific desire through consistent repetition. The goal is to align your mindset with your intention to manifest it into reality."
+  - q: "How long should you use the 369 method to see results?"
+    a: "Practitioners often recommend committing to the method for at least 21 to 45 days consistently. The key is daily repetition to build a strong mental and emotional connection to your goal."
+
 ---
 ✨ **Elle Vida | Sparklebox**
 

@@ -19,6 +19,16 @@ keywords:
   - "perception"
   - "healing"
   - "body wisdom"
+faqs:
+  - q: "How can resilience become a warning sign for burnout?"
+    a: "When resilience becomes a constant state of coping rather than recovery, it can mask accumulating stress and emotional exhaustion. This 'quiet fracture' means you're adapting to unsustainable conditions instead of addressing the root cause."
+  - q: "Why does high resilience sometimes lead to ignoring mental health needs?"
+    a: "Strong resilience can create a false sense of invincibility, causing you to overlook early signs of strain or dismiss the need for rest. Over time, this perception architecture can delay necessary interventions until a breaking point occurs."
+  - q: "Can changing my perception help prevent a mental breakdown?"
+    a: "Yes, perception architecture—how you frame and interpret stressors—directly influences your emotional and physiological responses. By consciously reshaping these narratives, you can intervene before resilience turns into a silent crisis."
+  - q: "What are signs that my resilience is actually hiding deeper issues?"
+    a: "Watch for persistent fatigue, emotional numbness, or a sense of going through the motions without genuine engagement. These often indicate that resilience is functioning as a shield rather than a sustainable strength."
+
 ---
 The fact that you're not falling apart means you're probably already broken in exactly the right way.
 

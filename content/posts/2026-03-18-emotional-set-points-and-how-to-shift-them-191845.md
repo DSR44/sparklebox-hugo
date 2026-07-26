@@ -41,6 +41,15 @@ In the end, shifting our emotional set points is not about achieving a specific 
 
 Perception is not a mirror of the world. It is the doorway through which the world arrives. 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How can I change my emotional set point?"
+    a: "You can shift your emotional set point through consistent practice of perceptive authorship—consciously choosing how you interpret and frame your experiences rather than relying on automatic reactions."
+  - q: "Why does perception feel like it creates my reality?"
+    a: "Perception shapes your emotional and mental responses to events, which in turn influence your actions and outcomes, making it feel like you're creating your reality through the lens you choose."
+  - q: "Is emotional set point the same as manifestation?"
+    a: "No, an emotional set point is about your baseline emotional state and how you perceive events, while manifestation often focuses on attracting external outcomes; this approach emphasizes internal authorship over external control."
+  - q: "Can shifting my emotional set point improve my daily life?"
+    a: "Yes, by consciously adjusting your emotional set point through perceptive shifts, you can experience more consistent positive emotions and resilience, leading to better overall well-being and decision-making."
 
 ---
 

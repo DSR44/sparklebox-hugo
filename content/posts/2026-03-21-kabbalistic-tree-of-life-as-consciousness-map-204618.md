@@ -38,6 +38,15 @@ As I close this invitation, I am reminded of the words of Rumi, "The wound is th
 Perception is not a mirror of the world. It is the doorway through which the world arrives.
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How does the Kabbalistic tree of life map human consciousness?"
+    a: "The tree of life's ten sephirot represent different aspects of consciousness, from divine will to earthly manifestation, creating a framework for understanding how awareness flows and transforms through different levels of being."
+  - q: "Can you explain Elle Vida's concept of perceptive authorship?"
+    a: "Perceptive authorship suggests that our perception actively shapes reality rather than passively receiving it, meaning we are co-authors of our experience through how we choose to interpret and engage with what we perceive."
+  - q: "How is perceptive authorship different from manifestation techniques?"
+    a: "While manifestation focuses on attracting desired outcomes, perceptive authorship emphasizes that creation happens through the act of perception itself—how we frame and interpret our experience fundamentally shapes what we experience as real."
+  - q: "Why does Sparklebox connect Kabbalah with consciousness studies?"
+    a: "Sparklebox explores how ancient mystical systems like Kabbalah offer sophisticated maps of consciousness that complement modern understanding, providing practical frameworks for self-awareness and creative engagement with reality."
 
 ---
 

@@ -122,6 +122,15 @@ It is the doorway through which the world arrives.
 What are you quietly, certainly, anticipatorily whistling into being today?  
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How does mental alchemy work to change your reality?"
+    a: "Mental alchemy is the process of transmuting your inner perceptions and beliefs, which in turn reshapes your external reality without external force. It begins with consciously observing and shifting the mental frameworks that filter your experience."
+  - q: "Can you change your life just by changing your perception?"
+    a: "Yes, because your perception acts as the architecture for your reality; altering it changes what you notice, how you interpret events, and the actions you take. This internal shift naturally leads to different outcomes and experiences."
+  - q: "Why is perception said to precede reality?"
+    a: "Perception is the lens through which all sensory data is filtered and given meaning, so what you perceive as 'real' is already a constructed interpretation. Changing that lens fundamentally changes the reality you experience and interact with."
+  - q: "How can I apply perception architecture in my daily life?"
+    a: "Start by consciously noticing your automatic thoughts and judgments about situations, then practice reframing them with a more empowering or neutral perspective. Over time, this builds a new mental 'architecture' that supports a different, more desired reality."
 
 ---
 

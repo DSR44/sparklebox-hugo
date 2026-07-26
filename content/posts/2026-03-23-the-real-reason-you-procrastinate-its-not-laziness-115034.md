@@ -48,6 +48,15 @@ And so, I leave you with a question: what's the one thing you're putting off, th
 Perception is not a mirror of the world. It is the doorway through which the world arrives.
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "Why do I procrastinate even on tasks I want to do?"
+    a: "Procrastination is often driven by underlying anxiety or fear of failure, not a lack of desire. Your brain avoids the task to escape the uncomfortable emotions associated with it."
+  - q: "How is procrastination linked to anxiety?"
+    a: "When a task feels overwhelming or threatens your self-esteem, your brain perceives it as a threat. Avoiding it provides short-term relief from that anxiety, creating a cycle."
+  - q: "Can procrastination be a sign of a deeper issue?"
+    a: "Yes, chronic procrastination can be linked to conditions like ADHD, depression, or perfectionism, where emotional regulation is a core challenge."
+  - q: "What are some evidence-based ways to stop procrastinating?"
+    a: "Strategies include breaking tasks into tiny steps, using the 'two-minute rule' to start, and practicing self-compassion to reduce the shame that fuels avoidance."
 
 ---
 

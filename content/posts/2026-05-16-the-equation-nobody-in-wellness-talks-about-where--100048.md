@@ -58,6 +58,16 @@ The question I'm still mapping — the one that keeps me up at night — is whet
 But that's for another morning. Right now, there's a puddle somewhere waiting to show you what 8 Hz feels like in your chest. The mathematics will still be there when you get back.
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How does deterministic math relate to consciousness in wellness?"
+    a: "The blog explores the idea that consciousness may follow mathematical patterns, suggesting that wellness practices can be understood through the lens of deterministic equations and frequencies."
+  - q: "Can math explain the connection between frequency and cognitive upgrades?"
+    a: "Yes, the post discusses how specific frequencies might influence brain states, proposing that mathematical principles underpin these cognitive shifts for enhanced well-being."
+  - q: "Why is the equation between math and consciousness rarely discussed in wellness?"
+    a: "It's often overlooked because wellness typically focuses on subjective experience, but this approach bridges science and spirituality by applying deterministic math to consciousness exploration."
+  - q: "What role does frequency play in Elle Vida's 'Frequency Upgrade' concept?"
+    a: "Frequency is central to the concept, as it's presented as a measurable, mathematical tool that can be tuned to optimize mental and emotional states for personal growth."
+
 ---
 **⚡ Your frequency shifted while you were reading.**
 

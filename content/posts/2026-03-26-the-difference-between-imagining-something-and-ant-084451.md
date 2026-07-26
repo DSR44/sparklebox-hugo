@@ -15,6 +15,16 @@ cover:
   alt: "The difference between imagining something and anticipating it (and why it matters)"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false
+faqs:
+  - q: "How does imagining something differ from anticipating it?"
+    a: "Imagining involves creating a mental scenario without expectation, while anticipating is imagining with the added belief or feeling that it will happen. This distinction is key because anticipation often carries emotional weight and can influence our actions and reactions."
+  - q: "Why does the difference between imagining and anticipating matter?"
+    a: "It matters because anticipation can create stress, pressure, or attachment to an outcome, whereas pure imagination is more neutral and creative. Understanding this helps manage expectations and emotional responses."
+  - q: "Can you give an example of imagining versus anticipating?"
+    a: "Imagining a vacation might involve picturing a beach scene for fun, while anticipating it includes planning, excitement, and perhaps anxiety about details. The latter shapes your experience before it even happens."
+  - q: "How does perceptive authorship relate to imagining and anticipating?"
+    a: "Perceptive authorship, as discussed by Elle Vida, suggests we create our reality through perception. Recognizing whether we're imagining or anticipating helps us consciously author our experiences and avoid self-fulfilling prophecies."
+
 ---
 I used to think that if I could picture it clearly enough, it would have to come true.  
 I would lie on the rug in my tiny studio, lights off, city humming below, and build the scene in my mind like a film director: the hallway of the flat I wanted, the smell of coffee drifting from the kitchen, the particular sound of a particular person turning the key in the lock.  

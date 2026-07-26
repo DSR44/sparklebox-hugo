@@ -40,6 +40,15 @@ You don't need to become someone else. You don't need to fix yourself. You only 
 Perception is not a mirror of the world. It is the doorway through which the world arrives.
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How does Neville Goddard explain the role of imagination in creating reality?"
+    a: "Neville taught that your imagination is God, the creative power that shapes your external world. By consciously directing your imagination and assuming the feeling of your wish fulfilled, you can manifest your desired reality."
+  - q: "Can you practice mental alchemy to change your life circumstances?"
+    a: "Yes, mental alchemy involves transforming your inner state—your thoughts and feelings—to alter your outer reality. By persistently dwelling in the feeling of the wish fulfilled, you change your perception and, consequently, your life."
+  - q: "Why does perception come before reality in Neville's philosophy?"
+    a: "Neville believed that your perception, or the state of consciousness you occupy, is the cause, and your reality is the effect. What you assume to be true internally will eventually be reflected in your external world."
+  - q: "How can I apply the 'feeling of the wish fulfilled' technique?"
+    a: "To apply this technique, relax into a drowsy state and vividly imagine a scene that implies your desire is already real. Feel the natural emotions of that reality as if it were happening now, and fall asleep in that feeling."
 
 ---
 

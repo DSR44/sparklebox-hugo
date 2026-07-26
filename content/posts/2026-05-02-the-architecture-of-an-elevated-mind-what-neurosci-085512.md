@@ -42,6 +42,15 @@ You were taught that clarity is the reward for grinding harder. The inversion: c
 So when the cursor starts moving again, let it write garbage. Let it spell “thunderstorm” wrong. Let it confess that you still love the car alarm because at least it’s consistent. Somewhere between the typos and the tremor, the page becomes soil instead of tribunal. That shift—from courtroom to garden—is the architecture. The rest is just weather.
 
 What sentence is trying to form itself in the gap between your next inhale and the sound of ceramic finally hitting wood?
+faqs:
+  - q: "How does neuroscience explain the feeling of an elevated mind?"
+    a: "Neuroscience describes it as increased activity in the prefrontal cortex and default mode network, often linked to flow states or meditation. It's a measurable shift in brainwave patterns and neurotransmitter release."
+  - q: "Can you actually feel your brain architecture changing?"
+    a: "You won't feel neurons rewiring, but you might notice heightened clarity, creativity, or a sense of calm. These subjective feelings are the experiential side of the neural changes science observes."
+  - q: "Why do some people describe elevated states as spiritual when it's just brain activity?"
+    a: "The brain's machinery creates the experience, but the profound meaning people attach to it is personal and cultural. Neuroscience explains the 'how,' while spirituality often explores the 'why' and 'what it means.'"
+  - q: "How can I trigger an elevated mental state intentionally?"
+    a: "Practices like focused meditation, deep work, or rhythmic breathing can reliably shift your brain into these states. Consistency is key—these are skills that strengthen the neural pathways involved."
 
 ---
 

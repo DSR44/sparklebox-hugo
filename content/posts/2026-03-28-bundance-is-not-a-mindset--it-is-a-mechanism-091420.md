@@ -54,6 +54,15 @@ Write for five minutes without editing. Let the sentences be clunky. Let them co
 Here’s the quiet miracle: the mechanism doesn’t need you to feel abundant forever. It just needs one conscious thread to follow. One breath where the shoulders drop. One Tuesday where you look up and realize the cat, the linoleum, the humming fridge—were never the problem. The problem was the lens. And lenses can be cleaned.
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How does mental alchemy relate to abundance?"
+    a: "Mental alchemy is the process of transforming limiting beliefs into empowering ones, which shifts your perception and unlocks new possibilities for abundance."
+  - q: "Can changing my perception really create more abundance?"
+    a: "Yes, because your perception shapes your reality. By consciously redesigning how you see opportunities and resources, you begin to notice and attract more of them."
+  - q: "Why is abundance described as a mechanism instead of a mindset?"
+    a: "A mindset is a static belief, while a mechanism is an active system you can engage with. This approach treats abundance as a dynamic process you can learn and apply."
+  - q: "What are practical steps to build an abundance perception architecture?"
+    a: "Start by identifying scarcity-based thoughts, then consciously reframe them. Consistently practice gratitude and focus on opportunities rather than limitations to rewire your perception."
 
 ---
 

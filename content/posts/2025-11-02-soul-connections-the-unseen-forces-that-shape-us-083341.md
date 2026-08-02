@@ -46,6 +46,15 @@ The quieter you become, the more you are able to hear. That's what it means to b
 What you seek is seeking you. That's what it means to be in a soul connection – to be sought out by the universe itself. It's like the universe is conspiring to bring you together, to facilitate this deep, soul-level connection. And yeah, it's a mysterious thing, too, because it's hard to understand, hard to explain. But that's what makes it so magical, right? The mystery, the wonder, the awe.
 
 In the end, soul connections are not just about relationships – they're about us, too. They're about our own growth, our own evolution. They're a mirror, reflecting back to us our own strengths and weaknesses, our own fears and desires. And yeah, they're a gift, too – a gift of understanding, of connection, of being seen. So, let's cherish them, let's nurture them, let's allow ourselves to be fully, completely seen by another human being. Because that's where the real magic happens, right? In those moments of deep connection, we're given the chance to transcend, to rise above our limitations and become something more.
+faqs:
+  - q: "How do soul connections influence personal growth?"
+    a: "Soul connections act as mirrors, reflecting back our deepest patterns and unconscious beliefs. They trigger mental alchemy by forcing us to confront and transform our inner landscape, which in turn reshapes our external reality."
+  - q: "Can you explain the concept of perception architecture?"
+    a: "Perception architecture refers to the mental frameworks and filters through which we interpret all experiences. It's the foundation of our reality, because what we perceive and believe directly shapes the world we experience and the connections we form."
+  - q: "Why is it said that perception precedes reality?"
+    a: "This principle suggests that our internal state of consciousness and belief systems actively construct our external experience. Before we can change our circumstances, we must first shift the perception that defines them."
+  - q: "How can someone apply mental alchemy to their relationships?"
+    a: "Mental alchemy in relationships involves consciously transmuting reactive emotions and limiting beliefs into understanding and growth. By observing your triggers without judgment, you can transform conflict into a catalyst for deeper connection and self-awareness."
 
 ---
 

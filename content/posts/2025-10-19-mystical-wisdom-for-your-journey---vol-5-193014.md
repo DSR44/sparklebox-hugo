@@ -36,6 +36,15 @@ So, dear sister, I want to leave you with a practice, a ritual that you can use 
 As you repeat these words, imagine that you're *transmuting* the shame, the guilt, the self-doubt into **soul power**. Imagine that you're taking the base metals of your experience and turning them into gold. And when you're ready, take the piece of paper, and burn it — symbolizing the release of all that no longer serves you.
 
 Remember, dear sister, that you are not alone on this journey. You are part of a long line of women who have walked the path of *transmutation*, who have taken their shame and turned it into **soul power**. You are a **goddess**, a powerful, radiant being who is capable of overcoming anything. So, go forth, dear one, and *shine* your light for all to see.
+faqs:
+  - q: "How does perceptive authorship differ from manifestation?"
+    a: "Perceptive authorship focuses on the internal creative act of shaping reality through conscious perception and interpretation, whereas manifestation often emphasizes attracting external outcomes."
+  - q: "Can you explain the concept of perceptive authorship?"
+    a: "Perceptive authorship is the idea that our active, creative perception of reality is itself a form of authorship, where we are consciously writing our experience through how we see and interpret the world."
+  - q: "How can I apply perceptive authorship in daily life?"
+    a: "You can apply it by consciously choosing your perspective and narrative about daily events, focusing on how you interpret experiences rather than just trying to attract specific results."
+  - q: "Why does Elle Vida criticize manifestation in this philosophy essay?"
+    a: "Elle Vida critiques manifestation for often focusing on external gains and passive attraction, advocating instead for the active, creative responsibility of perceptive authorship."
 
 ---
 

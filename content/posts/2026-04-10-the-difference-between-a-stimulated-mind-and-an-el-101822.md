@@ -58,7 +58,15 @@ A mind on frequency hears, *This is enough.*
 The difference feels like gravity reversing: same world, lighter bones.
 
 © 2026 Sparklebox | Written by Elle Vida
-
+faqs:
+  - q: "How does a stimulated mind differ from an elevated one?"
+    a: "A stimulated mind reacts to external input and seeks more, while an elevated mind operates from a higher, self-sustaining frequency of awareness and clarity."
+  - q: "Why is frequency more important than effort for mental elevation?"
+    a: "Effort is a forceful, often draining action, while frequency is a natural state of being. Elevation comes from aligning with a higher frequency, not from pushing harder."
+  - q: "Can you explain the concept of 'The Frequency Upgrade'?"
+    a: "It's a framework by Elle Vida that focuses on shifting your mental and energetic state to a higher frequency, enabling clearer thinking and greater ease rather than relying on sheer effort."
+  - q: "How can someone start upgrading their mental frequency?"
+    a: "Begin by observing your current mental patterns without judgment, then consciously choose thoughts and activities that feel lighter and more expansive to gradually shift your baseline frequency."
 
 ---
 

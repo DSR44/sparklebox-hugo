@@ -46,6 +46,15 @@ And so, dear sister, I offer you a practical ritual to embody the alchemy of sac
 * As you exhale, imagine any resistance, any doubt, or any fear leaving your body, like autumn leaves drifting gently to the ground.
 
 Remember, dear one, that the alchemy of sacred boundaries is a journey, not a destination — a journey of discovery, a journey of growth, and a journey of **becoming**. As we embark on this path, we must be patient, we must be kind, and we must be compassionate with ourselves, for we are not only setting boundaries, but we are also **birthing** a new version of ourselves, a version that is more authentic, more whole, and more radiant than ever before.
+faqs:
+  - q: "How do boundaries strengthen a loving relationship?"
+    a: "Boundaries create a safe container for love to flourish by establishing mutual respect and clarity. They prevent resentment and burnout, allowing both partners to show up authentically."
+  - q: "Can setting limits be an act of love?"
+    a: "Absolutely. Healthy limits protect your energy and emotional well-being, which is essential for sustaining genuine care for others. It's an act of self-love that ultimately benefits the relationship."
+  - q: "Why do some people struggle with creating sacred boundaries?"
+    a: "Many people fear that setting boundaries will lead to conflict or rejection, often due to past experiences or cultural conditioning. It requires reframing limits as a form of self-respect rather than selfishness."
+  - q: "How does perception architecture relate to personal boundaries?"
+    a: "Perception architecture is the framework of beliefs and stories we tell ourselves about our worth and needs. By consciously reshaping this inner narrative, we can more easily establish and maintain boundaries that align with our values."
 
 ---
 

@@ -42,6 +42,16 @@ At 3am on Tuesday, I woke up feeling anxious, feeling like the weight of the wor
 And that's the thing about energy-cleansing: it's not just about getting rid of the negative vibes, it's about connecting with the positive ones. It's about remembering that you're part of a larger whole, that you're connected to the earth, to the sun, to the stars. When you tap into that sense of connection, that sense of oneness, you start to feel like you can handle anything that comes your way.
 
 The wound is the place where the Light enters you, right? Well, sometimes, the wound is the place where the toxic energy enters you, too. But the good news is that you have the power to heal that wound, to close that door, and to let the Light in. So, take care of yourself, take care of your energy, and remember that you're not alone. The universe is always working in your favor, even when it doesn't feel like it. Trust that, and trust yourself. You got this.
+faqs:
+  - q: "How do I stop feeling drained after dealing with toxic people?"
+    a: "Start with a grounding ritual like mindful breathing or a salt bath to reset your nervous system. Then consciously direct your attention to your own stability and peace, not their chaos."
+  - q: "Can changing my perception really cleanse their negative energy?"
+    a: "Yes, this is the core of perceptive authorship—your reality is shaped by where you place your focus. By actively choosing to see yourself as separate and sovereign, you neutralize their influence over your inner state."
+  - q: "What's a quick energy reset I can do after an uncomfortable interaction?"
+    a: "Physically shake out your limbs and envision their energy falling away. Then, consciously inhale a color you associate with peace (like gold or blue) to refill your space with your own aura."
+  - q: "How can I protect my energy before encountering difficult people?"
+    a: "Visualize a protective boundary of light around you and hold the intention that their behavior is about them, not you. This creates a perceptual buffer that prevents their energy from clinging to you."
+
 ---
 ✨ **Elle Vida | Sparklebox**
 

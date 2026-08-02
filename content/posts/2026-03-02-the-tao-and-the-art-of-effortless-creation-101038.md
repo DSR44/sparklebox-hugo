@@ -42,6 +42,15 @@ As I sit in the moonlight, surrounded by the silence and the stillness of the ni
 Perception is not a mirror of the world. It is the doorway through which the world arrives. 
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How does Elle Vida connect the Tao to creative writing?"
+    a: "Elle Vida suggests that true creation flows from a state of effortless perception, aligning with the Taoist principle of wu wei, rather than from forced effort or manifestation techniques."
+  - q: "Can you explain the idea that perception is creation?"
+    a: "This concept proposes that the act of deeply perceiving reality is itself a creative force, shaping the author's work from a place of authentic observation rather than invention."
+  - q: "What is the Sparklebox philosophy on effortless creation?"
+    a: "Sparklebox explores how creative work can emerge naturally when an author is in a state of receptive awareness, allowing ideas to flow without struggle."
+  - q: "How does perceptive authorship differ from manifestation?"
+    a: "Perceptive authorship focuses on receiving and shaping what is already present through observation, while manifestation is about actively bringing something new into being through intention."
 
 ---
 

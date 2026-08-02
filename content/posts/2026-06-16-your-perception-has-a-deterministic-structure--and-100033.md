@@ -15,6 +15,16 @@ cover:
   alt: "Your perception has a deterministic structure — and once you see the equation you cannot go back to guessing"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false
+faqs:
+  - q: "How does perception have a deterministic structure?"
+    a: "The blog post argues that our perception follows predictable patterns based on our habits and conditioning, like holding your breath unconsciously. Once you recognize these patterns, you can't unsee them."
+  - q: "Can you give an example of perception being deterministic?"
+    a: "Yes, the post uses the example of noticing you're holding your breath while drinking coffee—not from anxiety, but from an ingrained habit. This shows how automatic, predictable responses shape our experience."
+  - q: "Why can't you go back to guessing after seeing the equation?"
+    a: "Once you understand the underlying structure of your perceptions, you become aware of the automatic processes driving them. This awareness makes it impossible to return to unconscious, unexamined reactions."
+  - q: "How do habits influence our perception according to the post?"
+    a: "Habits like holding your breath create automatic, deterministic responses that shape how we experience moments. Recognizing these patterns reveals the structured nature of our perceptions."
+
 ---
 
 The coffee was still hot when I noticed I was holding my breath. Not from anxiety — just the unconscious habit of someone who has been waiting for the other shoe to drop for so long that silence itself feels like threat.

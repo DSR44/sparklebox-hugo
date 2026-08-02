@@ -44,6 +44,16 @@ As you close this post, take a moment to reflect on your own relationship with a
 Perception is not a mirror of the world. It is the doorway through which the world arrives.
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How can I break the anxiety loop?"
+    a: "The anxiety loop is broken by consciously choosing to intervene between a trigger and your automatic perception of it. This creates a critical space for a different, calmer response to emerge."
+  - q: "How do I practice perception architecture daily?"
+    a: "Start by observing your automatic thoughts without judgment, then deliberately choose a more empowering interpretation of events. This consistent practice retrains your mind's default pathways."
+  - q: "What is mental alchemy in relation to anxiety?"
+    a: "Mental alchemy is the process of transforming anxious, heavy thoughts into lighter, more functional perceptions. It involves actively redefining the meaning you assign to triggering experiences."
+  - q: "Can changing my perception really reduce anxiety?"
+    a: "Yes, because anxiety is often fueled by your perception of a situation rather than the situation itself. By reclaiming authority over that perception, you directly influence your emotional response and break the cycle."
+
 ---
 ✨ **Explore more from Sparklebox:**
 

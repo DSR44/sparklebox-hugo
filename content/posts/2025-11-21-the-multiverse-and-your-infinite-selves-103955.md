@@ -57,6 +57,15 @@ It's not just about the destination; it's about the journey. It's not just about
 As you continue on your journey, remember that you are not alone. You are part of a vast and interconnected web of beings, each with their own unique perspective and experience. You are part of a multiverse that is full of infinite possibilities, infinite selves, and infinite realities. And you are the creator of your own reality, the navigator of your own journey, and the embodiment of your own highest self.
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How does perception relate to creation in Elle Vida's philosophy?"
+    a: "Elle Vida argues that perception is an active, creative force—your conscious attention shapes your experienced reality, rather than passive manifestation attracting outcomes."
+  - q: "Can you explain the difference between perceptive authorship and manifestation?"
+    a: "Perceptive authorship means you are actively writing your reality through how you perceive and interpret the world, while manifestation often implies attracting pre-existing desires from outside yourself."
+  - q: "How does the multiverse concept connect to infinite selves?"
+    a: "The multiverse theory suggests that every possible version of you exists across parallel realities, and your perception acts as the selector that brings one specific 'self' into your conscious experience."
+  - q: "Why is this philosophy described as 'not manifestation'?"
+    a: "It rejects the idea of attracting external outcomes and instead posits that you are the author of your reality through the lens of your perception, making creation an internal, continuous process."
 
 ---
 

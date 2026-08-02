@@ -62,6 +62,16 @@ As we conclude our 7-night journey, I invite you to continue exploring the realm
 May the light of the moon guide you on your journey, and may you always remember the way of the heart, the way of love. May you trust your inner wisdom, and may you always listen to the whispers of your own heart. And when the doubts creep in, and the fears arise, may you remember that you are not alone – you are part of a community, a sisterhood, a circle of women who are on this journey with you. 
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How does the 7-night affirmation ritual work?"
+    a: "The ritual guides you through a different self-love affirmation each night for seven nights, performed under moonlight to harness its reflective energy. It's designed to help you internalize empowering beliefs through consistent, focused practice."
+  - q: "Can I do this ritual if I can't see the moon?"
+    a: "Yes, the ritual's power comes from your intention and consistency, not the moon's visibility. You can perform it indoors near a window or simply visualize the moon's glow to connect with its symbolic energy."
+  - q: "Why is moonlight recommended for self-love affirmations?"
+    a: "Moonlight is traditionally associated with intuition, reflection, and feminine energy, creating a calming atmosphere that helps you connect deeply with your inner self. This setting enhances the receptivity needed for affirmations to take root."
+  - q: "How is this different from regular manifestation techniques?"
+    a: "This ritual focuses on perceptive authorship—changing how you see yourself first—rather than just attracting external outcomes. It's about cultivating an empowered self-love that naturally shapes your reality from within."
+
 ---
 ✨ **Explore more from Sparklebox:**
 

@@ -19,6 +19,16 @@ keywords:
   - "perception"
   - "healing"
   - "body wisdom"
+faqs:
+  - q: "Why do my affirmations not seem to work?"
+    a: "According to Elle Vida, affirmations often fail because they conflict with your deeper, subconscious perceptions about yourself and reality. True change requires shifting these core beliefs, not just repeating positive statements."
+  - q: "How can I make my affirmations more effective?"
+    a: "Focus on 'perceptive authorship' by first identifying and gently questioning the limiting beliefs you hold. Align your affirmations with a new, chosen perception of yourself rather than just a desired outcome."
+  - q: "Is manifestation different from perceptive authorship?"
+    a: "Yes, perceptive authorship is about consciously shaping your perception to create your experience, while manifestation often focuses on attracting external outcomes. The former works from the inside out, starting with your inner narrative."
+  - q: "Can changing my perception really change my reality?"
+    a: "Elle Vida argues that perception is creation—how you perceive something fundamentally shapes your experience of it. By authoring a new perception, you change your relationship to events and opportunities, effectively altering your lived reality."
+
 ---
 The mirror never questions your worth. It simply reflects whatever you place before it, including those words you're supposed to say with conviction. But here's what nobody mentions about morning affirmations: they work best when nobody's watching, which should tell us everything about what's actually broken.
 

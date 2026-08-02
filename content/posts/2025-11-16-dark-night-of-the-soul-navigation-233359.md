@@ -59,6 +59,16 @@ So, my friend, I invite you to join me on this journey. To navigate the dark nig
 As you continue on your own journey, I offer you these final words of wisdom: ease is not avoidance, ease is alignment. Ease is the state where your inner frequency and your outer reality finally agree. So, my friend, I invite you to find ease in the darkness, to find alignment in the unknown, and to trust in the wisdom of your own soul. May you navigate the dark night of the soul with courage, with faith, and with an open heart. May you discover the power of transformation, the alchemy of the soul, and the magic of your own inner wisdom.
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How do you navigate through a dark night of the soul?"
+    a: "Elle Vida suggests navigating it through perceptive authorship—consciously choosing how you interpret and frame your experience rather than trying to manifest your way out of it."
+  - q: "What is the difference between perceptive authorship and manifestation?"
+    a: "Perceptive authorship focuses on actively shaping your perception of reality, while manifestation focuses on attracting desired outcomes. The Sparklebox philosophy emphasizes that your perception itself is the creative act."
+  - q: "Can changing your perception really help during a spiritual crisis?"
+    a: "Yes, according to Elle Vida's philosophy, because perception is creation. How you author the story of your dark night directly shapes the experience and its transformation."
+  - q: "Why does Sparklebox call it 'perceptive authorship'?"
+    a: "The term highlights that you are the author of your perceptual experience. It's not passive acceptance or wishful thinking, but an active, creative engagement with how you frame your reality."
+
 ---
 ✨ **Explore more from Sparklebox:**
 

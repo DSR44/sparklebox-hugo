@@ -149,6 +149,15 @@ It is the doorway through which the world arrives—
 and doorways, as you now remember, are for walking through, not for staring at.
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How can I tell which brainwave state I'm in without using a device?"
+    a: "You can identify your current cognitive frequency by paying attention to your physical sensations, mental clarity, and emotional state. For example, a racing mind with scattered thoughts typically indicates high-beta activity, while a calm, focused awareness suggests alpha waves."
+  - q: "Are there simple signs that I'm operating at a low cognitive frequency?"
+    a: "Yes, common signs include feeling mentally foggy, sluggish, or deeply relaxed, which often corresponds to theta or delta brainwave states. You might also experience a sense of timelessness or have difficulty concentrating on detailed tasks."
+  - q: "Can I shift my cognitive frequency using only my body and breath?"
+    a: "Absolutely. Techniques like deep diaphragmatic breathing, specific postures, or mindful movement can directly influence your brainwave state, helping you transition from high-stress beta to more relaxed alpha or theta frequencies."
+  - q: "Why does knowing my cognitive frequency matter for daily life?"
+    a: "Understanding your current frequency helps you align your activities with your mental state for greater efficiency and well-being. For instance, creative work is best done in alpha/theta, while analytical tasks require a focused beta state."
 
 ---
 

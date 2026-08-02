@@ -19,6 +19,16 @@ keywords:
   - "perception"
   - "healing"
   - "body wisdom"
+faqs:
+  - q: "How does perception create money according to Elle Vida?"
+    a: "Elle Vida argues that your perception actively shapes your financial reality, not through passive wishful thinking, but through conscious authorship of how you see and interact with money already present in your life."
+  - q: "Can you give an example of money I'm already magneticizing?"
+    a: "It could be the unexpected refund, the overlooked side income, or the value in your skills you haven't monetized—Elle Vida suggests these are forms of money you're already attracting but may be dismissing or ignoring."
+  - q: "What's the difference between perceptive authorship and manifestation?"
+    a: "Perceptive authorship is an active, grounded practice of consciously choosing how you perceive and engage with existing financial flows, whereas manifestation often focuses on attracting something not yet present through belief alone."
+  - q: "How can I start noticing the money I'm already magneticizing?"
+    a: "Begin by auditing your daily financial interactions with curiosity, not judgment—track small inflows, value exchanges, and opportunities you typically overlook to shift your perception toward abundance that's already there."
+
 ---
 Something strange happens when you check your bank balance at 2 AM. The numbers don't change, but the story you're telling about them does. And here's the part nobody mentions: you're the author of that story, the narrator, and the only reader who matters. The rest is just static.
 

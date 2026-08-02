@@ -43,6 +43,15 @@ In the stillness of the night, when the world is quiet, and the stars are shinin
 You don't need to become someone else. You don't need to fix yourself. You only need to notice: What am I repeatedly perceiving myself to be? That question alone can open a door. And once curiosity returns, reality is already shifting. The world is already changing. You are already becoming. And so, I leave you with this: Perception is not a mirror of the world. It is the doorway through which the world arrives. What will you create today?
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How does Sparklebox define perceptive creation?"
+    a: "Sparklebox defines perceptive creation as the philosophy that your perception actively shapes reality, making you the author of your experience rather than a passive observer."
+  - q: "Who is Elle Vida and what is her role at Sparklebox?"
+    a: "Elle Vida is a thought leader and writer for Sparklebox, known for her insights on perceptive authorship and the philosophy of creation."
+  - q: "Can you explain the difference between perceptive creation and manifestation?"
+    a: "Perceptive creation focuses on authoring your reality through conscious perception, while manifestation often emphasizes attracting external outcomes through intention."
+  - q: "Why is the phrase 'I Am Before the World' significant in Sparklebox's philosophy?"
+    a: "It signifies that your core identity and perception exist prior to external circumstances, establishing you as the foundational creator of your experience."
 
 ---
 

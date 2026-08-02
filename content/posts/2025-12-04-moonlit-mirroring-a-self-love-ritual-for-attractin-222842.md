@@ -40,6 +40,15 @@ In the end, it's not about finding love outside, but about cultivating it within
 And so, I'll leave you with this: may you, too, find your way back to yourself, to the love that's always waiting within. May you, too, feel the warmth of your own heart, the tenderness of your own soul, and the depth of your own love. May you, too, remember that you are enough, just as you are, and that you are worthy of love and acceptance, not because of what you do or who you are to others, but simply because you exist.
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How does the moonlit mirroring ritual help attract true love?"
+    a: "This ritual uses mental alchemy to shift your self-perception, which in turn changes how you experience and attract love. By aligning your inner world under the moon's reflective energy, you architect a reality where true love can find you."
+  - q: "Can I do the moonlit mirroring ritual without a physical mirror?"
+    a: "Yes, the core of the ritual is about internal reflection and perception, not the physical object. You can use any reflective surface like water or simply visualize the mirroring process in your mind's eye."
+  - q: "Why is moonlight specifically used for this self-love ritual?"
+    a: "Moonlight is traditionally associated with reflection, intuition, and feminine energy, making it ideal for rituals focused on inner perception and emotional alchemy. Its gentle, receptive quality helps amplify the work of seeing and loving your true self."
+  - q: "How often should I practice the moonlit mirroring ritual for best results?"
+    a: "Consistency is more important than frequency; practicing during the full moon or new moon phases can align with natural cycles of release and intention-setting. Many find that a weekly or monthly practice deepens the self-love and attraction process over time."
 
 ---
 

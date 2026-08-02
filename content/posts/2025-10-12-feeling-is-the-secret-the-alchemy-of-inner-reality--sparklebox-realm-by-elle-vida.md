@@ -16,6 +16,16 @@ cover:
   image: "/generic-post-images/leonardo-51.jpg"
   alt: "Feeling Is the Secret — The Alchemy of Inner Reality · Sparklebox Realm by Elle Vida"
   caption: "Elle Vida | Sparklebox"
+faqs:
+  - q: "How does feeling relate to creating your reality?"
+    a: "According to Elle Vida, your dominant feelings act as a creative force, shaping your inner and outer reality through a process she calls perceptive authorship."
+  - q: "Can you explain the concept of 'perceptive authorship'?"
+    a: "Perceptive authorship is the idea that you are the active author of your life's story through the conscious direction of your perception and the feelings it generates."
+  - q: "Why is feeling considered the secret in manifestation?"
+    a: "Feeling is the secret because it is the emotional energy that impresses upon your subconscious mind, which then works to externalize those feelings as your lived experience."
+  - q: "How can I apply the alchemy of inner reality to my life?"
+    a: "You apply it by deliberately cultivating the feelings of your desired reality in your imagination, treating your inner world as the primary creative workshop."
+
 ---
 
 ## ✨ *Feeling Is the Secret* — The Alchemy of Inner Resonance

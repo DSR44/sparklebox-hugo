@@ -45,6 +45,15 @@ As I sit in the stillness, surrounded by the quiet of the night, I'm reminded of
 Perception is not a mirror of the world. It is the doorway through which the world arrives. And it's here, in this doorway, that we find the power to create, to shape, and to reimagine the reality that surrounds us. We don't need to become someone else. We don't need to fix ourselves. We only need to notice: What am I repeatedly perceiving myself to be? That question alone can open a door. And once curiosity returns, reality is already shifting.
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How do our beliefs shape the reality we experience?"
+    a: "Our beliefs act as a filter, influencing what we notice, how we interpret events, and the actions we take, which in turn creates our lived experience. This is the core idea of perception architecture—our internal mental models construct our external world."
+  - q: "Can changing my mindset actually change my circumstances?"
+    a: "Yes, through a process often called mental alchemy, shifting your core beliefs can alter your perceptions and behaviors, leading to different choices and outcomes. This doesn't mean ignoring reality, but actively reshaping your relationship to it."
+  - q: "Why does perception come before reality in this context?"
+    a: "Because we never experience the world directly; we experience our brain's interpretation of sensory data, which is heavily colored by our existing beliefs and expectations. Therefore, the reality we respond to is first constructed by our perception."
+  - q: "How can I start applying reality architecture in my daily life?"
+    a: "Begin by observing your automatic thoughts and beliefs about a situation without judgment. Then, consciously question their validity and experiment with adopting a more empowering perspective to see how it changes your emotional response and actions."
 
 ---
 

@@ -48,6 +48,15 @@ Perception is not a mirror of the world. It is the doorway through which the wor
 You don't need to become someone else. You don't need to fix yourself. You only need to notice: What am I repeatedly perceiving myself to be? That question alone can open a door. And once curiosity returns, reality is already shifting.
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How does the dark feminine help women reclaim their power?"
+    a: "The dark feminine encourages embracing shadow aspects of self—intuition, mystery, and emotional depth—rather than suppressing them. This integration allows women to reclaim authentic power that isn't defined by external approval or societal expectations."
+  - q: "Who is Elle Vida and what is perceptive authorship?"
+    a: "Elle Vida is a writer and philosopher featured in Sparklebox who explores perception as a creative force. Perceptive authorship is her concept of actively shaping reality through conscious perception, distinct from passive manifestation techniques."
+  - q: "Why is the dark feminine important in modern philosophy?"
+    a: "The dark feminine challenges traditional power structures by valuing qualities often marginalized in patriarchal systems, like intuition and emotional intelligence. It offers a framework for personal empowerment that integrates rather than rejects complexity."
+  - q: "Can reclaiming dark feminine energy improve self-expression?"
+    a: "Yes, embracing dark feminine energy often leads to more authentic self-expression by releasing the pressure to conform to 'light' or pleasing personas. It allows individuals to express their full range of emotions and perspectives without self-censorship."
 
 ---
 

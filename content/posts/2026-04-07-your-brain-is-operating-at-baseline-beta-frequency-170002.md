@@ -16,6 +16,16 @@ cover:
   alt: "Your brain is operating at Baseline Beta frequency — and you probably never chose the upgrade"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false
+faqs:
+  - q: "How can I tell if my brain is operating at baseline beta frequency?"
+    a: "You might experience persistent mental chatter, difficulty relaxing, or a sense of being constantly 'on alert.' A feeling of mental fatigue without deep focus is also a common sign."
+  - q: "Are there risks to attempting a frequency upgrade on my own?"
+    a: "Trying to force a shift without proper guidance can lead to anxiety or disorientation. It's generally recommended to explore these states through established, mindful practices like meditation."
+  - q: "Does a frequency upgrade mean I'll have to give up coffee?"
+    a: "Not necessarily, but you may find your relationship with stimulants changes. An upgraded frequency often brings natural energy, which can reduce the perceived need for external stimulants."
+  - q: "Where can I learn more about the methods for upgrading my brain's frequency?"
+    a: "The full article by Elle Vida explores the concept and touches on practices. For deeper techniques, look into guided neurofeedback, specific meditation protocols, or frequency-following response audio programs."
+
 ---
 Your brain came pre-installed.  
 You never pressed accept.  

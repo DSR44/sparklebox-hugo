@@ -60,6 +60,15 @@ The version of you reading this at 2am already knows this. That version has been
 But which version wakes up tomorrow morning? The one that remembers — or the one that forgets again?
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How does theta brainwave state affect creativity?"
+    a: "In theta state, your brain shifts from analytical processing to a more fluid, generative mode, which is where creative insights and novel ideas often emerge. This relaxed yet focused state allows for deeper subconscious connections to surface."
+  - q: "Can you explain the difference between performing and generating in brain states?"
+    a: "Performing refers to the active, focused beta state where you execute tasks, while generating occurs in the theta state where the brain creates new ideas and solutions without conscious effort. It's like switching from doing to allowing inspiration to flow."
+  - q: "Why is theta state important for personal growth?"
+    a: "Theta state facilitates access to the subconscious mind, helping to reprogram limiting beliefs and enhance intuition, which supports personal transformation. It's a key frequency for deep learning and emotional healing."
+  - q: "How can I access theta brainwaves more easily?"
+    a: "You can access theta through meditation, deep relaxation techniques, or activities like light exercise and creative visualization. Consistent practice helps your brain enter this state more readily over time."
 
 ---
 

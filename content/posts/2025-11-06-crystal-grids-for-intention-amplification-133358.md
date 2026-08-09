@@ -56,6 +56,16 @@ Remember, it's not about the stones; it's about the energy we infuse into the gr
 In the stillness of the night, when the world is hushed and the stars twinkle like diamonds in the sky, I'll be here, guiding you, supporting you, and walking alongside you on this mystical path 🌟. May our crystal grids become a reflection of our deepest desires, our highest potential, and our most profound connection to the universe 🔮.
 
 © 2026 Sparklebox | Written by Elle Vida
+faqs:
+  - q: "How do crystal grids amplify intentions?"
+    a: "Crystal grids work by arranging stones in sacred geometric patterns to create a unified energy field. This structure is believed to focus and magnify the specific intention you program into it."
+  - q: "Can you explain the difference between manifestation and perceptive authorship?"
+    a: "Manifestation often focuses on attracting external outcomes, while perceptive authorship, as taught by Elle Vida, is about consciously shaping your inner perception to create your reality. It's a shift from asking to authoring your experience from within."
+  - q: "What crystals are best for a beginner's intention grid?"
+    a: "Clear quartz is an excellent master stone for any grid due to its amplifying properties. Pair it with a stone that matches your specific intention, like rose quartz for love or citrine for abundance."
+  - q: "How do I activate a crystal grid after setting it up?"
+    a: "Activation typically involves using a clear quartz point to trace the grid's lines, connecting the stones while stating your intention aloud. This ritual is said to 'turn on' the grid's unified energy field."
+
 ---
 ✨ **Explore more from Sparklebox:**
 

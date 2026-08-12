@@ -21,7 +21,7 @@ cover:
   caption: "Elle Vida | Sparklebox"
 ---Bioluminescent Dream Affirmations
 
-# Bioluminescent Dream Affirmations
+## Bioluminescent Dream Affirmations
 
 ## A two-part liminal journey through quantum corridors and dream-coded consciousness
 
@@ -66,3 +66,8 @@ cover:
 💭 This was only the beginning...
 
 Step into the [**MuseBox**](https://www.sparklebox.blog/%E2%9C%A8-the-musebox/) — where your next vision, mantra, or whispering spell is already waiting.
+## Related reading
+
+- [crystalline affirmations for consciousness](https://www.sparklebox.blog/posts/2025/07/bioluminescent-dreamcodes-crystalline-affirmations-for-quantum-consciousness/)
+- [how possibilities become reality](https://www.sparklebox.blog/posts/2026/03/how-a-possibility-becomes-a-reality-without-force/)
+- [today's sparkle affirmation](https://www.sparklebox.blog/posts/2025/07/🌙✨-a-whimsy-of-light-todays-sparkle-affirmation/)

@@ -19,7 +19,7 @@ cover:
 
 Your browser does not support the audio element.
 
-# ✨ The Evolution of Sparklebox: From Assumptions to Alchemy
+## ✨ The Evolution of Sparklebox: From Assumptions to Alchemy
 
 *By Elle Vida | Sparklebox Series*
 

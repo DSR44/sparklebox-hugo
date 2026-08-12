@@ -21,7 +21,7 @@ cover:
   image: "/pinterest-images/8224887671_feminine-power-lifestyle.png"
   alt: "18 Powerful Mindset Shifts You Need to Embrace for Ultimate Success!"
   caption: "Elle Vida | Sparklebox"
----# 
+---## 
 
 ![18 Powerful Mindset Shifts You Need to Embrace for Ultimate Success!](https://files.getpinmaker.com/generation/9a27bbcc-d869-428b-a142-587b010f5f1e.webp)
 

@@ -19,7 +19,7 @@ cover:
   caption: "Elle Vida | Sparklebox"
 ---🌟 Base Class 6 — Unlock Your Potential: 5 Secrets to Boost Confidence and Productivity | Elle Vida – Sparklebox
 
-# 🌟 Base Class 6 — Unlock Your Potential: 5 Secrets to Boost Confidence and Productivity
+## 🌟 Base Class 6 — Unlock Your Potential: 5 Secrets to Boost Confidence and Productivity
 
 *By Elle Vida | Sparklebox Base Class Series*
 

@@ -22,7 +22,7 @@ cover:
  tag is ignored -->
 
 Awakening Affirmations
-# ✨ Sacred Transformation — Mysteries, Whispered Alignments
+## ✨ Sacred Transformation — Mysteries, Whispered Alignments
 
 Sparklebox • Daily Dreamcore Rituals
 

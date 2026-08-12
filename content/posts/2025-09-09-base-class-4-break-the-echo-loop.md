@@ -17,7 +17,7 @@ cover:
   image: "/pinterest-images/8224694061_light-within-mindset.png"
   alt: "Base Class 4: Break the Self-Sabotage Loop"
   caption: "Elle Vida | Sparklebox"
----# 
+---## 
 ✨ BASE CLASS — CHAPTER FOUR
 
 ## 

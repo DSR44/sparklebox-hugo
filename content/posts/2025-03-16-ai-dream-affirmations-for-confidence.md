@@ -23,7 +23,7 @@ cover:
   image: "/generic-post-images/crystal-sparklebox_crystal_a_colossal_crystalline_chamber__1013.jpg"
   alt: "AI Dream Affirmations for Confidence"
   caption: "Elle Vida | Sparklebox"
----# Step Into Your Radiance: 
+---## Step Into Your Radiance: 
 
 A Surreal Journey to Unshakable Confidence
 

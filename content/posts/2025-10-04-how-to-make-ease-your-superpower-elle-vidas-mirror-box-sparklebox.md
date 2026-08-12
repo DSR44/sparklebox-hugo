@@ -19,7 +19,7 @@ cover:
   caption: "Elle Vida | Sparklebox"
 ---How to Make Ease Your Superpower | Elle Vida's Mirror Box – Sparklebox
 
-# ✨ How to Make Ease Your Superpower
+## ✨ How to Make Ease Your Superpower
 
 *By Elle Vida | Mirror Box Series*
 

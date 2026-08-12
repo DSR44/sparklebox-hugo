@@ -22,7 +22,7 @@ cover:
 
 ![Radiant Self Feature Image](/whimsy__box.jpg)
 
-# 
+## 
   Radiant Self: 20 Affirmations to Illuminate Your Path
 
   "Dear Sparkle Soul,"

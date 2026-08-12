@@ -23,7 +23,7 @@ cover:
   caption: "Elle Vida | Sparklebox"
 ---✨ 5 Spiritual Alchemy Affirmations for Transformation ✨ | Elle Vida – Sparklebox
 
-# ✨ 5 Spiritual Alchemy Affirmations for Transformation ✨
+## ✨ 5 Spiritual Alchemy Affirmations for Transformation ✨
 
 *By Elle Vida | Sparklebox Series*
 

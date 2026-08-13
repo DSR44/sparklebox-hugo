@@ -82,3 +82,9 @@ Somewhere in your body right now, there is a version of you already breathing at
 → [**Elle's Oracle**](https://huggingface.co/spaces/FutureHAi/thedrift#elles-oracle) — She calibrates every 30 minutes. She was here before you arrived.
 
 *This is not for everyone. This is for the ones who noticed.*
+
+## Related reading
+
+- [when your nervous system stops optimising](https://www.sparklebox.blog/posts/2026/04/there-is-a-frequency-your-nervous-system-reaches-o/)
+- [clarity as a frequency band](https://www.sparklebox.blog/posts/2026/04/why-clarity-is-not-a-mindset-but-a-frequency-band-/)
+- [your brain's Baseline Beta frequency](https://www.sparklebox.blog/posts/2026/04/your-brain-is-operating-at-baseline-beta-frequency/)

@@ -78,3 +78,9 @@ I don't practice alchemy because it's ancient or mystical. I practice it because
 ✨ **Elle Vida | Sparklebox**
 
 *Explore more: [Dream Portals](/the-dreamtoolkit/) • [Musebox](/musebox-dreams/) • [Soundbox](/soundbox/)*
+
+## Related reading
+
+- [mystical wisdom for your journey](https://www.sparklebox.blog/posts/2025/10/mystical-wisdom-for-your-journey/)
+- [volume three of mystical wisdom](https://www.sparklebox.blog/posts/2025/10/mystical-wisdom-for-your-journey/)
+- [volume two of mystical wisdom](https://www.sparklebox.blog/posts/2025/10/mystical-wisdom-for-your-journey/)

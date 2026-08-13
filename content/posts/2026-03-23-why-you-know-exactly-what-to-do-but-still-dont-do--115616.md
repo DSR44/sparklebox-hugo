@@ -79,3 +79,9 @@ faqs:
 • [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/) — Mental Alchemy Guide
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals
 • [Soundbox](/soundbox/) — Healing Frequencies
+
+## Related reading
+
+- [528 Hz and emotional healing](https://www.sparklebox.blog/posts/2026/04/the-frequency-of-forgetting-what-528-hz-actually-h/)
+- [outgrowing the script you follow](https://www.sparklebox.blog/posts/2025/09/what-if-youre-not-lost-just-outgrowing-the-script/)
+- [hurting even after doing everything right](https://www.sparklebox.blog/posts/2026/04/why-you-still-hurt-even-after-you-did-everything-r/)

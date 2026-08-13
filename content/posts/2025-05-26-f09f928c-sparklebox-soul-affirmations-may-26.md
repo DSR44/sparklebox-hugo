@@ -72,3 +72,9 @@ and the dream continues — wherever you look with open eyes.
 💭 This was only the beginning...
 
 Step into the [**MuseBox**](https://www.sparklebox.blog/posts/) — where your next vision, mantra, or whispering spell is already waiting.
+
+## Related reading
+
+- [divine affirmation sparklebox](https://www.sparklebox.blog/posts/2025/06/✨📦-manifestation-masterpieces-a-sparklebox-of-divine-affirmations/)
+- [AI dream affirmations](https://www.sparklebox.blog/posts/2025/03/ai-dream-affirmations-for-confidence/)
+- [unlocking your inner sparklebox](https://www.sparklebox.blog/posts/2025/06/🗝️-unlocking-your-inner-sparklebox/)

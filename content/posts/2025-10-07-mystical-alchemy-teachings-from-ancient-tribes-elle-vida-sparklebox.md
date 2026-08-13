@@ -112,3 +112,8 @@ Here in the Sparklebox realm, we carry that torch forward — through language, 
 Will you begin with breath, or with fire? With word, or with silence?
 
 *✨ Step through the mirror — and let the alchemy begin. ✨*
+## Related reading
+
+- [loneliness in a numb world](https://www.sparklebox.blog/posts/2025/09/loneliness-in-a-numb-world-elle-vidas-mirror-box/)
+- [making ease your superpower](https://www.sparklebox.blog/posts/2025/10/how-to-make-ease-your-superpower-elle-vidas-mirror-box-sparklebox/)
+- [the fire of release](https://www.sparklebox.blog/posts/2025/10/thehiddenworkfire/)

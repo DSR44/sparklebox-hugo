@@ -51,3 +51,9 @@ faqs:
 ✨ **Elle Vida | Sparklebox**
 
 *Explore more: [Dream Portals](/the-dreamtoolkit/) • [Musebox](/musebox-dreams/) • [Soundbox](/soundbox/)*
+
+## Related reading
+
+- [secrets of 3 AM](https://www.sparklebox.blog/posts/2025/10/awakening-to-the-mystical-hour-unveiling-the-secre/)
+- [reclaiming authority over perception](https://www.sparklebox.blog/posts/2026/03/the-anxiety-loop-how-to-reclaim-authority-over-you/)
+- [full moon soulmate guide](https://www.sparklebox.blog/posts/2025/10/the-magnetic-heart-a-full-moon-guide-to-calling-in/)

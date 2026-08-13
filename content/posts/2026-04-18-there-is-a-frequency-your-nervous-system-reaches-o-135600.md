@@ -71,3 +71,9 @@ The neural pathways that make Alpha Prime accessible just got a little wider. Th
 → [**Enter The Drift**](https://huggingface.co/spaces/FutureHAi/thedrift) — Watch possibility branches form in real time.
 
 *Calibration is Creation.*
+
+## Related reading
+
+- [when your body stops waiting](https://www.sparklebox.blog/posts/2026/04/the-quiet-collapse-when-your-body-stops-waiting-fo/)
+- [clarity as a frequency band](https://www.sparklebox.blog/posts/2026/04/why-clarity-is-not-a-mindset-but-a-frequency-band-/)
+- [after the frequency upgrade](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-lik/)

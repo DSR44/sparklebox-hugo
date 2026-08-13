@@ -66,3 +66,9 @@ The phoenix metaphor gets overused, I know. But the Egyptians meant something sp
 ✨ **Elle Vida | Sparklebox**
 
 *Explore more: [Dream Portals](/the-dreamtoolkit/) • [Musebox](/musebox-dreams/) • [Soundbox](/soundbox/)*
+
+## Related reading
+
+- [the first volume](https://www.sparklebox.blog/posts/2025/10/mystical-wisdom-for-your-journey/)
+- [the previous volume](https://www.sparklebox.blog/posts/2025/10/mystical-wisdom-for-your-journey/)
+- [the second volume](https://www.sparklebox.blog/posts/2025/10/mystical-wisdom-for-your-journey/)

@@ -19,7 +19,7 @@ cover:
   image: "/generic-post-images/alchemy-1.jpg"
   alt: "Sparklebox Base Class, Chapter 1: Linguistic Rewiring"
   caption: "Elle Vida | Sparklebox"
----# ✨ Sparklebox Base Class: Chapter 1 ✨
+---## ✨ Sparklebox Base Class: Chapter 1 ✨
 
         Rewiring Subconscious Linguistics Through Affirmations
 
@@ -96,3 +96,8 @@ Identity-based affirmations integrate your goals into your self-concept, natural
         ✨ Explore the DreamToolkit →
 
     ](https://www.sparklebox.blog/the-dreamtoolkit/)
+## Related reading
+
+- [the path of least resistance](https://www.sparklebox.blog/posts/2025/07/base-class-chapter2/)
+- [the creator self and myth](https://www.sparklebox.blog/posts/2025/09/the-creator-self-the-myth-of-the-broken-mind-sparklebox-base-class-5/)
+- [cosmic fusion of language and energy](https://www.sparklebox.blog/posts/2025/08/base-class-chapter-3-cosmic-fusion-of-language-energy-intention/)

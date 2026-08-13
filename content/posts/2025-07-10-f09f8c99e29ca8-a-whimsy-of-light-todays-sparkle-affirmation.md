@@ -120,3 +120,8 @@ cover:
   ✨ Elle Vida 🌿
 
   [sparklebox.blog](https://sparklebox.blog)
+## Related reading
+
+- [your sparklebox gift](https://www.sparklebox.blog/posts/2025/05/💌-your-sparklebox-gift-blooming-inner-light/)
+- [when the world feels heavy](https://www.sparklebox.blog/posts/2025/07/when-the-world-feels-heavy-let-the-whimsy-clouds-hold-you/)
+- [three visualization rituals](https://www.sparklebox.blog/posts/2025/06/✨-snapspells-3-visualization-rituals-to-instantly-reclaim-your-light/)

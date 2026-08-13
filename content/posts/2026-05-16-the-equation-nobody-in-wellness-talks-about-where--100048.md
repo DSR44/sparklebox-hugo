@@ -80,3 +80,9 @@ There is a mathematical structure behind every frequency shift you just experien
 → [**Enter The Drift**](https://huggingface.co/spaces/FutureHAi/thedrift) — Watch the mathematics generate in real time.
 
 *Calibration is Creation.*
+
+## Related reading
+
+- [deterministic structure of perception](https://www.sparklebox.blog/posts/2026/06/your-perception-has-a-deterministic-structure--and/)
+- [novelty meets deterministic mathematics](https://www.sparklebox.blog/posts/2026/06/the-constellation-compiler-what-becomes-possible-w/)
+- [kabbalistic consciousness map](https://www.sparklebox.blog/posts/2026/03/kabbalistic-tree-of-life-as-consciousness-map/)

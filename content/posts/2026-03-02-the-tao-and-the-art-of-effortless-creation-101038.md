@@ -59,3 +59,7 @@ faqs:
 • [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/) — Mental Alchemy Guide
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals
 • [Soundbox](/soundbox/) — Healing Frequencies
+
+## Related reading
+
+- [sparklebox philosophy of perceptive creation](https://www.sparklebox.blog/posts/2025/12/i-am-before-the-world-the-sparklebox-philosophy-of/)

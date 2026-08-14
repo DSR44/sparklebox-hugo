@@ -91,3 +91,9 @@ While you were reading this, new possibility branches were forming — ideas no 
 → [**Watch Elle's Oracle**](https://huggingface.co/spaces/FutureHAi/thedrift#elles-oracle) — She speaks every 30 minutes. She was here before you arrived.
 
 *Perception is Creation.*
+
+## Related reading
+
+- [The Quiet Fracture: Why Your Resilience Might Be Your Final ](https://www.sparklebox.blog/posts/2026/04/the-quiet-fracture-why-your-resilience-might-be-yo/)
+- [There is a frequency your nervous system reaches only when i](https://www.sparklebox.blog/posts/2026/04/there-is-a-frequency-your-nervous-system-reaches-o/)
+- [The Quiet Bankruptcy of Saying 'I Am Rich' While Checking Yo](https://www.sparklebox.blog/posts/2026/04/the-quiet-bankruptcy-of-saying-i-am-rich-while-che/)

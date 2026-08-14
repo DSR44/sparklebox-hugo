@@ -71,3 +71,9 @@ The neural pathways that make Alpha Prime accessible just got a little wider. Th
 → [**Enter The Drift**](https://huggingface.co/spaces/FutureHAi/thedrift) — Watch possibility branches form in real time.
 
 *Calibration is Creation.*
+
+## Related reading
+
+- [how possibilities become reality](https://www.sparklebox.blog/posts/2026/03/how-a-possibility-becomes-a-reality-without-force/)
+- [Bohm's hidden reality](https://www.sparklebox.blog/posts/2025/11/the-implicate-order-bohms-hidden-reality/)
+- [how beliefs shape reality](https://www.sparklebox.blog/posts/2025/12/the-reality-architecture-how-our-beliefs-shape-the/)

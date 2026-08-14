@@ -137,3 +137,8 @@ Unlock the complete Fire chapter including:
 *"The Hidden Work™ is more than a philosophy — it's a living practice of modern alchemy."*
 
 Already a subscriber? Log in
+## Related reading
+
+- [loneliness in a numb world](https://www.sparklebox.blog/posts/2025/09/loneliness-in-a-numb-world-elle-vidas-mirror-box/)
+- [ancient alchemy teachings](https://www.sparklebox.blog/posts/2025/10/mystical-alchemy-teachings-from-ancient-tribes-elle-vida-sparklebox/)
+- [making ease your superpower](https://www.sparklebox.blog/posts/2025/10/how-to-make-ease-your-superpower-elle-vidas-mirror-box-sparklebox/)

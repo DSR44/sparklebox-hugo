@@ -90,3 +90,8 @@ With power,
 
 > ✨ *Try one SnapSpell today. Say it. See it. Feel the shift.*
 💌 *Want more rituals like this? Subscribe to Sparklebox and receive dreamy tools for transformation, straight from the Dreamscape.*
+## Related reading
+
+- [your Sparklebox gift](https://www.sparklebox.blog/posts/2025/05/💌-your-sparklebox-gift-blooming-inner-light/)
+- [reclaim authority over perception](https://www.sparklebox.blog/posts/2026/03/the-anxiety-loop-how-to-reclaim-authority-over-you/)
+- [5-minute morning rituals](https://www.sparklebox.blog/posts/2025/10/the-sacred-art-of-awakening-5-minute-morning-ritua/)

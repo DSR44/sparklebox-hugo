@@ -63,3 +63,8 @@ And in that shift, life softened.Reality began to echo my gentler frequencies.Th
 - [Dream Toolkit Portals](/the-dreamtoolkit/)
 - [Musebox](/musebox-dreams/)
 - [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/)
+## Related reading
+
+- [the evolution of Sparklebox](https://www.sparklebox.blog/posts/2025/10/from-assumptions-to-alchemy-the-evolution-of-sparklebox/)
+- [open your inner oasis](https://www.sparklebox.blog/posts/2025/03/open-your-inner-oasis/)
+- [the 369 method](https://www.sparklebox.blog/posts/2025/10/the-369-method-teslas-manifestation-secret/)

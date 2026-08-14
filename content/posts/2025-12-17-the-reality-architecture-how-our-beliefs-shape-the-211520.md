@@ -62,3 +62,9 @@ faqs:
 • [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/) — Mental Alchemy Guide
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals
 • [Soundbox](/soundbox/) — Healing Frequencies
+
+## Related reading
+
+- [how possibility becomes reality](https://www.sparklebox.blog/posts/2026/03/how-a-possibility-becomes-a-reality-without-force/)
+- [Bohm's hidden implicate order](https://www.sparklebox.blog/posts/2025/11/the-implicate-order-bohms-hidden-reality/)
+- [the Sparklebox philosophy](https://www.sparklebox.blog/posts/2025/12/i-am-before-the-world-the-sparklebox-philosophy-of/)

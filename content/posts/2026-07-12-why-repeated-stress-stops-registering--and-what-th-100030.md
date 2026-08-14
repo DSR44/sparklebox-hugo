@@ -86,3 +86,9 @@ What you felt while reading — the numbness, the threshold, the adapted frequen
 → [**The Path**](/the-path/) — Map + Reset together.
 
 *The Map showed you the territory. The Reset shows you why the lock engaged.*
+
+## Related reading
+
+- [brain's tolerance to reality](https://www.sparklebox.blog/posts/2026/07/your-brain-has-a-tolerance-to-reality--here-is-wha/)
+- [theta state explained](https://www.sparklebox.blog/posts/2026/04/theta-state-is-where-your-brain-stops-performing-a/)
+- [when your body stops waiting](https://www.sparklebox.blog/posts/2026/04/the-quiet-collapse-when-your-body-stops-waiting-fo/)

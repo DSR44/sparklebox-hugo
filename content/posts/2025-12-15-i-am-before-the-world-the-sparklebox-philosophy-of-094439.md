@@ -60,3 +60,9 @@ faqs:
 • [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/) — Mental Alchemy Guide
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals
 • [Soundbox](/soundbox/) — Healing Frequencies
+
+## Related reading
+
+- [effortless creation through the Tao](https://www.sparklebox.blog/posts/2026/03/the-tao-and-the-art-of-effortless-creation/)
+- [soul affirmations for your journey](https://www.sparklebox.blog/posts/2025/05/💌-sparklebox-soul-affirmations-may-26/)
+- [unlocking your inner Sparklebox](https://www.sparklebox.blog/posts/2025/06/🗝️-unlocking-your-inner-sparklebox/)

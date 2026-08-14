@@ -56,3 +56,9 @@ faqs:
 ✨ **Elle Vida | Sparklebox**
 
 *Explore more: [Dream Portals](/the-dreamtoolkit/) • [Musebox](/musebox-dreams/) • [Soundbox](/soundbox/)*
+
+## Related reading
+
+- [cosmic energy for daily life](https://www.sparklebox.blog/posts/2025/10/test-post-cosmic-energy/)
+- [healing when you did everything right](https://www.sparklebox.blog/posts/2026/04/why-you-still-hurt-even-after-you-did-everything-r/)
+- [pocket theater for sacred energy](https://www.sparklebox.blog/posts/2025/06/✨🎭-sparklebox-pocket-theater-a-soft-stage-for-sacred-energy/)

@@ -72,3 +72,7 @@ faqs:
 • [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/) — Mental Alchemy Guide
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals
 • [Soundbox](/soundbox/) — Healing Frequencies
+
+## Related reading
+
+- [cosmic fusion of language and energy](https://www.sparklebox.blog/posts/2025/08/base-class-chapter-3-cosmic-fusion-of-language-energy-intention/)

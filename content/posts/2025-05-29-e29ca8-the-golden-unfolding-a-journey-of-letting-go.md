@@ -75,3 +75,8 @@ Trusting that each step forward is taking me closer to my true divine light.*
 💭 This was only the beginning...
 
 Step into the [**MuseBox**](https://www.sparklebox.blog/posts/) — where your next vision, mantra, or whispering spell is already waiting.
+## Related reading
+
+- [mystical wisdom for your journey](https://www.sparklebox.blog/posts/2025/10/mystical-wisdom-for-your-journey/)
+- [mystical wisdom for your journey](https://www.sparklebox.blog/posts/2025/10/mystical-wisdom-for-your-journey/)
+- [mystical wisdom for your journey](https://www.sparklebox.blog/posts/2025/10/mystical-wisdom-for-your-journey/)

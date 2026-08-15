@@ -101,3 +101,9 @@ There is a mathematical structure behind every frequency shift you just experien
 → [**Enter The Drift**](https://huggingface.co/spaces/FutureHAi/thedrift) — Watch the mathematics generate in real time.
 
 *Calibration is Creation.*
+
+## Related reading
+
+- [when thinking feels off-channel](https://www.sparklebox.blog/posts/2026/04/you-can-feel-when-your-thinking-is-running-on-the-/)
+- [perception after frequency upgrade](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-lik/)
+- [what theta state actually means](https://www.sparklebox.blog/posts/2026/04/theta-state-is-where-your-brain-stops-performing-a/)

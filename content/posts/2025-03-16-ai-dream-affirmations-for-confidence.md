@@ -56,3 +56,8 @@ For those looking to deepen their self-love practice, pairing your affirmations 
 Whether you're creating a tranquil sanctuary to play, meditate, or journal or immersing yourself in uplifting environments, the Meta Quest 3 is your gateway to discovering new ways to relax, connect, and grow. Plus, with included titles like *Batman: Arkham Shadow* and a 3-month trial of Meta Quest+, you'll find endless inspiration to fuel your inner glow.
 
 Invest in tools like this to elevate not just your affirmations, but your overall sense of well-being. Imagine meditating under a luminous starry sky you can almost touch. Why just picture it, when you can step into the dream? 🌟
+## Related reading
+
+- [dream-coded affirmations for success](https://www.sparklebox.blog/posts/2025/09/dream-coded-affirmations-for-boosting-confidence-and-achieving-success/)
+- [Elvida's dream-coded affirmations](https://www.sparklebox.blog/posts/2025/09/bioluminescent-dreams-dream-coded-affirmations-by-elvida/)
+- [affirmations for entangled realities](https://www.sparklebox.blog/posts/2025/10/quantum-mystic-dream-coded-affirmations-for-entangled-realities/)

@@ -63,3 +63,9 @@ faqs:
 ✨ **Elle Vida | Sparklebox**
 
 *Explore more: [Dream Portals](/the-dreamtoolkit/) • [Musebox](/musebox-dreams/) • [Soundbox](/soundbox/)*
+
+## Related reading
+
+- [divine affirmations for manifestation](https://www.sparklebox.blog/posts/2025/06/✨📦-manifestation-masterpieces-a-sparklebox-of-divine-affirmations/)
+- [why affirmations aren't working](https://www.sparklebox.blog/posts/2026/04/the-mirrors-secret-why-your-affirmations-keep-hitt/)
+- [feeling is the secret](https://www.sparklebox.blog/posts/2025/10/feeling-is-the-secret-the-alchemy-of-inner-reality--sparklebox-realm-by-elle-vida/)

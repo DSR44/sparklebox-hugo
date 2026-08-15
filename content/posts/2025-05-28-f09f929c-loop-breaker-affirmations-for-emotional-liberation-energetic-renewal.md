@@ -65,3 +65,8 @@ Hold this amethyst palm stone as you recite your Loop Breaker affirmations, lett
 💭 This was only the beginning...
 
 Step into the [**MuseBox**](https://www.sparklebox.blog/posts/) — where your next vision, mantra, or whispering spell is already waiting.
+## Related reading
+
+- [Sparklebox Soul affirmations](https://www.sparklebox.blog/posts/2025/05/💌-sparklebox-soul-affirmations-may-26/)
+- [AI dream affirmations for confidence](https://www.sparklebox.blog/posts/2025/03/ai-dream-affirmations-for-confidence/)
+- [shifting emotional set points](https://www.sparklebox.blog/posts/2026/03/emotional-set-points-and-how-to-shift-them/)

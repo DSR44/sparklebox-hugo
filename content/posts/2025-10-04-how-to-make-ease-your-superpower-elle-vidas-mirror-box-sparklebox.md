@@ -92,3 +92,8 @@ It's creation without resistance.
 ## 𖤐 Latest Posts
 
 © 2026 Sparklebox | Written by Elle Vida
+## Related reading
+
+- [loneliness in a numb world](https://www.sparklebox.blog/posts/2025/09/loneliness-in-a-numb-world-elle-vidas-mirror-box/)
+- [unlocking your inner sparklebox](https://www.sparklebox.blog/posts/2025/06/🗝️-unlocking-your-inner-sparklebox/)
+- [your sparklebox gift](https://www.sparklebox.blog/posts/2025/05/💌-your-sparklebox-gift-blooming-inner-light/)

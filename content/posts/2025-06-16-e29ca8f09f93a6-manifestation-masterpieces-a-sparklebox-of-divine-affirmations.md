@@ -75,3 +75,8 @@ True manifestation is **alignment, not control**. When you're in harmony with yo
 
 💫 *Craving more dreamy affirmations, surreal visuals, and poetic self-reflection?*
 ✨ *Open your next Sparklebox at Sparklebox.blog*
+## Related reading
+
+- [soul affirmations for May](https://www.sparklebox.blog/posts/2025/05/💌-sparklebox-soul-affirmations-may-26/)
+- [AI-powered confidence affirmations](https://www.sparklebox.blog/posts/2025/03/ai-dream-affirmations-for-confidence/)
+- [Tesla's 369 manifestation method](https://www.sparklebox.blog/posts/2025/10/the-369-method-teslas-manifestation-secret/)

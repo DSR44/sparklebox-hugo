@@ -66,3 +66,8 @@ As you slip into a state of heightened consciousness, remember that your subcons
 💭 This was only the beginning...
 
 Step into the [**MuseBox**](https://www.sparklebox.blog/%E2%9C%A8-the-musebox/) — where your next vision, mantra, or whispering spell is already waiting.
+## Related reading
+
+- [Elvida's dream-coded affirmations](https://www.sparklebox.blog/posts/2025/09/bioluminescent-dreams-dream-coded-affirmations-by-elvida/)
+- [affirmations for entangled realities](https://www.sparklebox.blog/posts/2025/10/quantum-mystic-dream-coded-affirmations-for-entangled-realities/)
+- [two-part ritual to rewire reality](https://www.sparklebox.blog/posts/2025/08/bioluminescent-dreamcodes-a-two-part-ritual-to-rewire-reality-through-light/)

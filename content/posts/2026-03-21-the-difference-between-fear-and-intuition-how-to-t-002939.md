@@ -53,3 +53,9 @@ faqs:
 • [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/) — Mental Alchemy Guide
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals
 • [Soundbox](/soundbox/) — Healing Frequencies
+
+## Related reading
+
+- [synchronicity vs coincidence](https://www.sparklebox.blog/posts/2025/10/synchronicity-or-coincidence-how-to-tell-the-diffe/)
+- [stimulated vs elevated mind](https://www.sparklebox.blog/posts/2026/04/the-difference-between-a-stimulated-mind-and-an-el/)
+- [imagining vs anticipating](https://www.sparklebox.blog/posts/2026/03/the-difference-between-imagining-something-and-ant/)

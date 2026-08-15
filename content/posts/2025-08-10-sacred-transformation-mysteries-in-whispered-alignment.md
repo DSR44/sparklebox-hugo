@@ -64,3 +64,8 @@ In this sacred alchemy of becoming, every breath transmutes stardust into consci
 💭 This was only the beginning...
 
 Step into the [**MuseBox**](https://www.sparklebox.blog/%E2%9C%A8-the-musebox/) — where your next vision, mantra, or whispering spell is already waiting.
+## Related reading
+
+- [sacred geometry's hidden patterns](https://www.sparklebox.blog/posts/2025/10/sacred-geometry-the-hidden-code-of-the-universe/)
+- [harnessing cosmic energy daily](https://www.sparklebox.blog/posts/2025/10/test-post-cosmic-energy/)
+- [inner transformation alchemy guide](https://www.sparklebox.blog/posts/2025/10/🌈-from-lead-to-gold-the-art-of-inner-transformation/)

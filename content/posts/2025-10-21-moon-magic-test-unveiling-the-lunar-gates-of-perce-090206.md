@@ -20,6 +20,16 @@ keywords:
   - "inner work"
   - "spiritual technology"
 lastmod: 2026-08-15
+faqs:
+  - q: "How does the Moon Magic Test reveal my lunar gates of perception?"
+    a: "The Moon Magic Test uses guided questions and lunar symbolism to map how your mind filters and constructs reality. It identifies your unique perception patterns, which Elle Vida calls 'lunar gates,' showing where mental alchemy can shift your experience."
+  - q: "Can mental alchemy really change how I perceive reality?"
+    a: "Yes, mental alchemy is the practice of consciously transforming thought patterns and beliefs. By working with your lunar gates, you can reframe perceptions and, as Elle Vida teaches, shift your experienced reality from the inside out."
+  - q: "Why does Elle Vida say perception precedes reality?"
+    a: "Elle Vida's framework suggests that our internal filters and beliefs shape what we experience as real. The Moon Magic Test helps you see these filters first, so you can architect your perception intentionally rather than reacting to circumstances."
+  - q: "Is the Moon Magic Test suitable for beginners in spiritual self-discovery?"
+    a: "Absolutely, the test is designed as an accessible entry point for anyone curious about their inner world. It provides clear, symbolic insights without requiring prior knowledge of lunar cycles or mental alchemy practices."
+
 ---
 Moon Magic Test: Unveiling the Lunar Gates of Perception
 

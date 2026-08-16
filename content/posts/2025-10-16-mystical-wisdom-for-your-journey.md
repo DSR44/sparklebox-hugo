@@ -21,7 +21,18 @@ keywords:
   - "consciousness"
   - "inner work"
   - "spiritual technology"
----**The Weight of Forgetting: How Your Body Holds the Memories You've Tried to Bury**
+faqs:
+  - q: "How does perceptive authorship differ from manifestation?"
+    a: "Perceptive authorship, as Elle Vida explains, is about actively shaping your reality through conscious perception, rather than passively attracting it. It's a creative act of framing your experience, not just wishing for outcomes."
+  - q: "Who is Elle Vida and what is her philosophy?"
+    a: "Elle Vida is the author featured in this Sparklebox essay, exploring the concept of 'Perception is Creation.' Her philosophy centers on the idea that we author our reality through the lens of our focused awareness."
+  - q: "Can you explain the 'Perception is Creation' concept?"
+    a: "This concept suggests that the act of perceiving something is an active, creative force that shapes your reality. It's not about seeing what's already there, but about the perception itself bringing a version of reality into being."
+  - q: "Where can I find the first volume of Mystical Wisdom for Your Journey?"
+    a: "Volume 1 is the predecessor to this essay and can be found on the Sparklebox blog. It likely introduces the foundational ideas that this second volume expands upon."
+
+---
+**The Weight of Forgetting: How Your Body Holds the Memories You've Tried to Bury**
 
 Do you ever feel like you're carrying a weight that isn't yours to bear? A heaviness that settles in your chest, a fatigue that clings to your bones, a sense of disconnection from the world around you? It's as if your body is holding onto memories that your mind has tried to forget. And it's not just the big traumas, the ones that leave visible scars. It's the small, everyday betrayals, the whispered lies, the subtle erosions of your sense of self. Your body remembers what your mind has forgotten, and it's time to listen to its whispers.
 

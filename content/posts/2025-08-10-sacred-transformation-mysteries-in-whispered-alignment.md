@@ -17,7 +17,18 @@ cover:
   image: "/generic-post-images/leonardo-47.jpg"
   alt: "Sacred Transformation — Mysteries in Whispered Alignment"
   caption: "Elle Vida | Sparklebox"
----background:linear-gradient(135deg,#ffffff, #efe6ff); border:1px solid var(--violet-300); color:#5a3ea2;
+faqs:
+  - q: "How does mental alchemy relate to perception architecture?"
+    a: "Mental alchemy is the inner process of transforming thought patterns, while perception architecture is the framework that shapes how you interpret reality. Together, they allow you to consciously restructure your inner world so outer experiences shift accordingly."
+  - q: "Why does perception precede reality according to Elle Vida?"
+    a: "Elle Vida teaches that your perceptual lens filters and organizes experience before it becomes your lived reality. By shifting perception at its root, you effectively reshape what manifests in your external world."
+  - q: "Can whispered alignment practices help with personal transformation?"
+    a: "Yes — whispered alignment involves quieting the conscious mind so deeper truths and intuitive guidance can surface. This subtle practice helps dissolve old mental patterns and opens space for authentic, lasting transformation."
+  - q: "How can someone begin applying sacred transformation in daily life?"
+    a: "Start by observing your habitual thought patterns without judgment and gently questioning the assumptions behind them. Over time, this awareness practice rewires your perception architecture and creates space for new, more empowering realities to emerge."
+
+---
+background:linear-gradient(135deg,#ffffff, #efe6ff); border:1px solid var(--violet-300); color:#5a3ea2;
 
  tag is ignored -->
 

@@ -19,7 +19,18 @@ keywords:
   - "alchemy"
   - "consciousness"
   - "transformation"
----I was standing in the grocery store checkout line when I felt it—that familiar tug between knowing and doing. The chocolate bar I'd promised myself I'd stop stress-eating sat right there at eye level, whispering its sweet surrender. My hand reached for it while my mind recited every reason not to. This dance again. This knowing better but not doing better.
+faqs:
+  - q: "Why do I procrastinate even when I know what to do?"
+    a: "This happens because your perception of the task creates resistance before you even start. Mental alchemy teaches that shifting how you see the task changes your ability to act on it."
+  - q: "How can perception architecture help me take action?"
+    a: "Perception architecture means redesigning how you mentally frame challenges so they feel less threatening. When your internal narrative changes, your behavior naturally follows."
+  - q: "Is knowing what to do enough to make changes in life?"
+    a: "No, knowledge alone isn't enough because your subconscious beliefs often override conscious intentions. True change requires working on the deeper layers of perception first."
+  - q: "Can mental alchemy really break procrastination cycles?"
+    a: "Yes, mental alchemy transforms your relationship with tasks by altering the emotional charge behind them. This makes action feel like a natural next step rather than a struggle."
+
+---
+I was standing in the grocery store checkout line when I felt it—that familiar tug between knowing and doing. The chocolate bar I'd promised myself I'd stop stress-eating sat right there at eye level, whispering its sweet surrender. My hand reached for it while my mind recited every reason not to. This dance again. This knowing better but not doing better.
 
 You've felt this too, haven't you? That peculiar ache of clarity without follow-through. The meditation app gathering digital dust while anxiety builds its nest in your chest. The phone number of someone you need to call burning in your contacts while guilt smolders quietly. The project that could change everything for you waiting in a folder labeled "someday."
 

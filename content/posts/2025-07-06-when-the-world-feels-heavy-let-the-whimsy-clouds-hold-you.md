@@ -21,7 +21,18 @@ cover:
   image: "/generic-post-images/leonardo-4.jpg"
   alt: "When the World Feels Heavy, Let the Whimsy Clouds Hold You"
   caption: "Elle Vida | Sparklebox"
----**Whimsy Clouds Affirmations** are gentle whispers you can return to anytime you feel heavy. Let these soft clouds hold you, guiding you back to your breath, your dreams, and your gentle becoming.
+faqs:
+  - q: "How can whimsy clouds help with feeling overwhelmed?"
+    a: "Whimsy clouds are a mental imagery tool that helps you reframe heavy emotions by shifting your perception to something light and imaginative, creating mental space to breathe."
+  - q: "Who is Elle Vida and what is mental alchemy?"
+    a: "Elle Vida is the author of this piece, and mental alchemy refers to the practice of transforming negative thoughts and perceptions into lighter, more manageable ones through intentional reframing."
+  - q: "Why does perception come before reality in this context?"
+    a: "Because how we interpret events shapes our emotional experience—changing your perception first can alter how reality feels, making it less overwhelming."
+  - q: "Can perception architecture really change how I feel?"
+    a: "Yes, by consciously redesigning how you view situations (perception architecture), you can shift your emotional response and reduce feelings of heaviness."
+
+---
+**Whimsy Clouds Affirmations** are gentle whispers you can return to anytime you feel heavy. Let these soft clouds hold you, guiding you back to your breath, your dreams, and your gentle becoming.
 
 ### ☁️ Whimsy Cloud 1
 

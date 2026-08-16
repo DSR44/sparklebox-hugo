@@ -21,7 +21,18 @@ keywords:
   - "perception"
   - "cognitive upgrade"
   - "theta state"
----Ninety-three percent of people report feeling mentally foggy at least once a week.  
+faqs:
+  - q: "How is clarity different from a mindset?"
+    a: "Clarity is a specific cognitive frequency you can tune into, not just a positive way of thinking. A mindset is a general attitude, while a frequency band is a precise state of focused awareness you can access and maintain."
+  - q: "Why do most people struggle to find clarity?"
+    a: "Most people are unconsciously tuned to a lower frequency band dominated by mental noise and distraction. This makes clarity feel elusive because they're trying to access it from the wrong mental 'station.'"
+  - q: "Can you actually change your mental frequency?"
+    a: "Yes, you can consciously shift your cognitive frequency through specific practices that quiet background noise and align your attention. It's a skill of tuning, not just hoping for a clear thought."
+  - q: "What are signs you're on the wrong frequency for clarity?"
+    a: "Key signs include persistent mental fog, difficulty making decisions, and feeling overwhelmed by options. You might also notice that clear insights only come in rare, accidental moments of calm."
+
+---
+Ninety-three percent of people report feeling mentally foggy at least once a week.  
 And yet we keep selling clarity as a mindset—as if the brain were a stubborn toddler refusing to sit in the “right” chair.  
 Mindset is a story you tell yourself.  
 Frequency is the station your neurons are literally locked into, humming the same 14–30 Hz Beta chorus while your life feels like static.  

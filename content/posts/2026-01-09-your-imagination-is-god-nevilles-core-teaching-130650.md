@@ -19,7 +19,18 @@ keywords:
   - "alchemy"
   - "consciousness"
   - "transformation"
----The moonlight finds me again tonight, as it always does when I'm ready to remember something I've been trying to forget. The soft glow of the night sky reminds me of the gentle whisper of Neville Goddard's teachings, which have been a guiding light on my own journey of self-discovery. Tonight, I want to share with you the core of his philosophy, the idea that has revolutionized my understanding of the world and my place in it: your imagination is God.
+faqs:
+  - q: "How does Neville Goddard define the role of imagination in creating reality?"
+    a: "Neville taught that your imagination is not just a creative tool but is literally God, the divine creative power within you. By consciously imagining a desired state, you are impressing that reality upon your subconscious mind, which then orchestrates its manifestation in the physical world."
+  - q: "Can you explain the concept of mental alchemy in Neville's teachings?"
+    a: "Mental alchemy is the process of transforming your inner state—your thoughts, feelings, and assumptions—to change your outer reality. It's the practice of 'feeling the wish fulfilled' in imagination, which transmutes your current perception and attracts the corresponding physical experience."
+  - q: "Why does perception precede reality according to this philosophy?"
+    a: "This principle holds that your external world is a mirror of your internal beliefs and assumptions. You do not see reality as it is; you see it as you are, so changing your perception (what you assume to be true) is the first and necessary step to changing your experienced reality."
+  - q: "How can I practically apply the idea that my imagination is God?"
+    a: "A core practice is the 'State Akin to Sleep' (SATS): before falling asleep, imagine a scene that implies your desire is already fulfilled, and feel the reality of it. By saturating your subconscious with this feeling, you impress the new reality and set its manifestation in motion."
+
+---
+The moonlight finds me again tonight, as it always does when I'm ready to remember something I've been trying to forget. The soft glow of the night sky reminds me of the gentle whisper of Neville Goddard's teachings, which have been a guiding light on my own journey of self-discovery. Tonight, I want to share with you the core of his philosophy, the idea that has revolutionized my understanding of the world and my place in it: your imagination is God.
 
 As I sit here, surrounded by the quiet of the night, I am reminded of the first time I encountered Neville's teachings. It was as if I had stumbled upon a hidden doorway, a secret passage that led me to a new dimension of understanding. The idea that my imagination was not just a tool for creative expression, but a powerful force that could shape my reality, was both exhilarating and terrifying. It was like being given the keys to a kingdom, with the freedom to create and manifest my deepest desires.
 

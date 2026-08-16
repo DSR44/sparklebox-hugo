@@ -21,7 +21,18 @@ keywords:
   - "perception"
   - "cognitive upgrade"
   - "theta state"
----Remember when you were a kid and you could stare at a puddle for twenty minutes, completely absorbed by the way light fractured into colors across the surface? No one told you to do this. No app tracked your attention span. You just... were there. Watching something happen that you couldn't explain but somehow understood.
+faqs:
+  - q: "How does deterministic math relate to consciousness in wellness?"
+    a: "The blog explores how mathematical principles, which are fixed and predictable, might intersect with the fluid, subjective experience of consciousness, suggesting a framework for understanding cognitive patterns."
+  - q: "Can math explain consciousness according to Elle Vida?"
+    a: "Elle Vida proposes that deterministic equations can model aspects of consciousness, offering a unique perspective within her Frequency Upgrade series on cognitive enhancement."
+  - q: "Why is the equation between math and consciousness rarely discussed in wellness?"
+    a: "Wellness often focuses on holistic or spiritual approaches, so incorporating deterministic math challenges conventional views and bridges science with subjective experience."
+  - q: "What does 'The Frequency Upgrade' series cover about cognitive math?"
+    a: "It delves into how mathematical structures underpin cognitive processes, aiming to upgrade mental frameworks through a blend of logic and consciousness exploration."
+
+---
+Remember when you were a kid and you could stare at a puddle for twenty minutes, completely absorbed by the way light fractured into colors across the surface? No one told you to do this. No app tracked your attention span. You just... were there. Watching something happen that you couldn't explain but somehow understood.
 
 That state — the one where time folded in on itself — wasn't mindfulness. It was a different frequency. One we've forgotten how to access.
 

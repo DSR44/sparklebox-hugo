@@ -19,7 +19,18 @@ keywords:
   - "mysticism"
   - "consciousness"
   - "inner work"
----You know what's wild? The Mayans predicted that 2025 would be a year of massive transformation, and I'm not just talking about the usual New Year's resolutions. Like, have you ever noticed how certain years feel like a collective awakening, where everyone's suddenly questioning the status quo and seeking more meaningful connections? That's what the Mayans were tapping into with their calendar system.
+faqs:
+  - q: "How does the Mayan calendar apply to the year 2025?"
+    a: "The Mayan calendar's Tzolk'in and Haab' cycles create unique energy signatures for each day, which can be interpreted to understand the overarching themes and opportunities of 2025. This wisdom helps align personal intentions with the natural flow of cosmic time."
+  - q: "Can you explain the concept of 'mental alchemy' in relation to the Mayan calendar?"
+    a: "Mental alchemy, as discussed by Elle Vida, is the practice of transforming your perception and thoughts to shape your reality. By understanding the Mayan cycles, you can consciously direct your mental energy to work in harmony with the prevailing cosmic forces."
+  - q: "What are the main cycles of time in the Mayan calendar system?"
+    a: "The primary cycles are the 260-day Tzolk'in (the sacred calendar of energies and archetypes) and the 365-day Haab' (the solar calendar of seasons). These interlock to form the Calendar Round, a 52-year cycle that maps the relationship between spiritual and natural time."
+  - q: "How can I use Mayan calendar wisdom to improve my daily life?"
+    a: "You can use it by tracking the daily Tzolk'in energies (like the 20 Day Signs and 13 Numbers) to choose auspicious days for specific actions, set intentions, and understand personal challenges. This practice builds a framework for 'perception architecture,' allowing you to design a more intentional life."
+
+---
+You know what's wild? The Mayans predicted that 2025 would be a year of massive transformation, and I'm not just talking about the usual New Year's resolutions. Like, have you ever noticed how certain years feel like a collective awakening, where everyone's suddenly questioning the status quo and seeking more meaningful connections? That's what the Mayans were tapping into with their calendar system.
 
 The thing about the Mayan calendar is that it's not just a linear countdown to some apocalyptic event; it's a complex web of interlocking cycles that reveal patterns in time. Think of it like a cosmic game of Tetris, where each block represents a specific energy or theme that builds upon the previous one. And 2025 is a particularly interesting year because it marks the beginning of a new 9-year cycle, which the Mayans called the "Seed" cycle.
 

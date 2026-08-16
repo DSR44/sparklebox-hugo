@@ -20,7 +20,18 @@ keywords:
   - "alchemy"
   - "consciousness"
   - "transformation"
----The thing about abundance is that most people never notice when they’re actually living inside it.
+faqs:
+  - q: "How does mental alchemy relate to abundance?"
+    a: "Mental alchemy is the process of transforming your perception and thoughts to align with abundance, which then shapes your external reality. It's the active mechanism that turns a scarcity mindset into one of possibility and flow."
+  - q: "Can you explain perception architecture in simple terms?"
+    a: "Perception architecture refers to the structured framework of beliefs and filters through which you view the world. By consciously redesigning this framework, you can architect a reality that naturally attracts and sustains abundance."
+  - q: "Why is abundance considered a mechanism rather than just a mindset?"
+    a: "A mindset is a passive state of belief, while a mechanism is an active, repeatable process that produces results. Abundance becomes a mechanism when you apply specific mental and perceptual tools to consistently generate outcomes."
+  - q: "How can I start applying these principles to attract more abundance?"
+    a: "Begin by auditing your current perceptions and identifying scarcity-based thoughts. Then, practice mental alchemy by consciously reframing those thoughts into ones of opportunity and sufficiency, building a new perception architecture over time."
+
+---
+The thing about abundance is that most people never notice when they’re actually living inside it.
 
 They’re looking for a feeling—expansive, weightless, generous. They scroll past it because the body doesn’t register it as “abundance.” It registers it as Tuesday. The fridge is humming, the cat is asleep on the windowsill, and the rent went through automatically. That quiet sufficiency is abundance in its native tongue, but we’ve been trained to misread the signal. We call it ordinary. We call it not enough. We keep looking for the rush that says “something big is coming,” and miss the mechanism that’s already humming beneath our ribs.
 

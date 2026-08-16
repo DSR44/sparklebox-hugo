@@ -23,7 +23,18 @@ cover:
   image: "/pinterest-images/8224163181_higher-self-affirmations.png"
   alt: "Awaken Your Radiance"
   caption: "Elle Vida | Sparklebox"
----# **A Dreamlike Affirmation to Illuminate Your Power**
+faqs:
+  - q: "How can I start building my confidence from a low point?"
+    a: "Begin by acknowledging your current state without judgment, as the blog suggests treating your confidence like a glowing ember that's ready to be stoked. Focus on one small, achievable action daily to gently feed that ember and start building momentum."
+  - q: "Are there daily practices to help reignite my inner confidence?"
+    a: "Yes, consistent small wins are key. The post emphasizes stoking confidence into a flame, so practices like positive affirmations or tackling a minor fear can act as the daily breath that keeps your ember glowing brighter."
+  - q: "Can confidence be rebuilt after a major setback or failure?"
+    a: "Absolutely. The blog frames confidence as a dynamic force, not a fixed trait. After a setback, you can rebuild by revisiting past successes and focusing on actionable steps to re-engage that ready-to-be-stoked ember within you."
+  - q: "Why does my confidence feel like it disappears during stressful situations?"
+    a: "Stress can temporarily dim your inner glow, but the core ember remains. The post reminds us that confidence is a flame to be actively maintained; recognizing it's stokable means you can practice techniques to rekindle it even under pressure."
+
+---
+# **A Dreamlike Affirmation to Illuminate Your Power**
 
 Confidence isn’t a stationary force; it is a glowing ember, ready to be stoked into a brilliant flame. Welcome to today’s dreamy affirmation, crafted to empower your self-worth and ignite the extraordinary potential within you. If you’re looking for a way to radiate positivity and tap into your limitless possibilities, take a deep breath, and step into this magical moment.
 

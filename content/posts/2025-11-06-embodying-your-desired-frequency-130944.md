@@ -19,7 +19,18 @@ keywords:
   - "alchemy"
   - "consciousness"
   - "transformation"
----As I sit in stillness, I'm reminded of the profound wisdom of the ancient mystics: that our reality is not just a reflection of our thoughts, but a resonance of our being. The vibrational frequency we embody is the harmonic that attracts similar energies into our lives. It's not just about thinking positive thoughts, my friend; it's about becoming the embodiment of the frequency we desire to experience. 
+faqs:
+  - q: "How do I start embodying my desired frequency?"
+    a: "Begin by identifying the cognitive frequency band you want to operate from and use daily practices like mindset shifts and somatic awareness to align with it. Elle Vida's Frequency Field Test workbook provides a structured framework to guide you through this process step by step."
+  - q: "Can you explain cognitive frequency bands in simple terms?"
+    a: "Cognitive frequency bands refer to the different levels of mental and emotional energy we operate from throughout the day, ranging from low-vibration states like doubt to high-vibration states like clarity and confidence. Understanding where you currently fall helps you consciously shift toward your desired frequency."
+  - q: "How does The Frequency Upgrade program work?"
+    a: "The Frequency Upgrade by Elle Vida combines education on cognitive frequency bands with practical tools to help you shift into a higher state of alignment. It includes resources like the $19 Frequency Field Test workbook to track your progress and embody lasting change."
+  - q: "Is the Frequency Field Test workbook suitable for beginners?"
+    a: "Yes, the workbook is designed to be accessible whether you're new to frequency work or have prior experience. It walks you through exercises in a clear, actionable format so you can start seeing shifts right away."
+
+---
+As I sit in stillness, I'm reminded of the profound wisdom of the ancient mystics: that our reality is not just a reflection of our thoughts, but a resonance of our being. The vibrational frequency we embody is the harmonic that attracts similar energies into our lives. It's not just about thinking positive thoughts, my friend; it's about becoming the embodiment of the frequency we desire to experience. 
 
 In the mystical traditions of old, this concept was often referred to as "assuming the feeling of the wish fulfilled." It's a notion that speaks to the heart of manifestation: that we must become the vibrational equivalent of what we wish to create. Neville Goddard, a modern mystic, taught that feeling is the secret to manifestation. It's not just about visualizing a desired outcome, but about embodying the emotional frequency of that reality. 
 

@@ -19,7 +19,18 @@ cover:
   image: "/generic-post-images/leonardo-30.jpg"
   alt: "Dream Coded Affirmations for Boosting Confidence and Achieving Success"
   caption: "Elle Vida | Sparklebox"
----Dream Coded Affirmations for Boosting Confidence and Achieving Success
+faqs:
+  - q: "How do dream coded affirmations help build confidence?"
+    a: "Dream coded affirmations work by embedding positive statements into your subconscious during sleep, which helps reprogram limiting beliefs and build lasting confidence from within."
+  - q: "Can affirmations really help someone achieve success?"
+    a: "Yes, consistent use of affirmations can shift your mindset and align your actions with your goals, making success more attainable over time."
+  - q: "Who is Elle Vida and what is perceptive authorship?"
+    a: "Elle Vida is a mindset coach who teaches perceptive authorship, a method focused on consciously shaping your perception to create desired outcomes rather than relying on passive manifestation."
+  - q: "How often should I practice these affirmations for best results?"
+    a: "For optimal results, practice your dream coded affirmations nightly before sleep and repeat them during morning routines to reinforce positive beliefs throughout the day."
+
+---
+Dream Coded Affirmations for Boosting Confidence and Achieving Success
 
 ## 
 Unlock the Power of Your Mind: Dream Coded Affirmations for Unshakable Confidence

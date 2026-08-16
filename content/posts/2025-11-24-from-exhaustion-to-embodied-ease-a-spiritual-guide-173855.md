@@ -19,7 +19,18 @@ keywords:
   - "alchemy"
   - "consciousness"
   - "transformation"
----My friend, I see you. I see the exhaustion etched on your face, the weight of the world bearing down on your shoulders. You're not alone. So many of us, especially women, are trapped in a cycle of constant busyness, burnout, and depletion. We're told to push through, to hustle, to never stop. But what if I told you that it's not weakness that's holding you back, it's not a lack of willpower or discipline? It's not that you're broken, my friend. You're simply overstimulated. 🌟
+faqs:
+  - q: "How can I reclaim my energy when I feel spiritually exhausted?"
+    a: "The guide suggests shifting from a state of depletion to one of embodied ease by becoming the perceptive author of your experience, which means consciously choosing how you perceive and respond to your energy levels."
+  - q: "What does 'perception is creation' mean in the context of energy healing?"
+    a: "It means your perception actively shapes your reality and energy state; by authoring your perceptions, you directly influence the creation of your lived experience and vitality."
+  - q: "Can spiritual practices help with chronic fatigue and burnout?"
+    a: "Yes, the approach outlined focuses on reclaiming energy through spiritual awareness and perceptive authorship, offering a path to move beyond exhaustion by changing your relationship to it."
+  - q: "Who is Elle Vida and what is her approach to energy work?"
+    a: "Elle Vida is a perceptive author whose work, as featured in this guide, centers on using spiritual perception as a creative tool to transform exhaustion into embodied ease."
+
+---
+My friend, I see you. I see the exhaustion etched on your face, the weight of the world bearing down on your shoulders. You're not alone. So many of us, especially women, are trapped in a cycle of constant busyness, burnout, and depletion. We're told to push through, to hustle, to never stop. But what if I told you that it's not weakness that's holding you back, it's not a lack of willpower or discipline? It's not that you're broken, my friend. You're simply overstimulated. 🌟
 
 We live in a world that values doing over being, a world that worships productivity and efficiency. But what about the cost? What about the toll it takes on our nervous system, our energy, our very soul? It's time to recognize that exhaustion is not just a physical state, but a spiritual one. It's a sign that we're disconnected from our feminine energy, from the natural rhythms of the earth, from our own inner wisdom. 🔮
 

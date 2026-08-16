@@ -21,7 +21,18 @@ keywords:
   - "sacred-feminine"
   - "inner-work"
   - "mysticism"
----There's a version of you that already knows the depth of your own power. You've felt her stir, a whisper in the darkness, a spark in the silence. What if this whisper is not just a call to awaken, but a reminder of the archetypes that have always resided within you, waiting to be embodied?
+faqs:
+  - q: "How can the 7 sacred feminine archetypes help me reclaim my sovereignty?"
+    a: "These archetypes act as a mirror, helping you identify and integrate different facets of your feminine power. By understanding which energies you embody or suppress, you can move from reacting to consciously creating your reality."
+  - q: "Who is Elle Vida and what is her concept of perceptive authorship?"
+    a: "Elle Vida is the author of the post and a guide in feminine wisdom. Her concept of 'perceptive authorship' means you are the conscious author of your life by actively shaping your perception, not just passively experiencing events."
+  - q: "Can you list the 7 sacred feminine archetypes mentioned in the blog?"
+    a: "The post explores archetypes like the Maiden, Mother, Queen, Wise Woman, Lover, Huntress, and Mystic. Each represents a distinct energy and lesson for personal empowerment and wholeness."
+  - q: "Where can I start to identify which feminine archetype I resonate with most?"
+    a: "Begin by reflecting on which archetype's qualities feel most familiar or aspirational to you right now. The blog suggests that your current life challenges and desires often point to the archetype whose energy you are being called to embody."
+
+---
+There's a version of you that already knows the depth of your own power. You've felt her stir, a whisper in the darkness, a spark in the silence. What if this whisper is not just a call to awaken, but a reminder of the archetypes that have always resided within you, waiting to be embodied?
 
 ## The Hidden Mechanism
 

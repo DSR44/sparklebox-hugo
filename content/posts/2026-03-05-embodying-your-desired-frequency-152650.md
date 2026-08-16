@@ -19,7 +19,18 @@ keywords:
   - "alchemy"
   - "consciousness"
   - "transformation"
----Embodying your desired frequency is an act of tender rebellion. It's a whispered promise to yourself that you will no longer wait for the world to align with your deepest longings, but instead, you will align with them yourself. It's a subtle yet profound shift in perception, one that recognizes the outer world as a reflection of your inner state.
+faqs:
+  - q: "How can I start embodying a higher frequency in my daily life?"
+    a: "Begin by identifying the specific cognitive frequency band you wish to embody, as outlined in The Frequency Upgrade series. Then, use the practical exercises in the $19 Frequency Field Test workbook to integrate that state into your routine."
+  - q: "Why is it important to embody your desired frequency?"
+    a: "Embodying your desired frequency aligns your actions and energy with your intentions, creating a coherent field that influences your experiences. This practice is key to tangible personal transformation."
+  - q: "Can you explain the connection between cognitive frequency bands and personal reality?"
+    a: "Cognitive frequency bands are states of being that directly shape your perception and the reality you attract. Embodying a specific frequency means consciously operating from that band to create corresponding outcomes."
+  - q: "What does the Frequency Field Test workbook actually help you do?"
+    a: "The workbook provides structured exercises to help you identify, test, and anchor a desired frequency in your daily life. It translates the theory of The Frequency Upgrade into actionable steps."
+
+---
+Embodying your desired frequency is an act of tender rebellion. It's a whispered promise to yourself that you will no longer wait for the world to align with your deepest longings, but instead, you will align with them yourself. It's a subtle yet profound shift in perception, one that recognizes the outer world as a reflection of your inner state.
 
 I remember the first time I stumbled upon the concept of frequency. I was lost in a sea of self-doubt, struggling to find my place in the world. The idea that I could embody a particular vibration, one that resonated with my deepest desires, felt like a beacon of hope. It was as if I had been given a key to unlock a secret door, one that led to a world where my dreams and reality were no longer separate entities.
 

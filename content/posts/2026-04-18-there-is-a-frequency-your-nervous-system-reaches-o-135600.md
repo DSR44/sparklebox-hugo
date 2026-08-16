@@ -21,7 +21,18 @@ keywords:
   - "perception"
   - "cognitive upgrade"
   - "theta state"
----Ninety-two percent of people report their best ideas arrive while doing something completely unrelated to problem-solving. In the shower. During a walk. While folding laundry. The brain is supposedly "idle" — yet this is when clarity arrives.
+faqs:
+  - q: "How does the nervous system change when it stops optimising?"
+    a: "When the nervous system stops optimising, it shifts from a state of constant problem-solving to one of receptivity and coherence, allowing for a different, often deeper, frequency of experience."
+  - q: "Can you feel this special nervous system frequency more than once?"
+    a: "Yes, while many people have felt it spontaneously, with practice and awareness, it is possible to access this state of non-optimisation more regularly."
+  - q: "Why is stopping optimisation important for nervous system health?"
+    a: "Stopping optimisation allows the nervous system to rest from its default 'fight-or-flight' or 'fix-it' mode, which can reduce chronic stress and open up space for healing and intuition."
+  - q: "How can I help my nervous system reach this frequency?"
+    a: "You can encourage this state through practices that quiet the analytical mind, such as deep presence, mindfulness, or somatic exercises that focus on simply being rather than doing."
+
+---
+Ninety-two percent of people report their best ideas arrive while doing something completely unrelated to problem-solving. In the shower. During a walk. While folding laundry. The brain is supposedly "idle" — yet this is when clarity arrives.
 
 The inversion: your nervous system isn't idle at all. It's operating at a frequency that only becomes available when you stop trying to optimise every moment. Baseline Beta — the frequency of effort, of trying, of making it happen — cannot access what lives at Alpha Prime. The moment you stop reaching, what you were reaching for can finally reach you.
 

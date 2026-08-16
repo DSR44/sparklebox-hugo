@@ -21,7 +21,18 @@ cover:
   image: "/generic-post-images/leonardo-11.jpg"
   alt: "Open Your Inner Oasis"
   caption: "Elle Vida | Sparklebox"
----## A Dreamlike Affirmation to Cultivate Peace and Strength
+faqs:
+  - q: "How can I find my inner sanctuary during stressful times?"
+    a: "Start by setting aside a few minutes each day for quiet reflection or meditation. Focus on your breathing and visualize a peaceful place that feels safe and calming to you."
+  - q: "Why does inner peace feel so hard to maintain?"
+    a: "External distractions and daily responsibilities can easily pull you away from a calm mindset. Consistency with small mindfulness practices helps build resilience over time."
+  - q: "Can anyone create a personal oasis regardless of their lifestyle?"
+    a: "Yes, your inner oasis is a mental space that doesn't depend on your circumstances. Simple techniques like deep breathing or journaling can help you access it anywhere, anytime."
+  - q: "Where should I begin if I'm new to finding inner calm?"
+    a: "Begin with short, guided meditations or spend a few minutes in nature without distractions. Gradually build a routine that feels natural and sustainable for you."
+
+---
+## A Dreamlike Affirmation to Cultivate Peace and Strength
 
 Within each of us lies a tranquil sanctuary, untouched by the chaos of the outside world. It’s a deep well of calm, strength, and resilience, waiting for you to connect with it. Today’s affirmation invites you to tap into this serene space where clarity shines and your inner power flourishes. Take a deep breath and step into the stillness with intention.
 

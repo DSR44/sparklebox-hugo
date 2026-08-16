@@ -21,7 +21,18 @@ keywords:
   - "consciousness"
   - "inner work"
   - "spiritual technology"
----**The Lost Art of Sonic Dreaming: How Your Voice Holds the Key to Unlocking Your Subconscious**
+faqs:
+  - q: "How does perceptive authorship differ from manifestation?"
+    a: "Perceptive authorship, as Elle Vida describes it, is about actively shaping your reality through the lens of your perception rather than simply attracting outcomes. It's a creative and philosophical approach to crafting your journey, not a passive law of attraction."
+  - q: "Who is Elle Vida and what is her connection to Sparklebox?"
+    a: "Elle Vida is a philosopher and writer whose work on perceptive authorship is featured in this Sparklebox essay. Her ideas form a core part of the Mystical Wisdom for Your Journey series."
+  - q: "Where can I find more essays in the Mystical Wisdom for Your Journey series?"
+    a: "This is Volume 1 of the series, so future volumes will be published on the Sparklebox blog. You can follow Sparklebox or subscribe to their newsletter to be notified when new volumes are released."
+  - q: "Is this philosophy essay suitable for someone new to these concepts?"
+    a: "Yes, Volume 1 is designed as an accessible introduction to Elle Vida's philosophy of perceptive authorship. It presents the core ideas in a clear, essay format ideal for readers beginning their exploration."
+
+---
+**The Lost Art of Sonic Dreaming: How Your Voice Holds the Key to Unlocking Your Subconscious**
 
 Do you ever find yourself whispering truths to yourself in the dead of night, only to forget them by dawn? Or perhaps you've caught yourself humming a haunting melody that seems to hold the secrets of your soul? You're not alone. There's a part of you that knows the hidden language of your own voice, a part that's been silenced by the din of daily life. It's time to remember the ancient wisdom of sonic dreaming, a mystical practice that weaves together the threads of your subconscious, your voice, and the hidden patterns of your reality.
 

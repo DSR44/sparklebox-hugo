@@ -21,7 +21,18 @@ keywords:
   - "perception"
   - "cognitive upgrade"
   - "theta state"
----There will come a moment—maybe while you're rinsing the same coffee mug for the hundredth time, or folding laundry that still smells like yesterday's worry—when you'll pause mid-motion and realize something fundamental has shifted. Not the dramatic kind of shift they make movies about. The quiet kind. The kind that happens between heartbeats.
+faqs:
+  - q: "How do I know if my frequency has upgraded?"
+    a: "You'll notice subtle shifts in your daily life, like feeling less reactive to minor annoyances or suddenly understanding concepts that once confused you. These quiet changes are the clearest signs that your cognitive frequency is rising."
+  - q: "What are the five signs of a frequency upgrade?"
+    a: "The five signs include a natural shift in your social circle, a loss of interest in low-vibration entertainment, and a new sense of clarity about your life's purpose. You'll also experience less mental chatter and a deeper connection to your intuition."
+  - q: "Why do I feel different after a frequency upgrade?"
+    a: "A frequency upgrade recalibrates your baseline state of being, making old patterns and reactions feel out of sync. This difference is your new, higher operating system coming online, which naturally filters out what no longer serves you."
+  - q: "Can a frequency upgrade change my relationships?"
+    a: "Yes, it's one of the most common signs. As your energy shifts, you may naturally drift from relationships that no longer align with your new vibration, while attracting people who resonate with your upgraded frequency."
+
+---
+There will come a moment—maybe while you're rinsing the same coffee mug for the hundredth time, or folding laundry that still smells like yesterday's worry—when you'll pause mid-motion and realize something fundamental has shifted. Not the dramatic kind of shift they make movies about. The quiet kind. The kind that happens between heartbeats.
 
 You'll notice it first in how your hands move through the world.
 

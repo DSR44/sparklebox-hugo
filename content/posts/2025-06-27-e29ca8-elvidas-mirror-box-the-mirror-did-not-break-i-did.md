@@ -19,7 +19,18 @@ keywords:
   - "box"
   - "break"
   - "sparklebox"
----#### *And then I put myself back together like a cosmic jewel.*
+faqs:
+  - q: "How does Elvida's Mirror Box help with self-reflection?"
+    a: "Elvida's Mirror Box is designed to help you confront and reshape the reflections you've internalized from others, encouraging authentic self-discovery."
+  - q: "Can the Mirror Box be used for personal growth?"
+    a: "Yes, it serves as a tool for introspection, helping you break free from external judgments and build a stronger sense of self."
+  - q: "Is the Mirror Box suitable for someone struggling with self-image?"
+    a: "Absolutely—it's crafted to support those working through self-image challenges by fostering a kinder, more honest relationship with themselves."
+  - q: "Where can I learn more about Elvida's Mirror Box?"
+    a: "You can explore the full story and details on the Sparklebox blog, where the concept and its benefits are explained."
+
+---
+#### *And then I put myself back together like a cosmic jewel.*
 
 ### 🌑 *Opening:*
 

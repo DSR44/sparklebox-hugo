@@ -77,3 +77,9 @@ faqs:
 • [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/) — Mental Alchemy Guide
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals
 • [Soundbox](/soundbox/) — Healing Frequencies
+
+## Related reading
+
+- [attracting true love](https://www.sparklebox.blog/posts/2025/12/moonlit-mirroring-a-self-love-ritual-for-attractin/)
+- [nightly affirmation ritual](https://www.sparklebox.blog/posts/2025/11/moonlit-miracles-a-7-night-affirmation-ritual-for-/)
+- [soulful self-care practices](https://www.sparklebox.blog/posts/2025/05/🌿-soulful-self-care/)

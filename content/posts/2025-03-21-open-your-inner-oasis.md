@@ -71,3 +71,8 @@ Add a serene touch to your sacred space with this calming decor piece. The gentl
 Each of these tools enhances your environment and reinforces your intention to access inner calm and strength. Find the ones that resonate most, and start building your sanctuary for growth and peace. 🌸✨
 
 *[Affiliate links available for all suggested products. Enhance your ritual and stay connected to your inner glow today!]*
+## Related reading
+
+- [unlocking your inner sparklebox](https://www.sparklebox.blog/posts/2025/06/🗝️-unlocking-your-inner-sparklebox/)
+- [unlock your inner dynamo](https://www.sparklebox.blog/posts/2025/03/unlock-your-inner-dynamo/)
+- [blooming your inner light](https://www.sparklebox.blog/posts/2025/05/💌-your-sparklebox-gift-blooming-inner-light/)

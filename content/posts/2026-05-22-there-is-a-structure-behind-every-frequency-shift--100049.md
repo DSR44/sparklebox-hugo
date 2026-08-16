@@ -69,3 +69,9 @@ There is a mathematical structure behind every frequency shift you just experien
 → [**Enter The Drift**](https://huggingface.co/spaces/FutureHAi/thedrift) — Watch the mathematics generate in real time.
 
 *Calibration is Creation.*
+
+## Related reading
+
+- [what 528 Hz actually heals](https://www.sparklebox.blog/posts/2026/04/the-frequency-of-forgetting-what-528-hz-actually-h/)
+- [why frequency work fades](https://www.sparklebox.blog/posts/2026/06/the-reason-most-frequency-work-fades-is-because-it/)
+- [after the frequency upgrade](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-lik/)

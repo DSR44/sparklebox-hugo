@@ -55,3 +55,9 @@ faqs:
 • [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/) — Mental Alchemy Guide
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals
 • [Soundbox](/soundbox/) — Healing Frequencies
+
+## Related reading
+
+- [crystalline affirmations and quantum consciousness](https://www.sparklebox.blog/posts/2025/07/bioluminescent-dreamcodes-crystalline-affirmations-for-quantum-consciousness/)
+- [deterministic math and consciousness](https://www.sparklebox.blog/posts/2026/05/the-equation-nobody-in-wellness-talks-about-where-/)
+- [when novelty meets deterministic mathematics](https://www.sparklebox.blog/posts/2026/06/the-constellation-compiler-what-becomes-possible-w/)

@@ -61,3 +61,9 @@ faqs:
 ✨ **Elle Vida | Sparklebox**
 
 *Explore more: [Dream Portals](/the-dreamtoolkit/) • [Musebox](/musebox-dreams/) • [Soundbox](/soundbox/)*
+
+## Related reading
+
+- [soul affirmations for healing](https://www.sparklebox.blog/posts/2025/05/💌-sparklebox-soul-affirmations-may-26/)
+- [navigating the dark night of the soul](https://www.sparklebox.blog/posts/2025/11/dark-night-of-the-soul-navigation/)
+- [how beliefs shape reality](https://www.sparklebox.blog/posts/2025/12/the-reality-architecture-how-our-beliefs-shape-the/)

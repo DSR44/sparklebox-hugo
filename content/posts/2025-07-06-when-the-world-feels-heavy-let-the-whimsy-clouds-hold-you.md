@@ -85,3 +85,8 @@ faqs:
 💭 This was only the beginning...
 
 Step into the [**MuseBox**](https://www.sparklebox.blog/%E2%9C%A8-the-musebox/) — where your next vision, mantra, or whispering spell is already waiting.
+## Related reading
+
+- [a healing story for your inner voice](https://www.sparklebox.blog/posts/2025/06/🌼-the-garden-of-whimsy-a-healing-story-for-when-your-inner-voice-feels-distant/)
+- [operating at Alpha Prime](https://www.sparklebox.blog/posts/2026/05/the-world-reorganises-itself-when-you-operate-at-a/)
+- [today's sparkle affirmation](https://www.sparklebox.blog/posts/2025/07/🌙✨-a-whimsy-of-light-todays-sparkle-affirmation/)

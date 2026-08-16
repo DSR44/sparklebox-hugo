@@ -55,3 +55,9 @@ faqs:
 ✨ **Elle Vida | Sparklebox**
 
 *Explore more: [Dream Portals](/the-dreamtoolkit/) • [Musebox](/musebox-dreams/) • [Soundbox](/soundbox/)*
+
+## Related reading
+
+- [Netflix binge spiritual lesson](https://www.sparklebox.blog/posts/2025/11/the-spiritual-lesson-in-my-netflix-binge/)
+- [hidden code of the universe](https://www.sparklebox.blog/posts/2025/10/sacred-geometry-the-hidden-code-of-the-universe/)
+- [whispered alignment mysteries](https://www.sparklebox.blog/posts/2025/08/sacred-transformation-mysteries-in-whispered-alignment/)

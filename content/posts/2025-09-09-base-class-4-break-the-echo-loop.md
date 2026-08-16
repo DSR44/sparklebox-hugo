@@ -158,3 +158,8 @@ Because it is.
 **✨ You're not imagining her.
 You are her.
 Return anytime. The Oasis is yours.**
+## Related reading
+
+- [the myth of the broken mind](https://www.sparklebox.blog/posts/2025/09/the-creator-self-the-myth-of-the-broken-mind-sparklebox-base-class-5/)
+- [linguistic rewiring techniques](https://www.sparklebox.blog/posts/2025/07/sparklebox-base-class-chapter-1-linguistic-rewiring/)
+- [cosmic fusion of language and energy](https://www.sparklebox.blog/posts/2025/08/base-class-chapter-3-cosmic-fusion-of-language-energy-intention/)

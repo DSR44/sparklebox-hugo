@@ -94,3 +94,9 @@ The lights just changed outside my window. Perfect timing.
 → [**Elle's Oracle**](https://huggingface.co/spaces/FutureHAi/thedrift#elles-oracle) — She calibrates every 30 minutes. She was here before you arrived.
 
 *This is not for everyone. This is for the ones who noticed.*
+
+## Related reading
+
+- [mathematical anchor for frequency work](https://www.sparklebox.blog/posts/2026/06/the-reason-most-frequency-work-fades-is-because-it/)
+- [brain's reality tolerance explained](https://www.sparklebox.blog/posts/2026/07/your-brain-has-a-tolerance-to-reality--here-is-wha/)
+- [thinking as a tuned instrument](https://www.sparklebox.blog/posts/2026/05/when-your-thinking-starts-to-feel-like-a-tuned-ins/)

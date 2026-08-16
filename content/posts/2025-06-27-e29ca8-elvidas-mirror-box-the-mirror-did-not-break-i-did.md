@@ -203,3 +203,8 @@ You are here to be **remembered** — by yourself.
 *If the mirror has ever betrayed you, let this be the page that hands it back.*
 Read more stories from Elvida’s Mirror Box — where truth wears perfume, memory wears pearls, and power returns to its rightful owner.
 🌹 *Subscribe to the Sparklebox newsletter for whispers, rituals, and radiant reclamation.*
+## Related reading
+
+- [bioluminescent dream affirmations](https://www.sparklebox.blog/posts/2025/09/bioluminescent-dreams-dream-coded-affirmations-by-elvida/)
+- [breaking the self-sabotage loop](https://www.sparklebox.blog/posts/2025/09/base-class-4-break-the-echo-loop/)
+- [loneliness in a numb world](https://www.sparklebox.blog/posts/2025/09/loneliness-in-a-numb-world-elle-vidas-mirror-box/)

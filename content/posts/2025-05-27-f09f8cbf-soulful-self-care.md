@@ -82,3 +82,8 @@ Step into the [**MuseBox**](https://www.sparklebox.blog/posts/) — where your n
 ✨ Let the light linger a little longer...
 
 [**Visit the Sparklebox homepage**](https://sparklebox.blog) for daily affirmations, dreamy rituals, and gentle reminders to return to your magic.
+## Related reading
+
+- [rose petal self-love ritual](https://www.sparklebox.blog/posts/2025/11/the-rose-petal-ritual-a-guide-to-self-love-and-sel/)
+- [breaking the self-sabotage loop](https://www.sparklebox.blog/posts/2025/09/base-class-4-break-the-echo-loop/)
+- [moonlit mirroring for self-love](https://www.sparklebox.blog/posts/2025/12/moonlit-mirroring-a-self-love-ritual-for-attractin/)

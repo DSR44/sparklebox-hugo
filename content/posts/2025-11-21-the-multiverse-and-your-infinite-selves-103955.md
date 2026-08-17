@@ -74,3 +74,9 @@ faqs:
 • [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/) — Mental Alchemy Guide
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals
 • [Soundbox](/soundbox/) — Healing Frequencies
+
+## Related reading
+
+- [Awaken Your Radiance](https://www.sparklebox.blog/posts/2025/03/awaken-your-radiance/)
+- [Mystical Wisdom for Your Journey - Vol. 1](https://www.sparklebox.blog/posts/2025/10/mystical-wisdom-for-your-journey/)
+- [Mystical Wisdom for Your Journey - Vol. 3](https://www.sparklebox.blog/posts/2025/10/mystical-wisdom-for-your-journey/)

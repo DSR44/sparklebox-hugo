@@ -19,7 +19,8 @@ keywords:
   - "divine"
   - "affirmations"
   - "sparklebox"
----*🕊️ Where your desires become brushstrokes on the canvas of destiny.
+---
+*🕊️ Where your desires become brushstrokes on the canvas of destiny.
 🌐 by **El***le Vida
 
 ### 🌈 **Affirmation 1: Breath of Abundance**
@@ -29,7 +30,7 @@ keywords:
 **📝 Note:**
 This is your invitation to **receive**. With every inhale, you're aligning with the energy of abundance. With every exhale, you dissolve the boundaries that held you back.
 
-![](/masterpieces1-1024x775.jpg)
+![✨📦 Manifestation Masterpieces: A Sparklebox of Divine Affirmations](/masterpieces1-1024x775.jpg)
 
 ### 🌱 **Affirmation 2: Seeds of Intention**
 
@@ -38,7 +39,7 @@ This is your invitation to **receive**. With every inhale, you're aligning with 
 **📝 Note:**
 You are not just wishing — you are **gardening your future**. With love as your sunlight and intention as the soil, your dreams are already rooting.
 
-![](/masterpieces2-1024x775.jpg)
+![✨📦 Manifestation Masterpieces: A Sparklebox of Divine Affirmations](/masterpieces2-1024x775.jpg)
 
 ### 🖌️ **Affirmation 3: The Creator’s Canvas**
 
@@ -47,7 +48,7 @@ You are not just wishing — you are **gardening your future**. With love as you
 **📝 Note:**
 Reality is not written for you — it is **painted by you**. Your mind is the brush. Your feelings are the color. Your future? A masterpiece in motion.
 
-![](/masterpieces3-1024x775.jpg)
+![✨📦 Manifestation Masterpieces: A Sparklebox of Divine Affirmations](/masterpieces3-1024x775.jpg)
 
 ### 🌺 **Affirmation 4: The Blooming Within**
 
@@ -56,7 +57,7 @@ Reality is not written for you — it is **painted by you**. Your mind is the br
 **📝 Note:**
 Manifestation doesn’t happen **to** you — it blossoms **from** you. The moment you trust your energy, the petals begin to open.
 
-![](/masterpieces4-1024x775.jpg)
+![✨📦 Manifestation Masterpieces: A Sparklebox of Divine Affirmations](/masterpieces4-1024x775.jpg)
 
 ### 🙏 **Affirmation 5: Aligned & Divine**
 
@@ -65,7 +66,7 @@ Manifestation doesn’t happen **to** you — it blossoms **from** you. The mome
 **📝 Note:**
 True manifestation is **alignment, not control**. When you're in harmony with your essence, what arrives is not just beautiful — it's meant for you.
 
-![](/masterpieces5-1024x775.jpg)
+![✨📦 Manifestation Masterpieces: A Sparklebox of Divine Affirmations](/masterpieces5-1024x775.jpg)
 
 ### 🕯️ **Final Reflection**
 

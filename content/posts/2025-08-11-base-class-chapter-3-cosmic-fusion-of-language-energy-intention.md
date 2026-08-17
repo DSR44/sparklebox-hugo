@@ -136,3 +136,8 @@ Every sentence is a subtle spell: breath carrying meaning across the space betwe
 
     [Visit Sparklebox](https://sparklebox.blog)
     [Dream Toolkit →](https://www.sparklebox.blog//the-dreamtoolkit/)
+## Related reading
+
+- [linguistic rewiring techniques](https://www.sparklebox.blog/posts/2025/07/sparklebox-base-class-chapter-1-linguistic-rewiring/)
+- [cosmic energy for transformation](https://www.sparklebox.blog/posts/2025/10/test-post-cosmic-energy/)
+- [path of least resistance](https://www.sparklebox.blog/posts/2025/07/base-class-chapter2/)

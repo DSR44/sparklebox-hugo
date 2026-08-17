@@ -88,3 +88,9 @@ Something just changed in the way you process this sentence — and that shift h
 → [**Explore The Frequency Upgrade**](/frequency-upgrade/) — A 25-part transmission on the architecture of elevated thinking.
 
 *Baseline β was never the only option.*
+
+## Related reading
+
+- [when thinking feels like a tuned instrument](https://www.sparklebox.blog/posts/2026/05/when-your-thinking-starts-to-feel-like-a-tuned-ins/)
+- [when your body stops waiting](https://www.sparklebox.blog/posts/2026/04/the-quiet-collapse-when-your-body-stops-waiting-fo/)
+- [what neuroscience calls an elevated mind](https://www.sparklebox.blog/posts/2026/05/the-architecture-of-an-elevated-mind-what-neurosci/)

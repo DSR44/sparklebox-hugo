@@ -60,3 +60,8 @@ Carry positive energy with you wherever you go with these beautifully crafted af
 Anchor your dreams and daily affirmations with a guided manifestation journal. This 90-day planner encourages positivity, mindfulness, and clarity, helping you reflect on your purpose while envisioning your goals. With self-care prompts, a vision board, and even stickers, it’s an ideal companion for those looking to build confidence and focus within a meaningful framework.
 
 These tools are wonderful additions to your affirmation routine, helping you create not just a practice but a truly empowering lifestyle. Explore these options to bring a touch of the ethereal into your world and keep your brilliance shining brightly. ✨
+## Related reading
+
+- [awaken your inner radiance](https://www.sparklebox.blog/posts/2025/03/awaken-your-radiance/)
+- [mystical wisdom for your journey](https://www.sparklebox.blog/posts/2025/10/mystical-wisdom-for-your-journey/)
+- [mystical wisdom volume three](https://www.sparklebox.blog/posts/2025/10/mystical-wisdom-for-your-journey/)

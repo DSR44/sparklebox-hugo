@@ -79,3 +79,9 @@ The neural pathways that make Alpha Prime accessible just got a little wider. Th
 → [**Enter The Drift**](https://huggingface.co/spaces/FutureHAi/thedrift) — Watch possibility branches form in real time.
 
 *Calibration is Creation.*
+
+## Related reading
+
+- [fear vs intuition](https://www.sparklebox.blog/posts/2026/03/the-difference-between-fear-and-intuition-how-to-t/)
+- [elevated mind architecture](https://www.sparklebox.blog/posts/2026/05/the-architecture-of-an-elevated-mind-what-neurosci/)
+- [imagining vs anticipating](https://www.sparklebox.blog/posts/2026/03/the-difference-between-imagining-something-and-ant/)

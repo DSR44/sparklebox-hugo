@@ -55,3 +55,9 @@ faqs:
 ✨ **Elle Vida | Sparklebox**
 
 *Explore more: [Dream Portals](/the-dreamtoolkit/) • [Musebox](/musebox-dreams/) • [Soundbox](/soundbox/)*
+
+## Related reading
+
+- [open your inner oasis](https://www.sparklebox.blog/posts/2025/03/open-your-inner-oasis/)
+- [unlocking your inner sparklebox](https://www.sparklebox.blog/posts/2025/06/🗝️-unlocking-your-inner-sparklebox/)
+- [unlock your inner dynamo](https://www.sparklebox.blog/posts/2025/03/unlock-your-inner-dynamo/)

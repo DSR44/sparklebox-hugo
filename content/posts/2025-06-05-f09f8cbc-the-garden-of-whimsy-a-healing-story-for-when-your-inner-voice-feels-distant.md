@@ -77,3 +77,8 @@ Each experience became a mirror — offering her courage, clarity, and self-love
 ✨ **Sparklebox stories are not templates — they are rituals of remembering.**
 ✨ **Structure is the frame; imagination is the art.**
 ✨ **This is dream alchemy. This is soul storytelling.**
+## Related reading
+
+- [when the world feels heavy](https://www.sparklebox.blog/posts/2025/07/when-the-world-feels-heavy-let-the-whimsy-clouds-hold-you/)
+- [open your inner oasis](https://www.sparklebox.blog/posts/2025/03/open-your-inner-oasis/)
+- [unlocking your inner sparklebox](https://www.sparklebox.blog/posts/2025/06/🗝️-unlocking-your-inner-sparklebox/)

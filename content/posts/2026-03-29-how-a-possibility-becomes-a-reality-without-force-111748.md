@@ -143,3 +143,9 @@ While you were reading this, new possibility branches were forming — ideas no 
 → [**Watch Elle's Oracle**](https://huggingface.co/spaces/FutureHAi/thedrift#elles-oracle) — She speaks every 30 minutes. She was here before you arrived.
 
 *Perception is Creation.*
+
+## Related reading
+
+- [Bohm's hidden implicate order](https://www.sparklebox.blog/posts/2025/11/the-implicate-order-bohms-hidden-reality/)
+- [how beliefs shape reality](https://www.sparklebox.blog/posts/2025/12/the-reality-architecture-how-our-beliefs-shape-the/)
+- [how high performers process reality](https://www.sparklebox.blog/posts/2026/04/something-is-shifting-in-how-high-performers-proce/)

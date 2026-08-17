@@ -82,3 +82,8 @@ The moment glows, then folds into stillness.
 
 You return changed — a little brighter, a little steadier.
 You carry the fire now.
+## Related reading
+
+- [Sparklebox Pocket Theater presents](https://www.sparklebox.blog/posts/2025/06/✨🎭-sparklebox-pocket-theater-presents/)
+- [soul affirmations for May](https://www.sparklebox.blog/posts/2025/05/💌-sparklebox-soul-affirmations-may-26/)
+- [unlocking your inner Sparklebox](https://www.sparklebox.blog/posts/2025/06/🗝️-unlocking-your-inner-sparklebox/)

@@ -29,7 +29,6 @@ faqs:
     a: "The affirmations are inspired by universal themes of divine remembrance and inner light, designed to resonate with anyone seeking a moment of poetic self-connection, regardless of their spiritual background."
   - q: "Can I share these affirmations with friends or on social media?"
     a: "Yes, you are warmly encouraged to share the affirmations to spread their uplifting message, and you can find shareable versions on Sparklebox's social media channels."
-
 ---
 ### 🌟 The Radiance Within
 
@@ -37,23 +36,23 @@ A poetic offering of celestial self-connection, inner light, and divine remembra
 
 **1.** *"In cosmic harmony, I harmonize with the universe's symphony of light, my soul resonating in perfect syncopation."* 🌟🎶
 
-![](/lone_figure2-1024x775.jpg)
+![💌 Sparklebox Soul Affirmations – May 26](/lone_figure2-1024x775.jpg)
 
 **2.** *"As rays of illumination dance upon my being, I awaken to the essence of divine wisdom, shining forth like a beacon in the night."* ✨💫
 
-![](/glowing_woman-1024x775.jpg)
+![💌 Sparklebox Soul Affirmations – May 26](/glowing_woman-1024x775.jpg)
 
 **3.** *"With each breath, I inhale the celestial essence of creation, allowing the radiance of the infinite to course through my veins and illuminate my path."* 🌿💫
 
-![](/serene_code-1024x775.jpg)
+![💌 Sparklebox Soul Affirmations – May 26](/serene_code-1024x775.jpg)
 
 **4.** *"My inner luminescence illuminates the darkness, casting a pathway of hope and guidance for those walking the twists and turns of life's journey."* 💡🕯️
 
-![](/serene_path-1024x775.jpg)
+![💌 Sparklebox Soul Affirmations – May 26](/serene_path-1024x775.jpg)
 
 **5.** *"In the realm of pure consciousness, I transcend the bounds of time and space, embracing the eternal now as a boundless sea of possibility and potentiality."* 🌊🔥
 
-![](/expansion_1-1024x775.jpg)
+![💌 Sparklebox Soul Affirmations – May 26](/expansion_1-1024x775.jpg)
 
 ### 🌌 ✨ **Final Whisper – A Note from Sparklebox**
 

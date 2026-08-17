@@ -21,30 +21,31 @@ cover:
   image: "/generic-post-images/leonardo-33.jpg"
   alt: "💜 Loop Breaker: Affirmations for Emotional Liberation &amp; Energetic Renewal"
   caption: "Elle Vida | Sparklebox"
----**💫 Affirmation 1**
+---
+**💫 Affirmation 1**
 **“I release the weight of past experiences, letting go of energetic patterns that no longer serve me.”**
 
-![](/loop_1-1024x775.jpg)
+![💜 Loop Breaker: Affirmations for Emotional Liberation &amp; Energetic Renewal](/loop_1-1024x775.jpg)
 
 **🌱 Affirmation 2**
 **“With each breath, I clear my energy pathways, making space for new experiences and opportunities to emerge.”**
 
-![](/loop-2-1024x775.jpg)
+![💜 Loop Breaker: Affirmations for Emotional Liberation &amp; Energetic Renewal](/loop-2-1024x775.jpg)
 
 **🕊️ Affirmation 3**
 **“I trust the universe’s guidance, allowing myself to be transformed and renewed with each passing day.”**
 
-![](/loop_3-1024x775.jpg)
+![💜 Loop Breaker: Affirmations for Emotional Liberation &amp; Energetic Renewal](/loop_3-1024x775.jpg)
 
 **❤️ Affirmation 4**
 **“My heart is open to new possibilities, embracing growth, healing, and transformation that aligns with my highest good.”**
 
-![](/loop_4-1024x775.jpg)
+![💜 Loop Breaker: Affirmations for Emotional Liberation &amp; Energetic Renewal](/loop_4-1024x775.jpg)
 
 **💪 Affirmation 5**
 **“I am the architect of my own liberation, creating a life of freedom, joy, and purpose from the ground up.”**
 
-![](/loop-5-1024x775.jpg)
+![💜 Loop Breaker: Affirmations for Emotional Liberation &amp; Energetic Renewal](/loop-5-1024x775.jpg)
 
 🕯️ *Let these affirmations guide your energy back to clarity, your choices back to power, and your heart back to peace. You are allowed to change. You are allowed to be free.* 💜
 

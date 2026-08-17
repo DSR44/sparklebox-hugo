@@ -87,3 +87,9 @@ While you were reading this, new possibility branches were forming — ideas no 
 → [**Watch Elle's Oracle**](https://huggingface.co/spaces/FutureHAi/thedrift#elles-oracle) — She speaks every 30 minutes. She was here before you arrived.
 
 *Perception is Creation.*
+
+## Related reading
+
+- [making ease your superpower](https://www.sparklebox.blog/posts/2025/10/how-to-make-ease-your-superpower-elle-vidas-mirror-box-sparklebox/)
+- [soul affirmations for May](https://www.sparklebox.blog/posts/2025/05/💌-sparklebox-soul-affirmations-may-26/)
+- [the mirror did not break](https://www.sparklebox.blog/posts/2025/06/✨-elvidas-mirror-box-the-mirror-did-not-break-i-did/)

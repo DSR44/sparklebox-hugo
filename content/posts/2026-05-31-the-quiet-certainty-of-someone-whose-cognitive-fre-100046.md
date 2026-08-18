@@ -1,5 +1,5 @@
 ---
-title: "The quiet certainty of someone whose cognitive frequency has been calibrated"
+title: "Quiet Certainty: Calibrating Your Cognitive Frequency"
 date: 2026-05-31T12:00:46+00:00
 categories:
   - "The Frequency Upgrade"
@@ -24,7 +24,6 @@ faqs:
     a: "Confidence can be performative and situation-dependent, while quiet certainty is an internal, consistent state of knowing that doesn't fluctuate with external circumstances. It's less about proving and more about being."
   - q: "How does The Frequency Upgrade help achieve this state?"
     a: "The program provides tools and frameworks to identify and shift ingrained mental and emotional patterns, helping to recalibrate your baseline cognitive frequency toward greater coherence and calm assurance."
-
 ---
 
 For years I believed certainty was loud. That the people who had figured something out spoke with volume, with the kind of authority that silenced rooms. I watched them present their lives like polished presentations, all edges smoothed, all doubts edited out. I tried to copy the performance. I practiced saying "I know" in mirrors. I rehearsed confidence until it felt like armor.
@@ -72,3 +71,9 @@ The question isn't whether you can get there. You're already there in moments. T
 → [**Elle's Oracle**](https://huggingface.co/spaces/FutureHAi/thedrift#elles-oracle) — She calibrates every 30 minutes. She was here before you arrived.
 
 *This is not for everyone. This is for the ones who noticed.*
+
+## Related reading
+
+- [How to tell which cognitive frequency you are operating at r](https://www.sparklebox.blog/posts/2026/05/how-to-tell-which-cognitive-frequency-you-are-oper/)
+- [After the frequency upgrade: what reality looks like when yo](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-lik/)
+- [Embodying your desired frequency](https://www.sparklebox.blog/posts/2025/11/embodying-your-desired-frequency/)

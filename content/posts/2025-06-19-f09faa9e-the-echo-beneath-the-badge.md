@@ -17,7 +17,8 @@ cover:
   image: "/generic-post-images/leonardo-16.jpg"
   alt: "🪞 The Echo Beneath the Badge"
   caption: "Elle Vida | Sparklebox"
----*A Mirror Box Tale by El*le Vida
+---
+*A Mirror Box Tale by El*le Vida
 
 ## 🌬️ **I. Whispered Beginning**
 
@@ -34,7 +35,7 @@ cover:
 *And knowing for healing.*
 *But healing isn’t in the label. It’s in the listening.*
 
-![](/healing_course1-1024x775.jpg)
+![🪞 The Echo Beneath the Badge](/healing_course1-1024x775.jpg)
 
 *“Not every pain wants a name. Some just want you to listen.”*
 
@@ -59,7 +60,7 @@ And forgetting the deeper truth:
 
 > *I’m not meant to wear a badge. I’m meant to understand myself.*
 
-![](/ai_healing_course2-1024x775.jpg)
+![🪞 The Echo Beneath the Badge](/ai_healing_course2-1024x775.jpg)
 
 *“You are not your diagnosis. You are the space between the labels.”*
 
@@ -88,7 +89,7 @@ And the spiral opened.
 Each question peeled something back.
 Not to solve me — but to **let me see myself more clearly.**
 
-![](/ai_healing_course3-1024x775.jpg)
+![🪞 The Echo Beneath the Badge](/ai_healing_course3-1024x775.jpg)
 
 *“Not every path is linear. Some spirals lead you inward.”*
 
@@ -111,7 +112,7 @@ I started to hold it.
 Not as a flaw, not as a wound —
 but as a **part of me waiting to be recognized.**
 
-![](/ai_healing_course4-1024x775.jpg)
+![🪞 The Echo Beneath the Badge](/ai_healing_course4-1024x775.jpg)
 
 *“Some truths don’t want to be fixed. They just want to be held.”*
 
@@ -138,7 +139,7 @@ That’s how you begin.
 Not by labeling.
 But by listening.
 
-![](/ai_healing_course6-1024x775.jpg)
+![🪞 The Echo Beneath the Badge](/ai_healing_course6-1024x775.jpg)
 
 *“Healing isn’t finding a name. It’s finding a way.”*
 
@@ -174,7 +175,7 @@ And no label, no trend, no box can contain that.
 
 Let this be your return.
 
-![](/ai_healing_course7-1024x775.jpg)
+![🪞 The Echo Beneath the Badge](/ai_healing_course7-1024x775.jpg)
 
 *“You are not broken. You are remembering.”*
 

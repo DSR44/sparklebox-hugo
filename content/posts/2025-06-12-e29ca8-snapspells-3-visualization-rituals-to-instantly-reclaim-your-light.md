@@ -19,7 +19,8 @@ keywords:
   - "rituals"
   - "instantly"
   - "reclaim"
----**A Sparklebox Shift Series by Elle Vida**
+---
+**A Sparklebox Shift Series by Elle Vida**
 
 There are moments when your light feels distant.
 When thoughts spiral, shadows creep in, or energy dips into fog.
@@ -34,7 +35,7 @@ Choose one. Close your eyes. Let the Dreamscape work its magic.
 
 ### 🪞 SnapSpell #1 — *The Mirror of Power*
 
-![](/image___1-1024x775.jpg)
+![✨ SnapSpells: 3 Visualization Rituals to Instantly Reclaim Your Light](/image___1-1024x775.jpg)
 
 You gaze into the mirror — and **instantly, it ignites**.
 Your reflection erupts into light: colors bloom from your heart like petals of fire and silk.
@@ -48,7 +49,7 @@ The mirror doesn’t just show you — it *crowns* you.
 
 ### 🌬️ SnapSpell #2 — *The Sky Reset*
 
-![](/aimag222-1024x775.jpg)
+![✨ SnapSpells: 3 Visualization Rituals to Instantly Reclaim Your Light](/aimag222-1024x775.jpg)
 
 A cloud presses in — and you **blow upward** with force.
 The sky **breaks open** in response.
@@ -62,7 +63,7 @@ You inhale. You remember: *You are not the storm. You are the sky.*
 
 ### 🌀 SnapSpell #3 — *The Success Spiral*
 
-![](/aaamm3333-1024x775.jpg)
+![✨ SnapSpells: 3 Visualization Rituals to Instantly Reclaim Your Light](/aaamm3333-1024x775.jpg)
 
 You’re already climbing.
 A luminous spiral staircase winds upward through golden air.

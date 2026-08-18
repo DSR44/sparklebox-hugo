@@ -21,13 +21,14 @@ cover:
   image: "/generic-post-images/mystical-mystical_alchemist_standing_in_a_warm_g_3_f826d71b_1013.jpg"
   alt: "✨🎭 Sparklebox Pocket Theater Presents:"
   caption: "Elle Vida | Sparklebox"
----### **“The Love I Sought Was Always Mine”**
+---
+### **“The Love I Sought Was Always Mine”**
 
 *Act VII – A Monologue of Longing and Return*
 
 ### 🩰 *Scene Opens.*
 
-![](/ddoorr-1024x775.jpg)
+![✨🎭 Sparklebox Pocket Theater Presents:](/ddoorr-1024x775.jpg)
 
 The stage is dim. A rose window bleeds moonlight through soft velvet drapes.
 A chair sits center stage, empty but waiting.
@@ -37,7 +38,7 @@ She speaks — not to an audience, but to her own forgotten heart.
 
 ### 🎙️ *Monologue:*
 
-![](/bar-1024x775.jpg)
+![✨🎭 Sparklebox Pocket Theater Presents:](/bar-1024x775.jpg)
 
 **“Where is the love that calleth my name?
 I have wandered, bare-footed through hearts,

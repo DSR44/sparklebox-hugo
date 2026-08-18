@@ -1,5 +1,5 @@
 ---
-title: "Moonlit Miracles: A 7-Night Affirmation Ritual for Empowered Self-Love"
+title: "Moonlit Miracles: 7-Night Affirmation Ritual for Self-Love"
 date: 2025-11-22T05:45:32+00:00
 categories:
   - "Sparklebox Realm"

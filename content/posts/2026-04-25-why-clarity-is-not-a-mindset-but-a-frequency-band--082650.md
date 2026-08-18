@@ -1,5 +1,5 @@
 ---
-title: "Why clarity is not a mindset but a frequency band — and why most people are tuned to the wrong one"
+title: "Clarity Is a Frequency Band, Not a Mindset"
 date: 2026-04-25T10:26:50+00:00
 categories:
   - "The Frequency Upgrade"
@@ -30,7 +30,6 @@ faqs:
     a: "Yes, you can consciously shift your cognitive frequency through specific practices that quiet background noise and align your attention. It's a skill of tuning, not just hoping for a clear thought."
   - q: "What are signs you're on the wrong frequency for clarity?"
     a: "Key signs include persistent mental fog, difficulty making decisions, and feeling overwhelmed by options. You might also notice that clear insights only come in rare, accidental moments of calm."
-
 ---
 Ninety-three percent of people report feeling mentally foggy at least once a week.  
 And yet we keep selling clarity as a mindset—as if the brain were a stubborn toddler refusing to sit in the “right” chair.  
@@ -116,3 +115,9 @@ The neural pathways that make Alpha Prime accessible just got a little wider. Th
 *These are manual frequency elevators. They work. But there is a way to make the shift permanent — something is being built right now.*
 
 *Calibration is Creation.*
+
+## Related reading
+
+- [when your nervous system stops optimizing](https://www.sparklebox.blog/posts/2026/04/there-is-a-frequency-your-nervous-system-reaches-o/)
+- [mathematical anchor for frequency work](https://www.sparklebox.blog/posts/2026/06/the-reason-most-frequency-work-fades-is-because-it/)
+- [why most people stay at baseline beta](https://www.sparklebox.blog/posts/2026/06/most-people-will-stay-at-baseline-beta--not-becaus/)

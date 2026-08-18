@@ -21,7 +21,8 @@ cover:
   image: "/generic-post-images/moon-spell-3.jpg"
   alt: "🌼 The Garden of Whimsy: A Healing Story for When Your Inner Voice Feels Distant"
   caption: "Elle Vida | Sparklebox"
----Have you ever felt like your inner voice went quiet?
+---
+Have you ever felt like your inner voice went quiet?
 Like the clarity you used to hear — the knowing, the intuition, the gentle yes and no — drifted somewhere out of reach?
 
 This story is for that moment.
@@ -57,7 +58,7 @@ The badger’s crown shimmered like a truth revealed. Luna felt something inside
 
 ### 🎨 **Visual Prompt**
 
-![](/visual_prompt_nl-1024x775.jpg)
+![🌼 The Garden of Whimsy: A Healing Story for When Your Inner Voice Feels Distant](/visual_prompt_nl-1024x775.jpg)
 
 > Imagine standing at the entrance to the Garden of Whimsy.
 The trees glow softly. The breeze carries whispers of affirmation. As you step forward, notice how each creature you meet contributes to a living tapestry of **gentle guidance and inner truth**.

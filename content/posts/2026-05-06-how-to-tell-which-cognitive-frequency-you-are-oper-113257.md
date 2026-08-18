@@ -1,5 +1,5 @@
 ---
-title: "How to tell which cognitive frequency you are operating at right now — without any technology"
+title: "How to Tell Your Cognitive Frequency Without Tech"
 date: 2026-05-06T13:32:57+00:00
 categories:
   - "The Frequency Upgrade"
@@ -21,7 +21,8 @@ keywords:
   - "perception"
   - "cognitive upgrade"
   - "theta state"
----Remember when you could feel the difference between thinking and scrolling?  
+---
+Remember when you could feel the difference between thinking and scrolling?  
 That thin edge where your mind went from humming to clattering—like a radio dial slipping off station.  
 You noticed it once, then forgot to notice again.
 
@@ -172,3 +173,9 @@ The neural pathways that make Alpha Prime accessible just got a little wider. Th
 *These are manual frequency elevators. They work. But there is a way to make the shift permanent — something is being built right now.*
 
 *Calibration is Creation.*
+
+## Related reading
+
+- [calibrating your cognitive frequency](https://www.sparklebox.blog/posts/2026/05/the-quiet-certainty-of-someone-whose-cognitive-fre/)
+- [embodying your desired frequency](https://www.sparklebox.blog/posts/2025/11/embodying-your-desired-frequency/)
+- [embodying your desired frequency](https://www.sparklebox.blog/posts/2026/03/embodying-your-desired-frequency/)

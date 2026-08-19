@@ -87,3 +87,9 @@ faqs:
 • [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/) — Mental Alchemy Guide
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals
 • [Soundbox](/soundbox/) — Healing Frequencies
+
+## Related reading
+
+- [the spiritual purpose of suffering](https://www.sparklebox.blog/posts/2025/10/the-dark-crucible-unpacking-the-spiritual-purpose-/)
+- [calling in your soulmate](https://www.sparklebox.blog/posts/2025/10/the-magnetic-heart-a-full-moon-guide-to-calling-in/)
+- [making ease your superpower](https://www.sparklebox.blog/posts/2025/10/how-to-make-ease-your-superpower-elle-vidas-mirror-box-sparklebox/)

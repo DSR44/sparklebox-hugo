@@ -1,5 +1,5 @@
 ---
-title: "The Mirror's Secret: Why Your Affirmations Keep Hitting the Same Wall"
+title: "Mirror Secret: Why Your Affirmations Hit a Wall"
 date: 2026-04-03T08:12:39+00:00
 categories:
   - "Sparklebox Realm"
@@ -28,7 +28,6 @@ faqs:
     a: "Yes, perceptive authorship is about consciously shaping your perception to create your experience, while manifestation often focuses on attracting external outcomes. The former works from the inside out, starting with your inner narrative."
   - q: "Can changing my perception really change my reality?"
     a: "Elle Vida argues that perception is creation—how you perceive something fundamentally shapes your experience of it. By authoring a new perception, you change your relationship to events and opportunities, effectively altering your lived reality."
-
 ---
 The mirror never questions your worth. It simply reflects whatever you place before it, including those words you're supposed to say with conviction. But here's what nobody mentions about morning affirmations: they work best when nobody's watching, which should tell us everything about what's actually broken.
 

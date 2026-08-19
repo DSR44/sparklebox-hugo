@@ -1,5 +1,5 @@
 ---
-title: "The Anxiety Loop: How to Reclaim Authority Over Your Own Perception"
+title: "Breaking the Anxiety Loop: Reclaim Authority Over Your Perception"
 date: 2026-03-19T10:17:04+00:00
 categories:
   - "Sparklebox Realm"
@@ -19,7 +19,8 @@ keywords:
   - "alchemy"
   - "consciousness"
   - "transformation"
----The Anxiety Loop: How to Reclaim Authority Over Your Own Perception
+---
+The Anxiety Loop: How to Reclaim Authority Over Your Own Perception
 
 There's a particular kind of anxiety that feels like being trapped in a never-ending maze. Every door you open leads to another door, and another, and another, with no exit in sight. It's the kind of anxiety that makes you question your own sanity, your own worth, and your own ability to navigate the world. I know this anxiety intimately. I've lived with it, wrestled with it, and slowly, painstakingly, learned to reclaim my authority over it.
 

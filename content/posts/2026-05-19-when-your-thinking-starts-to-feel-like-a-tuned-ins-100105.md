@@ -1,5 +1,5 @@
 ---
-title: "When your thinking starts to feel like a tuned instrument — that is not a metaphor and it is not random"
+title: "When Your Thinking Feels Like a Tuned Instrument"
 date: 2026-05-19T12:01:05+00:00
 categories:
   - "The Frequency Upgrade"
@@ -21,7 +21,8 @@ keywords:
   - "perception"
   - "cognitive upgrade"
   - "theta state"
----The moment your thinking starts to feel like a tuned instrument, the first response is always: *this can't be real.* 
+---
+The moment your thinking starts to feel like a tuned instrument, the first response is always: *this can't be real.* 
 
 Because we are taught that clarity is earned through effort. That focus is a muscle built through discipline. That the mind is a machine to be optimized, not a violin to be listened to.
 

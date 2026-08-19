@@ -1,5 +1,5 @@
 ---
-title: "Sparklebox Base Class — Chapter 2The Path of Least Resistance: Alchemy, Alignment, and the Myth of Motivation"
+title: "Sparklebox Base Class Ch. 2: Alchemy, Alignment & Motivation"
 date: 2025-07-13T14:19:00+0000
 
 slug: "base-class-chapter2"

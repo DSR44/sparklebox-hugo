@@ -1,5 +1,5 @@
 ---
-title: "How to Make Ease Your Superpower | Elle Vida’s Mirror Box – Sparklebox"
+title: "How to Make Ease Your Superpower | Elle Vida’s Mirror Box"
 date: 2025-10-04T18:28:00+0000
 
 slug: "how-to-make-ease-your-superpower-elle-vidas-mirror-box-sparklebox"
@@ -17,7 +17,8 @@ cover:
   image: "/generic-post-images/leonardo-24.jpg"
   alt: "How to Make Ease Your Superpower | Elle Vida’s Mirror Box – Sparklebox"
   caption: "Elle Vida | Sparklebox"
----How to Make Ease Your Superpower | Elle Vida's Mirror Box – Sparklebox
+---
+How to Make Ease Your Superpower | Elle Vida's Mirror Box – Sparklebox
 
 ## ✨ How to Make Ease Your Superpower
 

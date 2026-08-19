@@ -1,5 +1,5 @@
 ---
-title: "The Quiet Fracture: Why Your Resilience Might Be Your Final Warning"
+title: "Quiet Fracture: When Resilience Becomes Your Final Warning"
 date: 2026-04-06T06:35:46+00:00
 categories:
   - "Sparklebox Realm"
@@ -28,7 +28,6 @@ faqs:
     a: "Yes, perception architecture—how you frame and interpret stressors—directly influences your emotional and physiological responses. By consciously reshaping these narratives, you can intervene before resilience turns into a silent crisis."
   - q: "What are signs that my resilience is actually hiding deeper issues?"
     a: "Watch for persistent fatigue, emotional numbness, or a sense of going through the motions without genuine engagement. These often indicate that resilience is functioning as a shield rather than a sustainable strength."
-
 ---
 The fact that you're not falling apart means you're probably already broken in exactly the right way.
 

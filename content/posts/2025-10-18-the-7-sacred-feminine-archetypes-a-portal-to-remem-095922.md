@@ -1,5 +1,5 @@
 ---
-title: "The 7 Sacred Feminine Archetypes: A Portal to Remembering Your Sovereignty"
+title: "7 Sacred Feminine Archetypes: Reclaim Your Sovereignty"
 date: 2025-10-18T04:59:22+00:00
 categories:
   - "Mystical Wisdom Series"

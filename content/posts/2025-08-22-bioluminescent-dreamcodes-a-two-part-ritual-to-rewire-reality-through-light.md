@@ -1,5 +1,5 @@
 ---
-title: "Bioluminescent Dreamcodes: A Two-Part Ritual to Rewire Reality Through Light"
+title: "Bioluminescent Dreamcodes: A Ritual to Rewire Reality With Light"
 date: 2025-08-22T06:39:03+0000
 
 slug: "bioluminescent-dreamcodes-a-two-part-ritual-to-rewire-reality-through-light"
@@ -19,7 +19,8 @@ cover:
   image: "/generic-post-images/leonardo-7.jpg"
   alt: "Bioluminescent Dreamcodes: A Two-Part Ritual to Rewire Reality Through Light"
   caption: "Elle Vida | Sparklebox"
----Bioluminescent Dream Affirmations
+---
+Bioluminescent Dream Affirmations
 
 ## Bioluminescent Dream Affirmations
 

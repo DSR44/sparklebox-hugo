@@ -1,5 +1,5 @@
 ---
-title: "Calcination — The Fire of Release | The Hidden Work · Inner Laboratory by Elle Vida"
+title: "Calcination: The Fire of Release | Inner Laboratory by Elle Vida"
 date: 2025-10-09T07:15:13+0000
 
 slug: "thehiddenworkfire"
@@ -19,7 +19,8 @@ cover:
   image: "/generic-post-images/indigo-stars-1.jpg"
   alt: "Calcination — The Fire of Release | The Hidden Work · Inner Laboratory by Elle Vida"
   caption: "Elle Vida | Sparklebox"
----## 🔥 Chapter 1 — Calcination: The Fire of Release
+---
+## 🔥 Chapter 1 — Calcination: The Fire of Release
 
 *The Hidden Work | Element I · Fire — Transformation · Rebirth · Will
 By Elle Vida*

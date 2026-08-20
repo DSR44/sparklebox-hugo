@@ -107,3 +107,8 @@ Each story invites a soft step toward your becoming. Here’s a tool aligned wit
 > ✨ *If you’ve ever felt like a voice in the noise—keep singing.
 The Dreamscape hears you.
 More Mirror Tales await in Sparklebox.*
+## Related reading
+
+- [where love and limitation entwine](https://www.sparklebox.blog/posts/2025/10/the-alchemy-of-sacred-boundaries-where-love-and-li/)
+- [where math meets consciousness](https://www.sparklebox.blog/posts/2026/05/the-equation-nobody-in-wellness-talks-about-where-/)
+- [what theta state actually means](https://www.sparklebox.blog/posts/2026/04/theta-state-is-where-your-brain-stops-performing-a/)

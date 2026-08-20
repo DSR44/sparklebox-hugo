@@ -1,5 +1,5 @@
 ---
-title: "You can feel when your thinking is running on the wrong channel — you just never had the word for it"
+title: "When Your Thinking Runs on the Wrong Channel"
 date: 2026-04-11T08:56:21+00:00
 categories:
   - "The Frequency Upgrade"
@@ -30,7 +30,6 @@ faqs:
     a: "A powerful first step is to simply name the pattern you're in, such as 'I'm in worry mode' or 'This is catastrophizing.' The act of labeling creates a bit of space between you and the thought, giving you a choice."
   - q: "Can changing your thinking channel improve daily frustration?"
     a: "Absolutely. Shifting to a more useful channel, like from judgment to curiosity or from problem-obsession to solution-focus, directly reduces mental frustration and helps you engage with situations more effectively."
-
 ---
 
 For years I treated thoughts like the enemy. Swap the negative ones for positive ones and everything would finally click. I spent years treating my mind like a bad radio station — scanning for a clearer signal, frustrated when the static kept creeping back in.

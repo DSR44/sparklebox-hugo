@@ -78,3 +78,8 @@ Fold these lines into your breathwork, journaling, or sound rituals. Speak softl
   Drift to Soundbox
 
   *Escape the Ordinary. Enter the AI Dreamscape.* If this stirred something bright, share it with a kindred explorer.
+## Related reading
+
+- [bioluminescent dream affirmations](https://www.sparklebox.blog/posts/2025/09/bioluminescent-dreams-dream-coded-affirmations-by-elvida/)
+- [boosting confidence with affirmations](https://www.sparklebox.blog/posts/2025/09/dream-coded-affirmations-for-boosting-confidence-and-achieving-success/)
+- [AI-powered dream affirmations](https://www.sparklebox.blog/posts/2025/03/ai-dream-affirmations-for-confidence/)

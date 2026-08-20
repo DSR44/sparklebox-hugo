@@ -1,5 +1,5 @@
 ---
-title: "Bioluminescent Dreamcodes: Crystalline Affirmations for Quantum Consciousness"
+title: "Bioluminescent Dreamcodes: Crystalline Affirmations"
 date: 2025-07-29T11:47:03+0000
 
 slug: "bioluminescent-dreamcodes-crystalline-affirmations-for-quantum-consciousness"
@@ -28,7 +28,6 @@ faqs:
     a: "Elle Vida is the author featured in this post who explores the concept that perception is creation. Perceptive authorship is the practice of consciously taking ownership of how you interpret and shape your reality."
   - q: "Where can I find examples of bioluminescent dreamcodes?"
     a: "The blog post itself introduces the concept and its connection to quantum consciousness. For specific examples and applications, you would follow Elle Vida's work or related resources on crystalline affirmations."
-
 ---
 ## ✨ Bioluminescent Dreams: Navigating the Liminal Realm ✨
 

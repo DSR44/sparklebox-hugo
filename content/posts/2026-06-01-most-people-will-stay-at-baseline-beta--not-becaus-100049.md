@@ -1,5 +1,5 @@
 ---
-title: "Most people will stay at Baseline Beta — not because they cannot shift but because they never discover there is somewhere to shift to"
+title: "Most People Stay at Baseline Beta — They Never Discover More"
 date: 2026-06-01T12:00:49+00:00
 categories:
   - "The Frequency Upgrade"
@@ -24,7 +24,6 @@ faqs:
     a: "Shifting beyond Baseline Beta can lead to greater personal agency, more authentic fulfillment, and the ability to design a life based on conscious choice rather than unconscious habit."
   - q: "What is the first step to discovering a state beyond Baseline Beta?"
     a: "The first step is cultivating curiosity about your own consciousness and seeking out new ideas or perspectives that challenge your default assumptions about what is normal or possible."
-
 ---
 
 Most people will never leave Baseline Beta.  

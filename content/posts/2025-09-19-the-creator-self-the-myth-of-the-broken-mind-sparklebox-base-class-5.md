@@ -1,5 +1,5 @@
 ---
-title: "The Creator Self & The Myth of the Broken Mind | Sparklebox Base Class 5"
+title: "The Creator Self & The Myth of the Broken Mind"
 date: 2025-09-19T09:05:34+0000
 
 slug: "the-creator-self-the-myth-of-the-broken-mind-sparklebox-base-class-5"
@@ -19,7 +19,8 @@ cover:
   image: "/generic-post-images/mystical-5.jpg"
   alt: "The Creator Self & The Myth of the Broken Mind | Sparklebox Base Class 5"
   caption: "Elle Vida | Sparklebox"
----##  ✨ Sparklebox Base Class
+---
+##  ✨ Sparklebox Base Class
 
 ## Chapter V: The Creator Self & The Myth of the Broken Mind
 

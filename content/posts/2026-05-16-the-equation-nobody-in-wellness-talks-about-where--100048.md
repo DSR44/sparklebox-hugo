@@ -1,5 +1,5 @@
 ---
-title: "The equation nobody in wellness talks about: where deterministic math meets consciousness"
+title: "Where Deterministic Math Meets Consciousness"
 date: 2026-05-16T12:00:48+00:00
 categories:
   - "The Frequency Upgrade"
@@ -30,7 +30,6 @@ faqs:
     a: "Wellness often focuses on holistic or spiritual approaches, so incorporating deterministic math challenges conventional views and bridges science with subjective experience."
   - q: "What does 'The Frequency Upgrade' series cover about cognitive math?"
     a: "It delves into how mathematical structures underpin cognitive processes, aiming to upgrade mental frameworks through a blend of logic and consciousness exploration."
-
 ---
 Remember when you were a kid and you could stare at a puddle for twenty minutes, completely absorbed by the way light fractured into colors across the surface? No one told you to do this. No app tracked your attention span. You just... were there. Watching something happen that you couldn't explain but somehow understood.
 

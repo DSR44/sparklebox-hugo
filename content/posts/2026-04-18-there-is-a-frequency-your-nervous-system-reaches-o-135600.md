@@ -1,5 +1,5 @@
 ---
-title: "There is a frequency your nervous system reaches only when it stops optimising — most people have felt it once"
+title: "The Frequency Your Nervous System Reaches When It Stops Optimising"
 date: 2026-04-18T15:56:00+00:00
 categories:
   - "The Frequency Upgrade"
@@ -30,7 +30,6 @@ faqs:
     a: "Stopping optimisation allows the nervous system to rest from its default 'fight-or-flight' or 'fix-it' mode, which can reduce chronic stress and open up space for healing and intuition."
   - q: "How can I help my nervous system reach this frequency?"
     a: "You can encourage this state through practices that quiet the analytical mind, such as deep presence, mindfulness, or somatic exercises that focus on simply being rather than doing."
-
 ---
 Ninety-two percent of people report their best ideas arrive while doing something completely unrelated to problem-solving. In the shower. During a walk. While folding laundry. The brain is supposedly "idle" — yet this is when clarity arrives.
 

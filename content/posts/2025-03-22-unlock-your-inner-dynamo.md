@@ -11,7 +11,7 @@ tags:
   - "mindfulness"
   - "wellness"
 draft: false
-description: "Within each of us exists a boundless source of energy, resilience, and untapped potential."
+description: "Discover the science-backed methods to unlock your inner dynamo. Build resilience and tap into your untapped potential with these proven strategies."
 keywords:
   - "daily affirmations"
   - "daily ai affirmations"

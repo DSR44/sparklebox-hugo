@@ -8,7 +8,7 @@ tags:
   - "perception"
   - "healing"
   - "body wisdom"
-description: "The Mirror's Secret: Why Your Affirmations Keep Hitting the Same Wall. Perception is Creation — Elle Vida on perceptive authorship, not manifestation…"
+description: "Discover why your affirmations fail and the science-backed mirror technique that finally breaks the cycle of self-sabotage for good."
 cover:
   image: "/pinterest-images/8224887671_feminine-power-lifestyle.png"
   alt: "The Mirror's Secret: Why Your Affirmations Keep Hitting the Same Wall"

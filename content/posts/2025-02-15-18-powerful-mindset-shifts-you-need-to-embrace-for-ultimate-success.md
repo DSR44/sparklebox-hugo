@@ -11,7 +11,7 @@ tags:
   - "mindset"
   - "success"
 draft: false
-description: "Success is not just about talent or luck; it’s about cultivating the right mindset."
+description: "Discover 18 evidence-based mindset shifts that drive success. Learn how to reframe challenges, build resilience, and unlock your full potential today."
 keywords:
   - "healthy living"
   - "how to"

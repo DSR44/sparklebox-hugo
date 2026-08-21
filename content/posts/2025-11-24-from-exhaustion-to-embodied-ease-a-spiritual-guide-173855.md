@@ -1,5 +1,5 @@
 ---
-title: "From Exhaustion to Embodied Ease: A Spiritual Guide to Reclaiming Your Energy"
+title: "Reclaim Your Energy: A Spiritual Guide to Embodied Ease"
 date: 2025-11-24T13:38:55+00:00
 categories:
   - "Sparklebox Realm"

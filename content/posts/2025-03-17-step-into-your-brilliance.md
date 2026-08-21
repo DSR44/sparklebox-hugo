@@ -12,7 +12,7 @@ tags:
   - "Personal Growth Practices"
   - "Self-Belief Tools"
 draft: false
-description: "Confidence isn’t just something you hold; it’s a force, a wave, an energy that carries you forward."
+description: "Confidence isn't just something you hold—it's a force that carries you forward. Learn evidence-based strategies to step into your brilliance and own your power."
 keywords:
   - "affirmations for confidence"
   - "dreamlike inspiration"

@@ -8,7 +8,7 @@ categories:
 tags:
   - "Sparkleboxes"
 draft: false
-description: "🕊️ Where your desires become brushstrokes on the canvas of destiny."
+description: "Discover a curated collection of powerful divine affirmations. This evidence-based guide provides practical tools to help you manifest your deepest desires with clarity."
 cover:
   image: "/generic-post-images/aphrodite_beauty.png"
   alt: "✨📦 Manifestation Masterpieces: A Sparklebox of Divine Affirmations"

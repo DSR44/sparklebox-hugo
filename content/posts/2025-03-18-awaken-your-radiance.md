@@ -12,7 +12,7 @@ tags:
   - "uplifting routines"
   - "wellness"
 draft: false
-description: "Confidence isn’t a stationary force; it is a glowing ember, ready to be stoked into a brilliant flame."
+description: "Discover evidence-based strategies to boost your confidence and unlock your inner radiance. Learn how to transform self-doubt into unstoppable self-assurance."
 keywords:
   - "confidence affirmations"
   - "daily affirmations"

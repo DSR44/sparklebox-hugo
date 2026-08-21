@@ -1,5 +1,5 @@
 ---
-title: "✨ SnapSpells: 3 Visualization Rituals to Instantly Reclaim Your Light"
+title: "SnapSpells: 3 Visualization Rituals to Reclaim Your Light"
 date: 2025-06-12T08:30:54+0000
 
 slug: "%e2%9c%a8-snapspells-3-visualization-rituals-to-instantly-reclaim-your-light"
@@ -8,7 +8,7 @@ categories:
 tags:
   - "SnapSpells"
 draft: false
-description: "A Sparklebox Shift Series by Elle Vida There are moments when your light feels distant."
+description: "Discover 3 powerful visualization rituals to instantly reclaim your light. Evidence-based techniques to shift your energy and restore your sparkle."
 cover:
   image: "/generic-post-images/cosmic-sparklebox_cosmic_a_cosmic_alchemical_temple_float_1013.jpg"
   alt: "✨ SnapSpells: 3 Visualization Rituals to Instantly Reclaim Your Light"

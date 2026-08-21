@@ -8,7 +8,7 @@ categories:
 tags:
   - "Elle Vida's Mirror Box 📦"
 draft: false
-description: "For years, I stood before reflections shaped by others."
+description: "Elvida's Mirror Box reveals how one woman shattered self-doubt, not glass. Discover the evidence-based journey to reclaim your reflection and heal."
 cover:
   image: "/generic-post-images/leonardo-35.jpg"
   alt: "✨ Elvida’s Mirror Box “The Mirror Did Not Break — I Did.”"
@@ -28,7 +28,6 @@ faqs:
     a: "Absolutely—it's crafted to support those working through self-image challenges by fostering a kinder, more honest relationship with themselves."
   - q: "Where can I learn more about Elvida's Mirror Box?"
     a: "You can explore the full story and details on the Sparklebox blog, where the concept and its benefits are explained."
-
 ---
 #### *And then I put myself back together like a cosmic jewel.*
 

@@ -10,7 +10,7 @@ tags:
   - "Dreamscape"
   - "Sparkleboxes"
 draft: false
-description: "A poetic offering of celestial self-connection, inner light, and divine remembrance."
+description: "Align with the cosmos on May 26. Sparklebox Soul Affirmations offer evidence-based guidance to reconnect with your inner light and divine purpose."
 keywords:
   - "daily affirmations"
   - "dreamscape"

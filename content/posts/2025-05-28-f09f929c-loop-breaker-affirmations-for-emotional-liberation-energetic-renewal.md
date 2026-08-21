@@ -11,7 +11,7 @@ tags:
   - "Sparkleboxes"
   - "Subconscious Healing"
 draft: false
-description: "“I release the weight of past experiences, letting go of energetic patterns that no longer serve me.”"
+description: "Discover evidence-based affirmations to break negative emotional loops, release energetic blockages, and renew your mindset for lasting emotional freedom."
 keywords:
   - "daily affirmations"
   - "dreamcore wellness"

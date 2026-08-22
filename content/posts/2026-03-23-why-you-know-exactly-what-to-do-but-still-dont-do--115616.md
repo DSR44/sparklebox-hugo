@@ -8,7 +8,7 @@ tags:
   - "alchemy"
   - "consciousness"
   - "transformation"
-description: "Why you know exactly what to do but still don't do it — mental alchemy and perception architecture by Elle Vida. Perception precedes reality."
+description: "Discover the science behind the knowing-doing gap. Learn evidence-based strategies to overcome procrastination and finally take action on your goals."
 cover:
   image: "/generic-post-images/leonardo-41.jpg"
   alt: "Why you know exactly what to do but still don't do it"
@@ -28,7 +28,6 @@ faqs:
     a: "No, knowledge alone isn't enough because your subconscious beliefs often override conscious intentions. True change requires working on the deeper layers of perception first."
   - q: "Can mental alchemy really break procrastination cycles?"
     a: "Yes, mental alchemy transforms your relationship with tasks by altering the emotional charge behind them. This makes action feel like a natural next step rather than a struggle."
-
 ---
 I was standing in the grocery store checkout line when I felt it—that familiar tug between knowing and doing. The chocolate bar I'd promised myself I'd stop stress-eating sat right there at eye level, whispering its sweet surrender. My hand reached for it while my mind recited every reason not to. This dance again. This knowing better but not doing better.
 

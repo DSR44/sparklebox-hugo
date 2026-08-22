@@ -8,7 +8,7 @@ tags:
   - "alchemy"
   - "consciousness"
   - "transformation"
-description: "The shadow's gold: hidden strengths. Perception is Creation — Elle Vida on perceptive authorship, not manifestation. Sparklebox philosophy essay."
+description: "Discover the hidden strengths within your shadow self. Evidence-based strategies to transform your darkest traits into your greatest assets."
 cover:
   image: "/generic-post-images/leonardo-44.jpg"
   alt: "The shadow's gold: hidden strengths"

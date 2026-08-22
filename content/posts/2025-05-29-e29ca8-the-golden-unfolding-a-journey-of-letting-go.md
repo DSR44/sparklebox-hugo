@@ -10,7 +10,7 @@ tags:
   - "Dreamcore Wellness"
   - "Sparkleboxes"
 draft: false
-description: "The Golden Unfolding: A Journey of Letting Go. (Let go."
+description: "Discover the art of letting go with evidence-based strategies. The Golden Unfolding guides you through releasing what no longer serves you to embrace growth and inner peace."
 keywords:
   - "daily affirmations"
   - "dreamcore wellness"

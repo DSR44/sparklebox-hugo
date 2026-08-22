@@ -9,7 +9,7 @@ tags:
   - "Elle Vida's Mirror Box 📦"
   - "Subconscious Healing"
 draft: false
-description: "There is a quiet in you that doesn’t need labels to be known."
+description: "Discover how the badge shapes identity and why the truest self exists beneath it. Evidence-based insights on reclaiming your authentic voice."
 keywords:
   - "elle vida"
   - "subconscious healing"

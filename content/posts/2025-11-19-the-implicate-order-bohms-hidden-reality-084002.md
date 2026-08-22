@@ -8,7 +8,7 @@ tags:
   - "alchemy"
   - "consciousness"
   - "transformation"
-description: "Explore David Bohm's implicate order theory — the radical idea that reality is an undivided wholeness. Discover the hidden structure beneath our universe."
+description: "Discover David Bohm's implicate order theory—a radical framework suggesting hidden layers of reality beneath the surface of quantum mechanics and everyday experience."
 cover:
   image: "/generic-post-images/leonardo-30.jpg"
   alt: "The implicate order: Bohm's hidden reality"

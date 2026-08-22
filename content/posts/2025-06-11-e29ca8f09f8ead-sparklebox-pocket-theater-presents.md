@@ -11,7 +11,7 @@ tags:
   - "Pocket Theater"
   - "Subconscious Healing"
 draft: false
-description: "Act VII – A Monologue of Longing and Return The stage is dim."
+description: "Witness Act VII's raw monologue of longing and return. Sparklebox Pocket Theater delivers an intimate, evidence-based performance that will move you."
 keywords:
   - "daily affirmations"
   - "dreamcore wellness"

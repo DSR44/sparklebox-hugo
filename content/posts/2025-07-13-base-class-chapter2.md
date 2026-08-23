@@ -17,6 +17,16 @@ cover:
   image: "/generic-post-images/cosmic-sparklebox_cosmic_cosmic_1013.png"
   alt: "Sparklebox Base Class — Chapter 2The Path of Least Resistance: Alchemy, Alignment, and the Myth of Motivation"
   caption: "Elle Vida | Sparklebox"
+faqs:
+  - q: "How does alchemy relate to personal alignment in Sparklebox?"
+    a: "In Sparklebox, alchemy is the process of transforming your inner state to align with your true path, making resistance dissolve naturally. It's about shifting perception to create desired outcomes."
+  - q: "Why is motivation considered a myth in this chapter?"
+    a: "Motivation is often fleeting and external; Sparklebox teaches that sustainable change comes from alignment and inner alchemy, not forced effort. When you're aligned, action flows effortlessly."
+  - q: "Can you explain the 'path of least resistance' concept?"
+    a: "It refers to moving in harmony with your authentic self and goals, where challenges become stepping stones rather than obstacles. This path emerges through conscious alignment, not struggle."
+  - q: "How does perception shape creation according to Elle Vida?"
+    a: "Elle Vida emphasizes that your perception directly influences your reality; by shifting how you see yourself and situations, you actively create your desired experiences. It's the foundation of Sparklebox's alchemical approach."
+
 ---
 ## Related reading
 

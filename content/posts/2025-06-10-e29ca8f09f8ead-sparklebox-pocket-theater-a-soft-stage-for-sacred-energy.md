@@ -21,7 +21,18 @@ cover:
   image: "/generic-post-images/foggy-forest-4.jpg"
   alt: "✨🎭 Sparklebox Pocket Theater: A Soft Stage for Sacred Energy"
   caption: "Elle Vida | Sparklebox"
----#### *Act V — “Fuel the Flame”*
+faqs:
+  - q: "How does the Sparklebox Pocket Theater create a sacred space?"
+    a: "It uses soft, diffused morning light and a plush, miniature stage design to create an intimate, calming environment that feels both personal and reverent."
+  - q: "Can I use the Pocket Theater for daily mindfulness or meditation?"
+    a: "Absolutely, its gentle ambiance and focused scale make it a perfect, dedicated spot for short meditations, setting intentions, or simply pausing for a moment of peace."
+  - q: "Where is the best place to set up my Pocket Theater at home?"
+    a: "Place it on a windowsill, a quiet shelf, or a bedside table where it can catch natural morning light and remain undisturbed, enhancing its serene effect."
+  - q: "What makes this theater 'soft' and how does that affect the experience?"
+    a: "The 'soft' stage refers to both its physical, cushioned material and the gentle, non-harsh lighting, which together lower sensory input and encourage a more receptive, peaceful state of mind."
+
+---
+#### *Act V — “Fuel the Flame”*
 
 *Lo-Fi Affirmations for June 10*
 

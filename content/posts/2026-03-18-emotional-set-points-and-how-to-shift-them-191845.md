@@ -19,7 +19,18 @@ keywords:
   - "alchemy"
   - "consciousness"
   - "transformation"
----The weight of our emotions can be overwhelming at times. It's as if we're carrying a heavy backpack, filled with the burdens of our past, our fears, and our doubts. But what if I told you that this weight is not just a product of our external circumstances, but also of our internal emotional set points? These set points are like the default settings on our emotional thermostat, determining how we feel, react, and respond to the world around us.
+faqs:
+  - q: "How can I change my emotional set point?"
+    a: "You can shift your emotional set point by consciously choosing new perceptions and responses to daily events. This involves practicing perceptive authorship—actively shaping how you interpret experiences rather than reacting automatically."
+  - q: "Why do I keep feeling the same emotions repeatedly?"
+    a: "Recurring emotions often stem from a fixed emotional set point, which acts as your default emotional baseline. Your brain tends to return to this familiar state unless you intentionally work to rewire your habitual perceptions."
+  - q: "Is perceptive authorship the same as manifestation?"
+    a: "No, perceptive authorship focuses on consciously shaping your perception of reality, not magically attracting outcomes. It's about taking ownership of how you interpret and respond to life, rather than trying to control external events."
+  - q: "Can shifting my emotional set point improve my daily life?"
+    a: "Yes, adjusting your emotional set point can lead to more consistent positive emotions and resilience. By changing your default perceptions, you create a more empowered and fulfilling experience of everyday moments."
+
+---
+The weight of our emotions can be overwhelming at times. It's as if we're carrying a heavy backpack, filled with the burdens of our past, our fears, and our doubts. But what if I told you that this weight is not just a product of our external circumstances, but also of our internal emotional set points? These set points are like the default settings on our emotional thermostat, determining how we feel, react, and respond to the world around us.
 
 I remember a time when my emotional set point was stuck on anxiety. Every little thing would trigger a wave of fear and worry, and I felt like I was constantly walking on eggshells, never knowing when the next storm would hit. But as I began to explore the concept of emotional set points, I realized that I had the power to shift them. It wasn't about changing my external circumstances, but about rewiring my internal emotional landscape.
 

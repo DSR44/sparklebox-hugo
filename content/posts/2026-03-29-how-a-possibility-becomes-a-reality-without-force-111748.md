@@ -19,7 +19,18 @@ keywords:
   - "alchemy"
   - "consciousness"
   - "transformation"
----I used to think that if I wasn’t pushing, I was failing.  
+faqs:
+  - q: "How can I change my reality without forcing things to happen?"
+    a: "You shift your perception first—when your inner narrative changes, your actions and opportunities naturally align with that new reality. It's about working with your mind's architecture rather than against external resistance."
+  - q: "What does 'mental alchemy' mean in personal development?"
+    a: "Mental alchemy is the practice of transforming limiting beliefs and negative thought patterns into empowering ones, effectively changing how you experience and respond to life. It's an internal process that reshapes your external world without brute effort."
+  - q: "Why does perception come before reality in manifestation?"
+    a: "Your brain filters and organizes information based on existing beliefs, so changing your perception literally changes what you notice and act on. This is why two people can experience the same situation completely differently—their perceived reality shapes their actual outcomes."
+  - q: "Can you really create change without forcing or hustling?"
+    a: "Yes, by aligning your subconscious beliefs with your conscious goals, you reduce internal resistance and attract matching opportunities. This approach feels more sustainable because it works from the inside out rather than relying on willpower alone."
+
+---
+I used to think that if I wasn’t pushing, I was failing.  
 That if a dream hadn’t yet arrived, I simply hadn’t bled enough for it.  
 So I white-knuckled my visions—journaling harder, visualising longer, chanting “I am worthy” until my throat rasped like sandpaper—while quietly terrified that nothing was listening.  
 

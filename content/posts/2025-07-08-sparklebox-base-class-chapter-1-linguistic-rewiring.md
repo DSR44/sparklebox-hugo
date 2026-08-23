@@ -19,7 +19,12 @@ cover:
   image: "/generic-post-images/alchemy-1.jpg"
   alt: "Sparklebox Base Class, Chapter 1: Linguistic Rewiring"
   caption: "Elle Vida | Sparklebox"
----## ✨ Sparklebox Base Class: Chapter 1 ✨
+faqs:
+  - q: "Why is language important in mental alchemy?"
+    a: "Language is the scaffolding of thought — every belief, emotion, and intention passes through it before taking shape. In mental alchemy, changing your linguistic patterns is the primary lever for transmuting old mental structures into new ones."
+
+---
+## ✨ Sparklebox Base Class: Chapter 1 ✨
 
         Rewiring Subconscious Linguistics Through Affirmations
 

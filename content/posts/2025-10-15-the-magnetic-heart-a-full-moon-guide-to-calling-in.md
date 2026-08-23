@@ -19,7 +19,18 @@ keywords:
   - "consciousness"
   - "inner work"
   - "spiritual technology"
----There's a part of you that already knows the sensation of being fully seen and loved, a resonance that echoes through your entire being like a haunting melody. You've felt it in fleeting moments, perhaps in the warmth of a summer breeze, the taste of a home-cooked meal, or the sound of a loved one's laughter, and it's this memory that your heart is trying to reclaim.
+faqs:
+  - q: "How can I use the full moon to attract my soulmate?"
+    a: "This guide by Elle Vida teaches you to use mental alchemy and perception architecture during the full moon to align your energy and call in your soulmate. The core principle is that shifting your perception precedes and shapes your reality."
+  - q: "Does the full moon really help with manifesting love?"
+    a: "Many spiritual traditions believe the full moon's energy amplifies intention-setting, making it a powerful time for love manifestation. This guide provides a specific framework to harness that energy for calling in a soulmate."
+  - q: "Why does perception come before reality in soulmate manifestation?"
+    a: "According to Elle Vida's philosophy, your perception and mental state create the energetic blueprint that your reality must follow. By architecting your perception during the full moon, you actively design the conditions for your soulmate to appear."
+  - q: "Mental alchemy sounds abstract—how does it apply to finding a soulmate?"
+    a: "In this context, mental alchemy is the process of transforming your fears, doubts, and limiting beliefs about love into confident, receptive energy. It's the practical inner work that makes the external ritual of full moon manifesting effective."
+
+---
+There's a part of you that already knows the sensation of being fully seen and loved, a resonance that echoes through your entire being like a haunting melody. You've felt it in fleeting moments, perhaps in the warmth of a summer breeze, the taste of a home-cooked meal, or the sound of a loved one's laughter, and it's this memory that your heart is trying to reclaim.
 
 ## The Hidden Mechanism
 

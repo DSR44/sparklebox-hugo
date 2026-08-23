@@ -18,7 +18,18 @@ keywords:
   - "inner"
   - "sparklebox"
   - "elle vida"
----A Dream Toolkit for Self-Concept and Identity Transformation
+faqs:
+  - q: "How does Elle Vida's perceptive authorship differ from manifestation?"
+    a: "Perceptive authorship focuses on actively shaping your reality through conscious perception and narrative, rather than passively attracting outcomes. It's about becoming the author of your experience, not just a receiver."
+  - q: "Can you explain the Sparklebox philosophy in simple terms?"
+    a: "The Sparklebox philosophy suggests your inner world is a creative 'box' where your perceptions and stories actively build your external reality. It's about recognizing your role as the creator of your own experience."
+  - q: "Why is perception considered a form of creation in this essay?"
+    a: "Elle Vida argues that how you perceive and frame events directly shapes your reality and possibilities. Your perception isn't just passive observation; it's the foundational act that constructs your world."
+  - q: "Where can I learn more about perceptive authorship techniques?"
+    a: "The blog post itself introduces the core concept, and Elle Vida's work often explores practical applications. Look for her essays or talks that delve into narrative reframing and conscious perception exercises."
+
+---
+A Dream Toolkit for Self-Concept and Identity Transformation
 
 *This is not self-help. This is self-awakening. One spell at a time.*
 

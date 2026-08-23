@@ -21,6 +21,16 @@ keywords:
   - "perception"
   - "cognitive upgrade"
   - "theta state"
+faqs:
+  - q: "How does the structure behind frequency shifts differ from self-help advice?"
+    a: "The structure focuses on systemic, energetic patterns rather than individual willpower or mindset tricks. It emphasizes alignment with natural laws instead of forcing change through effort."
+  - q: "Why is the opposite of self-help considered more effective for frequency upgrades?"
+    a: "Self-help often reinforces ego-driven goals, while true frequency shifts require surrendering to a larger structure. This approach works with universal rhythms rather than personal ambition."
+  - q: "Can you explain the role of structure in personal frequency shifts?"
+    a: "Structure provides the stable framework that allows energy to reorganize naturally. Without it, shifts remain temporary or chaotic."
+  - q: "What does Elle Vida mean by 'the opposite of self-help' in frequency work?"
+    a: "She refers to moving away from self-focused effort and toward co-creation with universal intelligence. This means listening and allowing rather than constantly doing."
+
 ---
 There is a tightness in your throat right now. Not pain. Just pressure. A quiet constriction that appears every time someone says "you just need to believe it" or "raise your frequency" or "change your mindset." That feeling is not failure. It is intelligence.
 

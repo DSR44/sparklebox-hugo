@@ -20,6 +20,16 @@ keywords:
   - "inner work"
   - "spiritual technology"
 lastmod: 2026-08-13
+faqs:
+  - q: "How does water memory relate to the collective unconscious?"
+    a: "The blog explores the idea that water may retain information or 'memory,' drawing parallels to Carl Jung's concept of a shared, inherited reservoir of human experiences and archetypes. It suggests both phenomena challenge our understanding of how information is stored and shared beyond the physical brain."
+  - q: "Can perception really shape reality according to Elle Vida?"
+    a: "Yes, Elle Vida's concept of 'perceptive authorship' posits that our conscious observation and interpretation actively participate in creating our experienced reality, not just passively receiving it. This aligns with the blog's theme that our inner world and collective unconscious influence the outer world."
+  - q: "Where can I find more about the science behind water memory?"
+    a: "The blog post itself delves into the controversial and intriguing research on water memory, often associated with homeopathy and studies by scientists like Jacques Benveniste. For further reading, it points to both supportive and critical scientific literature to present a balanced view."
+  - q: "Is the collective unconscious a proven scientific theory?"
+    a: "The collective unconscious, a theory from analytical psychology, is not a proven scientific fact in the empirical sense but remains a powerful and influential concept in psychology and the humanities. The blog uses it as a framework to explore the deeper, shared connections hinted at by ideas like water memory."
+
 ---
 What is the memory of water, and how does it connect to our collective unconscious?
 

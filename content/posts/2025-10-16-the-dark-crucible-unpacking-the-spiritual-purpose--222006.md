@@ -19,7 +19,18 @@ keywords:
   - "consciousness"
   - "inner work"
   - "spiritual technology"
----There's a part of you that has been whispering secrets in the dead of night, when the world outside is quiet and your soul is most awake. You've felt the stirrings of a deeper wisdom, a knowing that transcends the chaos and uncertainty that has defined your most challenging year.
+faqs:
+  - q: "How can a terrible year have a spiritual purpose?"
+    a: "A difficult year can act as a 'dark crucible,' a transformative container that forces deep inner work, shedding old identities and beliefs to make way for profound growth and a more authentic self."
+  - q: "What does 'perception is creation' mean in the context of suffering?"
+    a: "It suggests that how we interpret and frame our painful experiences (our perception) actively shapes the meaning and outcome we create from them, turning suffering into a narrative of purpose rather than just loss."
+  - q: "How do I find meaning in my worst year instead of just feeling broken?"
+    a: "Start by shifting from asking 'Why did this happen to me?' to 'What is this asking of me?' or 'What strength or truth is this forging in me?' This reframes the experience as a challenging but purposeful chapter."
+  - q: "Can you explain the idea of 'perceptive authorship' after hardship?"
+    a: "Perceptive authorship means consciously taking the role of author of your life story, choosing to interpret and write your narrative from a place of learned wisdom and resilience rather than being a passive victim of circumstances."
+
+---
+There's a part of you that has been whispering secrets in the dead of night, when the world outside is quiet and your soul is most awake. You've felt the stirrings of a deeper wisdom, a knowing that transcends the chaos and uncertainty that has defined your most challenging year.
 
 ## The Hidden Mechanism
 

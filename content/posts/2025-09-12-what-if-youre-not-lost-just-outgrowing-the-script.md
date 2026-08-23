@@ -17,7 +17,18 @@ cover:
   image: "/generic-post-images/alchemy-2.jpg"
   alt: "What If You’re Not Lost — Just Outgrowing the Script"
   caption: "Elle Vida | Sparklebox"
----## 
+faqs:
+  - q: "How do I know if I'm actually lost or just growing out of my old life?"
+    a: "Check for a sense of stagnation despite effort — true feeling 'lost' comes from confusion, while outgrowing feels like a quiet mismatch. If familiar goals no longer excite you, you're likely evolving. Trust that discomfort as a sign of expansion, not failure."
+  - q: "Can changing my perspective actually shift my reality?"
+    a: "Yes, perception architecture works by rewiring your internal narrative to match your desired reality. When you choose a new lens, your actions and opportunities naturally align. It's not wishful thinking—it's building a mental blueprint that guides your choices."
+  - q: "What does mental alchemy involve for personal growth?"
+    a: "Mental alchemy transforms limiting beliefs into empowering ones by consciously reframing your inner dialogue. It involves identifying old 'scripts' — inherited or societal narratives — and consciously rewriting them. This shifts your energy and attracts aligned experiences."
+  - q: "Why does feeling out of place mean I might be expanding?"
+    a: "Outgrowing your script often manifests as a disconnect between your inner self and outer life, a hallmark of growth. This tension signals that you're ready to shed what no longer fits. Embrace it as proof you're evolving beyond past constraints."
+
+---
+## 
 ✨ Elle Vida’s Mirror Box
 
 ### 

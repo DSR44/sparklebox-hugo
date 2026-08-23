@@ -21,7 +21,18 @@ keywords:
   - "perception"
   - "cognitive upgrade"
   - "theta state"
----Your nervous system is already trying to do this without you.
+faqs:
+  - q: "Why does my nervous system struggle to make positive changes even when I want to?"
+    a: "Your nervous system is designed to adapt, but external stressors, environmental triggers, and ingrained habits can block its natural ability to shift. The post explains how factors in your surroundings often override your body's innate wisdom."
+  - q: "How can I tell if my environment is preventing my nervous system from shifting?"
+    a: "Signs include persistent tension, feeling stuck despite effort, or reactions that don't match present circumstances. These patterns suggest the space around you may be reinforcing old stress responses."
+  - q: "What role does the Frequency Upgrade play in helping nervous system shifts?"
+    a: "The Frequency Upgrade is a framework mentioned in the post that addresses removing external barriers to allow your nervous system's natural adaptability to emerge. It focuses on aligning your surroundings with your body's inherent capacity for change."
+  - q: "Can adjusting my environment really help my nervous system heal or change?"
+    a: "Yes, modifying external influences—like reducing sensory overload, changing routines, or curating supportive spaces—can reduce interference with your nervous system's self-regulating abilities. The post emphasizes that shifting contexts often precedes internal transformation."
+
+---
+Your nervous system is already trying to do this without you.
 
 The first truth: every mammalian body is wired to return to coherence. Heart-rate variability climbs back toward baseline after the threat passes. Cortisol metabolises. The vagus nerve fans open like a morning-glory blossom, signalling safety to every organ. This is not optimism; it is mammalian design. Your cells remember the instructions.
 

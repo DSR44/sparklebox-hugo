@@ -19,6 +19,10 @@ cover:
   image: "/generic-post-images/mystical-5.jpg"
   alt: "The Creator Self & The Myth of the Broken Mind | Sparklebox Base Class 5"
   caption: "Elle Vida | Sparklebox"
+faqs:
+  - q: "What If You Were Never Broken?"
+    a: "Let’s ask the real question:"
+
 ---
 ##  ✨ Sparklebox Base Class
 

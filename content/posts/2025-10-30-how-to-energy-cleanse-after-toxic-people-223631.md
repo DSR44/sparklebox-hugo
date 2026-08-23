@@ -19,7 +19,18 @@ keywords:
   - "mysticism"
   - "consciousness"
   - "inner work"
----You know that feeling when you've been around someone who's totally drained your energy, and you can't shake off the sensation that you're still carrying their negativity around with you? Like, I was at a family gathering last weekend, and my aunt was being her usual critical self. By the end of the night, I felt like I was walking around with a thick, grey fog stuck to my skin. It was suffocating.
+faqs:
+  - q: "How do I protect my energy after being around toxic people?"
+    a: "Start by acknowledging what you absorbed without judgment, then use grounding techniques like deep breathing, time in nature, or journaling to release the residual emotional weight."
+  - q: "Can you really reset your energy field after draining interactions?"
+    a: "Yes, you can reset your energy field through conscious practices like visualization, salt baths, or simply spending quiet time alone to let your nervous system recalibrate."
+  - q: "Why does perception matter more than manifestation for healing?"
+    a: "Perception shapes how you experience reality moment to moment, while manifestation focuses on future outcomes; shifting your perception offers immediate relief and agency in the present."
+  - q: "What are simple daily rituals to cleanse negative energy?"
+    a: "Try morning sunlight exposure, mindful movement like stretching, or a brief digital detox—small consistent acts build a protective energetic foundation over time."
+
+---
+You know that feeling when you've been around someone who's totally drained your energy, and you can't shake off the sensation that you're still carrying their negativity around with you? Like, I was at a family gathering last weekend, and my aunt was being her usual critical self. By the end of the night, I felt like I was walking around with a thick, grey fog stuck to my skin. It was suffocating.
 
 Ever notice how some people can make you feel like you're the problem, even when you know you're not? It's like they have this weird power to make you doubt yourself, to make you wonder if maybe you are the one who's crazy. And then, when you finally get away from them, you're left feeling like you need to scrub yourself clean, to get rid of the toxic energy they've left behind.
 

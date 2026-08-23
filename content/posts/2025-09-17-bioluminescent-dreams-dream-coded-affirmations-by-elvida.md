@@ -19,7 +19,18 @@ cover:
   image: "/generic-post-images/foggy-forest-2.jpg"
   alt: "Bioluminescent Dreams | Dream-Coded Affirmations by Elvida"
   caption: "Elle Vida | Sparklebox"
----## Bioluminescent Dreams
+faqs:
+  - q: "How do dream-coded affirmations work according to Elvida?"
+    a: "Elvida's approach uses mental alchemy to reprogram subconscious patterns through affirmations embedded in dream states, helping shift perception before reality follows."
+  - q: "Can perception architecture really change my reality?"
+    a: "Yes — the core principle is that perception precedes reality, so by consciously designing how you interpret experiences, you actively shape what manifests in your life."
+  - q: "Who is Elle Vida and what is her background?"
+    a: "Elle Vida is the creator behind Elvida's Bioluminescent Dreams, specializing in mental alchemy and perception architecture to help people transform their inner and outer worlds."
+  - q: "Where can I find Elvida's dream-coded affirmation practices?"
+    a: "You can explore her full collection of bioluminescent dream affirmations and perception tools directly on the Sparklebox blog post and linked Elvida resources."
+
+---
+## Bioluminescent Dreams
 
 Beneath the surface of ordinary thought lies a hidden glow. Just as the deep ocean holds bioluminescent creatures that light their own way through darkness, so too do we carry inner radiance waiting to be awakened.
 

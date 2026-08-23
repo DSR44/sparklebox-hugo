@@ -19,6 +19,16 @@ keywords:
   - "consciousness"
   - "inner work"
   - "spiritual technology"
+faqs:
+  - q: "How do binaural beats work for meditation?"
+    a: "Binaural beats work by playing two slightly different frequencies in each ear, causing your brain to perceive a third, pulsing tone. This encourages your brainwaves to synchronize with that beat, helping you reach a deeper meditative state."
+  - q: "Can isochronic tones help with spiritual growth?"
+    a: "Yes, isochronic tones can support spiritual growth by using evenly spaced pulses of sound to entrain your brainwaves. This can help you achieve states of consciousness conducive to deep introspection and connection."
+  - q: "Are there any side effects from listening to binaural beats?"
+    a: "For most people, binaural beats are safe, but some may experience mild headaches or dizziness, especially at first. It's best to listen at a comfortable volume and avoid using them while driving or operating machinery."
+  - q: "Which frequencies are best for healing and relaxation?"
+    a: "Delta (0.5-4 Hz) and theta (4-8 Hz) frequencies are most commonly associated with deep relaxation, healing, and restorative sleep. Alpha frequencies (8-13 Hz) are also popular for promoting calm and stress relief."
+
 ---
 Ever notice how certain sounds can transport you to another world? Like the way a gentle stream can calm your mind or the sound of a thunderstorm can energize your body? Sound has a way of tapping into our deepest selves, awakening emotions, and even altering our consciousness. I was experimenting with binaural beats at 3am on a Tuesday, trying to shake off a bout of insomnia, when I stumbled upon a frequency that literally felt like a warm hug for my brain. 
 

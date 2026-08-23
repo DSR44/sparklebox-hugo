@@ -19,6 +19,16 @@ keywords:
   - "alchemy"
   - "consciousness"
   - "transformation"
+faqs:
+  - q: "Why do I procrastinate even on tasks I want to do?"
+    a: "Procrastination is often driven by emotional avoidance—the brain prioritizes feeling good now over future payoff. When a task triggers anxiety, self-doubt, or overwhelm, your mind seeks temporary relief through distraction."
+  - q: "How is procrastination linked to anxiety?"
+    a: "Procrastination and anxiety form a cycle: anxiety about a task leads to avoidance, which creates more anxiety as deadlines approach. This isn't self-sabotage—it's your nervous system trying to protect you from perceived threat."
+  - q: "Does procrastination mean I'm lazy?"
+    a: "No—procrastination is an emotional regulation problem, not a character flaw. Research shows it's a coping mechanism for managing difficult emotions like fear of failure or perfectionism, not a lack of willpower."
+  - q: "How can I stop procrastinating using neuroscience?"
+    a: "Start by reducing the emotional barrier—break the task into tiny, non-threatening steps to lower your brain's threat response. Pairing this with self-compassion (rather than self-criticism) actually rewires your motivation pathways over time."
+
 ---
 There's a particular kind of exhaustion that comes from procrastination. It's not the exhaustion of having done too much, but the exhaustion of having done nothing at all. The weight of unfinished tasks, unmet deadlines, and unfulfilled potential can be crushing. And yet, we often find ourselves stuck in this cycle, unable to break free.
 

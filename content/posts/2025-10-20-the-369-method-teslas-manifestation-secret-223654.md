@@ -8,7 +8,7 @@ tags:
   - "consciousness"
   - "inner work"
   - "spiritual technology"
-description: "Discover the 369 method based on Nikola Tesla's numerology principles. Learn how this manifestation technique uses repetition to focus your intentions and attract goals."
+description: "Discover Nikola Tesla's 369 manifestation method. Learn how this number sequence can help you focus your intentions and attract your goals."
 cover:
   image: "/generic-post-images/leonardo-32.jpg"
   alt: "The 369 Method: Tesla's Manifestation Secret"

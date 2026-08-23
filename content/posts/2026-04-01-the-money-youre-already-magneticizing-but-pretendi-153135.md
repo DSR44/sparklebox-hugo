@@ -8,7 +8,7 @@ tags:
   - "perception"
   - "healing"
   - "body wisdom"
-description: "The Money You're Already Magneticizing (But Pretending Not to Notice). Perception is Creation — Elle Vida on perceptive authorship, not manifestation…"
+description: "Discover the hidden wealth you're already attracting but ignoring. Learn evidence-based strategies to recognize and embrace your financial magnetism today."
 cover:
   image: "/pinterest-images/8224960020_perception-creates-reality-daily-practice.png"
   alt: "The Money You're Already Magneticizing (But Pretending Not to Notice)"

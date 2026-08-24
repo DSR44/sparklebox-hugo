@@ -1,5 +1,5 @@
 ---
-title: "The Quiet Bankruptcy of Saying 'I Am Rich' While Checking Your Overdraft"
+title: "Saying 'I Am Rich' While Checking Your Overdraft"
 date: 2026-04-05T07:57:43+00:00
 categories:
   - "Sparklebox Realm"
@@ -8,7 +8,7 @@ tags:
   - "perception"
   - "healing"
   - "body wisdom"
-description: "The Quiet Bankruptcy of Saying 'I Am Rich' While Checking Your Overdraft. Perception is Creation — Elle Vida on perceptive authorship, not manifestation…"
+description: "Discover why saying 'I am rich' while broke is a dangerous mindset trap. Learn evidence-based strategies to build real wealth and financial security."
 cover:
   image: "/pinterest-images/8224693822_perception-creates-reality-mindset.png"
   alt: "The Quiet Bankruptcy of Saying 'I Am Rich' While Checking Your Overdraft"
@@ -28,7 +28,6 @@ faqs:
     a: "This phrase critiques the practice of affirming wealth while ignoring financial stress, which can lead to emotional and practical exhaustion without real progress."
   - q: "What does Elle Vida mean by 'perception is creation'?"
     a: "She argues that how you perceive and author your own story directly shapes your reality, making conscious awareness more powerful than repetitive affirmations."
-
 ---
 The woman next to me on the subway keeps whispering “money flows easily to me” while her thumb refreshes a balance that hasn’t changed in three days. She doesn’t notice I can see her screen. I wonder if she’s praying or lying.
 

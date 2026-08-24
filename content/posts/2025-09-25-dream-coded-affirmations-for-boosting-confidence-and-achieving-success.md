@@ -1,5 +1,5 @@
 ---
-title: "Dream Coded Affirmations for Boosting Confidence and Achieving Success"
+title: "Dream Coded Affirmations for Confidence and Success"
 date: 2025-09-25T09:44:31+0000
 
 slug: "dream-coded-affirmations-for-boosting-confidence-and-achieving-success"
@@ -28,7 +28,6 @@ faqs:
     a: "Elle Vida is a mindset coach who teaches perceptive authorship, a method focused on consciously shaping your perception to create desired outcomes rather than relying on passive manifestation."
   - q: "How often should I practice these affirmations for best results?"
     a: "For optimal results, practice your dream coded affirmations nightly before sleep and repeat them during morning routines to reinforce positive beliefs throughout the day."
-
 ---
 Dream Coded Affirmations for Boosting Confidence and Achieving Success
 

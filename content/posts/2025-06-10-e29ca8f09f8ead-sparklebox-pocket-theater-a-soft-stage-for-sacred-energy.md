@@ -11,7 +11,7 @@ tags:
   - "Pocket Theater"
   - "Subconscious Healing"
 draft: false
-description: "Sparklebox Pocket Theater: A Soft Stage for Sacred Energy. The stage is soft with morning light."
+description: "Discover Sparklebox Pocket Theater, a soft stage for sacred energy where morning light meets intentional performance. Learn how this gentle ritual space transforms daily practice."
 keywords:
   - "daily affirmations"
   - "dreamcore wellness"
@@ -30,7 +30,6 @@ faqs:
     a: "Place it on a windowsill, a quiet shelf, or a bedside table where it can catch natural morning light and remain undisturbed, enhancing its serene effect."
   - q: "What makes this theater 'soft' and how does that affect the experience?"
     a: "The 'soft' stage refers to both its physical, cushioned material and the gentle, non-harsh lighting, which together lower sensory input and encourage a more receptive, peaceful state of mind."
-
 ---
 #### *Act V — “Fuel the Flame”*
 
@@ -38,7 +37,7 @@ faqs:
 
 ### 🕯️ *Scene opens.*
 
-![](/opening_scene-1024x775.jpg)
+![✨🎭 Sparklebox Pocket Theater: A Soft Stage for Sacred Energy](/opening_scene-1024x775.jpg)
 
 The stage is soft with morning light.
 Birdsong hums beneath a lo-fi beat.
@@ -51,7 +50,7 @@ She speaks.
 
 ### 🎙️ *Monologue (Affirmations):*
 
-![](/aaa3-1024x775.jpg)
+![✨🎭 Sparklebox Pocket Theater: A Soft Stage for Sacred Energy](/aaa3-1024x775.jpg)
 
 **“I move forward, even in stillness.”**
 *Progress doesn’t always make noise.*

@@ -47,7 +47,7 @@ title: "Welcome to the Sparklebox Sanctuary"
 <div class="affirmation-header">
 <span class="sb-affirmation__eyebrow">Daily Nervous System Check-In</span>
 <h2>Slow-Mo Morning Switch</h2>
-<span class="date">November 28, 2026</span>
+<span class="date">November 29, 2026</span>
 </div>
 <div class="sb-checkin__body">
 <p class="sb-checkin__hook">Your tongue has glued itself to the roof of your mouth, morning dryness running the show.</p>

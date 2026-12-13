@@ -2733,14 +2733,19 @@ main:has(.landing-page) article {
     max-width: 100%;
 }
 
-/* Musebox + Bazaar menu accents */
+/* Musebox + Bazaar + Quiet Hour menu accents */
 .musebox-link span,
-.bazaar-link span {
+.bazaar-link span,
+.quiet-hour-link span {
     font-family: 'Cinzel', serif;
 }
 
 .bazaar-link span::before {
     color: #c084fc;
+}
+
+.quiet-hour-link span {
+    letter-spacing: 0.02em;
 }
 
 /* Frequency page — cleaner, less boxy */

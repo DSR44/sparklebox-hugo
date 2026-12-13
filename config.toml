@@ -75,48 +75,54 @@ copyright = "© Elle Vida · Sparklebox — Perception is Creation"
 
   # Tools & more (dropdown)
   [[menu.main]]
+    name = "Quiet Hour"
+    url = "/categories/tools-of-the-quiet-hour/"
+    weight = 9
+
+  [[menu.main]]
     name = "The Reset"
     url = "/adaptation-protocol/"
-    weight = 9
+    weight = 10
+
   [[menu.main]]
     name = "The Drift & Oracle"
     url = "https://huggingface.co/spaces/FutureHAi/thedrift"
-    weight = 10
+    weight = 11
 
   [[menu.main]]
     name = "Constellation Compiler"
     url = "https://constellationcompiler.art/"
-    weight = 11
+    weight = 12
 
   [[menu.main]]
     name = "Dream Portals"
     url = "/the-dreamtoolkit/"
-    weight = 12
+    weight = 13
 
   [[menu.main]]
     name = "Tarot"
     url = "https://sparklebox-tarot.streamlit.app/"
-    weight = 13
+    weight = 14
 
   [[menu.main]]
     name = "Ancient Wisdom"
     url = "/categories/mystical-wisdom-series/"
-    weight = 14
+    weight = 15
 
   [[menu.main]]
     name = "Search"
     url = "/search/"
-    weight = 15
+    weight = 16
 
   [[menu.main]]
     name = "FAQ"
     url = "/faq/"
-    weight = 16
+    weight = 17
 
   [[menu.main]]
     name = "Contact"
     url = "/contact/"
-    weight = 17
+    weight = 18
 
 # PaperMod Theme Settings
 [params]

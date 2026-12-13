@@ -24,12 +24,19 @@ Sparklebox is a **consciousness & perception architecture** blog — not a lifes
 | **Mystical Wisdom** | Ancient teachings through a futuristic lens | [Browse →](/categories/mystical-wisdom-series/) |
 | **Dream and Muse Tools** | Musebox, Dream Toolkit, visual frequency language | [Browse →](/categories/dream-and-muse-tools/) · [Musebox](/musebox-dreams/) |
 
+## Tools / practice objects
+
+| | What it is | Start here |
+|---|----------|------------|
+| **Tools of the Quiet Hour** | Physical companions for the sit, the page, the tone — honest friend notes, not a shop | [Browse →](/categories/tools-of-the-quiet-hour/) |
+
 ## Supporting series
 
 - [Daily Affirmations](/categories/daily-affirmations/) — homepage transmissions (body-first language)
 - [Musebox Dreams](/musebox-dreams/) · [Dream Toolkit](/the-dreamtoolkit/) — live interactive tools (pillar: Dream and Muse Tools)
 - [Ancient Wisdom](/categories/ancient-wisdom/) — cross-cultural inner maps
 - [Transmutational Alchemy](/categories/transmutational-alchemy/) — shadow and initiation work
+
 
 ## What Sparklebox is *not*
 

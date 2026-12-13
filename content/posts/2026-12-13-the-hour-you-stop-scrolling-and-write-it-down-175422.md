@@ -12,11 +12,10 @@ description: "There's a moment that happens at night, or sometimes in the grey o
 cover:
   image: "/quiet-hour/qh-01-journal.png"
   alt: "The hour you stop scrolling and write it down"
-draft: true
+draft: false
 params:
   quiet_hour_id: "qh-01-journal"
 ---
-# The Hour You Stop Scrolling and Write It Down
 
 There's a moment that happens at night, or sometimes in the grey of early morning, when you're lying there with the phone still warm in your hand and your thumb moving on autopilot. The room is quiet. Your body is tired in a way sleep won't fix. And somewhere under all that scrolling, a thought — a real one — tries to surface. Something you noticed about yourself today. Something you want. Something you're afraid of. It arrives, and then the next video swallows it, and it's gone.
 

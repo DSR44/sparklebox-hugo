@@ -5,14 +5,14 @@
 
 <section class="sb-home-latest" aria-label="Latest transmissions">
   <div class="sb-home-latest__header">
-    <span class="sb-explore-hub__eyebrow">From the archives</span>
-    <h2>Latest Transmissions</h2>
-    <p>Perception architecture, frequency science, and mystical essays — newest first.</p>
+    <span class="sb-home-latest__eyebrow">From the archives</span>
+    <h2>Latest</h2>
+    <p>Newest essays and practice notes — three at a time.</p>
     <a class="sb-btn" href="/posts/">View all posts →</a>
   </div>
   <div class="homepage-posts-grid">
     <div class="sb-posts-grid sb-posts-grid--home">
-        {{- range first 6 (where site.RegularPages "Type" "posts") }}
+        {{- range first 3 (where site.RegularPages "Type" "posts") }}
         <article class="sb-post-card">
           <a href="{{ .RelPermalink }}" class="sb-post-card__link">
             {{- if .Params.cover.image }}

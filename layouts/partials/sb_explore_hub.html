@@ -1,131 +1,65 @@
-{{/* Cyber playground — floating neon cards, Apple-style tiles */}}
-<section class="sb-playground" aria-label="Explore Sparklebox">
-  <div class="sb-playground__neon-bar" aria-hidden="true"></div>
-  <div class="sb-playground__header">
-    <span class="sb-playground__eyebrow">The Playground</span>
-    <p class="sb-playground__headline">Stay. Explore. Go deeper.</p>
-    <p>The Path (Map + Reset), dream portals, AI muse, and soundscapes — tap in.</p>
-  </div>
+{{/* Slim directory — one place for deeper tools, no neon card wall */}}
+<section class="sb-directory" aria-label="Explore Sparklebox">
+  <header class="sb-directory__header">
+    <p class="sb-directory__eyebrow">Also here</p>
+    <h2 class="sb-directory__title">Go deeper</h2>
+    <p class="sb-directory__lead">The core work, the interactive tools, and a few side doors — pick one when you’re ready.</p>
+  </header>
 
-  <div class="sb-play-grid">
-<a class="sb-play-card sb-play-card--wide sb-play-card--seen" href="/seen/">
-      <div class="sb-play-card__icon sb-play-card__icon--seen" aria-hidden="true">
-        <img src="/images/seen/eye-symbol.svg" alt="" width="32" height="32">
-      </div>
-      <div class="sb-play-card__body">
-        <span class="sb-play-card__label">Interactive · Free · New</span>
-        <h3>SEEN</h3>
-        <p>Five questions. One mirror. The experience of being witnessed — screenshot it, share it, feel it.</p>
-      </div>
-      <span class="sb-play-card__chev" aria-hidden="true">›</span>
-    </a>
+  <ul class="sb-directory__list">
+    <li>
+      <a class="sb-directory__row" href="/the-path/">
+        <span class="sb-directory__name">The Path</span>
+        <span class="sb-directory__desc">The Map and The Reset — where you operate, and why you get stuck.</span>
+      </a>
+    </li>
+    <li>
+      <a class="sb-directory__row" href="/seen/">
+        <span class="sb-directory__name">SEEN</span>
+        <span class="sb-directory__desc">Five questions. One Perception Mirror. Free.</span>
+      </a>
+    </li>
+    <li>
+      <a class="sb-directory__row" href="/the-architecture/">
+        <span class="sb-directory__name">The Layered Tree</span>
+        <span class="sb-directory__desc">Subscriber series — the architecture behind Perception is Creation.</span>
+      </a>
+    </li>
+    <li>
+      <a class="sb-directory__row" href="/the-dreamtoolkit/">
+        <span class="sb-directory__name">Dream Toolkit</span>
+        <span class="sb-directory__desc">Element portals — Fire, Water, Earth, Air, and beyond.</span>
+      </a>
+    </li>
+    <li>
+      <a class="sb-directory__row" href="/musebox-dreams/">
+        <span class="sb-directory__name">Musebox</span>
+        <span class="sb-directory__desc">Visual prompts and mantras from the poetic muse.</span>
+      </a>
+    </li>
+    <li>
+      <a class="sb-directory__row" href="/soundbox/">
+        <span class="sb-directory__name">Soundbox</span>
+        <span class="sb-directory__desc">Soundscapes for focus, drift, and calm.</span>
+      </a>
+    </li>
+    <li>
+      <a class="sb-directory__row" href="/frequency-upgrade/">
+        <span class="sb-directory__name">Frequency Upgrade</span>
+        <span class="sb-directory__desc">β → α → θ → α′ Prime — the Map transmissions.</span>
+      </a>
+    </li>
+    <li>
+      <a class="sb-directory__row" href="/adaptation-protocol/">
+        <span class="sb-directory__name">Adaptation Protocol</span>
+        <span class="sb-directory__desc">The Reset track — recalibration after the spiral.</span>
+      </a>
+    </li>
+  </ul>
 
-<a class="sb-play-card sb-play-card--wide sb-play-card--architecture" href="/the-architecture/">
-      <div class="sb-play-card__icon sb-play-card__icon--architecture" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22V8M12 8L6 14M12 8l6 6M4 10l8-8 8 8"/></svg>
-      </div>
-      <div class="sb-play-card__body">
-        <span class="sb-play-card__label">Subscriber series · New</span>
-        <h3>The Layered Tree</h3>
-        <p>Six layers — the architecture behind Perception is Creation. The deeper read for serious seekers.</p>
-      </div>
-      <span class="sb-play-card__chev" aria-hidden="true">›</span>
-    </a>
-
-    <a class="sb-play-card sb-play-card--wide sb-play-card--accent" href="/the-path/">
-      <div class="sb-play-card__icon sb-play-card__icon--freq" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 14v-4M8 16V8M12 18V6M16 14V10M20 12V12"/></svg>
-      </div>
-      <div class="sb-play-card__body">
-        <span class="sb-play-card__label">Core work</span>
-        <h3>The Path</h3>
-        <p>The Map shows where you operate. The Reset shows why you got stuck.</p>
-      </div>
-      <span class="sb-play-card__chev" aria-hidden="true">›</span>
-    </a>
-
-    <a class="sb-play-card sb-play-card--wide" href="/the-dreamtoolkit/">
-      <div class="sb-play-card__icon sb-play-card__icon--portals" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M6.3 6.3l11.4 11.4M17.7 6.3L6.3 17.7"/></svg>
-      </div>
-      <div class="sb-play-card__body">
-        <span class="sb-play-card__label">8 interactive portals</span>
-        <h3>Dream Toolkit</h3>
-        <p>Fire, Water, Earth, Air & beyond — your transformation playground.</p>
-      </div>
-      <span class="sb-play-card__chev" aria-hidden="true">›</span>
-    </a>
-
-    <a class="sb-play-card" href="/musebox-dreams/">
-      <div class="sb-play-card__icon sb-play-card__icon--muse" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7L12 16.8 5.7 21l2.3-7-6-4.6h7.6z"/></svg>
-      </div>
-      <div class="sb-play-card__body">
-        <span class="sb-play-card__label">AI · Daily</span>
-        <h3>Musebox</h3>
-        <p>Visual prompts & mantras from your poetic muse.</p>
-      </div>
-      <span class="sb-play-card__chev" aria-hidden="true">›</span>
-    </a>
-
-    <a class="sb-play-card" href="/soundbox/">
-      <div class="sb-play-card__icon sb-play-card__icon--sound" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V6l12-2v14"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-      </div>
-      <div class="sb-play-card__body">
-        <span class="sb-play-card__label">Audio</span>
-        <h3>Soundbox</h3>
-        <p>Soundscapes for focus, drift, and cosmic calm.</p>
-      </div>
-      <span class="sb-play-card__chev" aria-hidden="true">›</span>
-    </a>
-
-    <a class="sb-play-card" href="/frequency-upgrade/">
-      <div class="sb-play-card__icon sb-play-card__icon--freq" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 14v-4M8 16V8M12 18V6M16 14V10M20 12V12"/></svg>
-      </div>
-      <div class="sb-play-card__body">
-        <span class="sb-play-card__label">The Map · Live</span>
-        <h3>Frequency Upgrade</h3>
-        <p>β → α → θ → α′ Prime. 25 transmissions.</p>
-      </div>
-      <span class="sb-play-card__chev" aria-hidden="true">›</span>
-    </a>
-
-    <a class="sb-play-card" href="/adaptation-protocol/">
-      <div class="sb-play-card__icon sb-play-card__icon--freq" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg>
-      </div>
-      <div class="sb-play-card__body">
-        <span class="sb-play-card__label">The Reset · Soon</span>
-        <h3>Adaptation Protocol</h3>
-        <p>Neurological recalibration after the spiral.</p>
-      </div>
-      <span class="sb-play-card__chev" aria-hidden="true">›</span>
-    </a>
-
-    <a class="sb-play-card" href="https://sparklebox-tarot.streamlit.app/" target="_blank" rel="noopener">
-      <div class="sb-play-card__icon sb-play-card__icon--tarot" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h8M8 14h5"/></svg>
-      </div>
-      <div class="sb-play-card__body">
-        <span class="sb-play-card__label">Oracle</span>
-        <h3>Tarot</h3>
-        <p>AI-guided draws for reflection.</p>
-      </div>
-      <span class="sb-play-card__chev" aria-hidden="true">›</span>
-    </a>
-
-    <a class="sb-play-card" href="https://huggingface.co/spaces/FutureHAi/thedrift" target="_blank" rel="noopener">
-      <div class="sb-play-card__icon sb-play-card__icon--drift" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 6v6l4 2M22 2l-3 3M22 2v5"/></svg>
-      </div>
-      <div class="sb-play-card__body">
-        <span class="sb-play-card__label">Live AI</span>
-        <h3>The Drift</h3>
-        <p>Generative engine — always running.</p>
-      </div>
-      <span class="sb-play-card__chev" aria-hidden="true">›</span>
-    </a>
-  </div>
+  <p class="sb-directory__secondary">
+    <a href="https://sparklebox-tarot.streamlit.app/" target="_blank" rel="noopener">Tarot</a>
+    <span aria-hidden="true">·</span>
+    <a href="https://huggingface.co/spaces/FutureHAi/thedrift" target="_blank" rel="noopener">The Drift</a>
+  </p>
 </section>

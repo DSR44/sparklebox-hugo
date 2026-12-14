@@ -68,7 +68,6 @@ Perception is not a mirror. It's a doorway. And the quiet work is learning to te
 
 • [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/) — Mental Alchemy Guide
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals
-• [Soundbox](/soundbox/) — Healing Frequencies
 
 ## Related reading
 

@@ -88,7 +88,6 @@ faqs:
 
 • [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/) — Mental Alchemy Guide
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals
-• [Soundbox](/soundbox/) — Healing Frequencies
 
 ## Related reading
 

@@ -78,7 +78,6 @@ The practice is simple. The application is everything. You don't need to become 
 
 • [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/) — Mental Alchemy Guide
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals
-• [Soundbox](/soundbox/) — Healing Frequencies
 ---
 
 **⚡ Part of [The Frequency Upgrade](/frequency-upgrade/)** — Elle Vida's series on cognitive frequency bands, perception architecture, and the path from Baseline Beta to Alpha Prime.

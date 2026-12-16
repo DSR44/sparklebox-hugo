@@ -1,23 +1,14 @@
 {{- $src := .src -}}
 {{- if not $src -}}{{- return -}}{{- end -}}
-{{- if not (hasPrefix $src "/") -}}
+{{- if and (not (hasPrefix $src "http://")) (not (hasPrefix $src "https://")) (not (hasPrefix $src "/")) -}}
   {{- $src = printf "/%s" $src -}}
 {{- end -}}
 {{- $alt := .alt | default "" | plainify -}}
 {{- $loading := .loading | default "lazy" -}}
 {{- $class := .class | default "" -}}
-{{- $meta := index site.Data.image_manifest $src -}}
-{{- $display := $src -}}
-{{- with $meta -}}
-  {{- with .webp -}}{{- $display = . -}}{{- end -}}
-{{- else -}}
-  {{- if hasSuffix $src ".png" -}}
-    {{- $display = replace $src ".png" ".webp" -}}
-  {{- else if hasSuffix $src ".jpg" -}}
-    {{- $display = replace $src ".jpg" ".webp" -}}
-  {{- else if hasSuffix $src ".jpeg" -}}
-    {{- $display = replace $src ".jpeg" ".webp" -}}
-  {{- end -}}
+{{- $meta := "" -}}
+{{- if hasPrefix $src "/" -}}
+  {{- $meta = index site.Data.image_manifest $src -}}
 {{- end -}}
 {{- $width := "" -}}
 {{- $height := "" -}}
@@ -25,4 +16,5 @@
   {{- with .width -}}{{- $width = . -}}{{- end -}}
   {{- with .height -}}{{- $height = . -}}{{- end -}}
 {{- end -}}
-<img src="{{ $display | absURL }}" alt="{{ $alt }}" loading="{{ $loading }}"{{ with $class }} class="{{ . }}"{{ end }}{{ with $width }} width="{{ . }}"{{ end }}{{ with $height }} height="{{ . }}"{{ end }}>
+{{- $display := partial "sb_image_url.html" (dict "src" $src) -}}
+<img src="{{ $display }}" alt="{{ $alt }}" loading="{{ $loading }}"{{ with $class }} class="{{ . }}"{{ end }}{{ with $width }} width="{{ . }}"{{ end }}{{ with $height }} height="{{ . }}"{{ end }}>

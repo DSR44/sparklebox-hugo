@@ -1,20 +1,42 @@
 {{- $src := .src -}}
 {{- if not $src -}}{{- else -}}
+{{- if or (hasPrefix $src "http://") (hasPrefix $src "https://") -}}
+{{- $src | safeURL -}}
+{{- else -}}
 {{- if not (hasPrefix $src "/") -}}
   {{- $src = printf "/%s" $src -}}
 {{- end -}}
 {{- $meta := index site.Data.image_manifest $src -}}
-{{- $display := $src -}}
+{{- $candidate := "" -}}
 {{- with $meta -}}
-  {{- with .webp -}}{{- $display = . -}}{{- end -}}
-{{- else -}}
+  {{- with .webp -}}{{- $candidate = . -}}{{- end -}}
+{{- end -}}
+{{- if not $candidate -}}
   {{- if hasSuffix $src ".png" -}}
-    {{- $display = replace $src ".png" ".webp" -}}
+    {{- $candidate = replace $src ".png" ".webp" -}}
   {{- else if hasSuffix $src ".jpg" -}}
-    {{- $display = replace $src ".jpg" ".webp" -}}
+    {{- $candidate = replace $src ".jpg" ".webp" -}}
   {{- else if hasSuffix $src ".jpeg" -}}
-    {{- $display = replace $src ".jpeg" ".webp" -}}
+    {{- $candidate = replace $src ".jpeg" ".webp" -}}
+  {{- end -}}
+{{- end -}}
+{{- $display := $src -}}
+{{- if and $candidate (fileExists (printf "static%s" $candidate)) -}}
+  {{- $display = $candidate -}}
+{{- else if fileExists (printf "static%s" $src) -}}
+  {{- $display = $src -}}
+{{- else -}}
+  {{- $stem := replaceRE `\.(webp|png|jpe?g)$` "" $src -}}
+  {{- if fileExists (printf "static%s.png" $stem) -}}
+    {{- $display = printf "%s.png" $stem -}}
+  {{- else if fileExists (printf "static%s.jpg" $stem) -}}
+    {{- $display = printf "%s.jpg" $stem -}}
+  {{- else if fileExists (printf "static%s.jpeg" $stem) -}}
+    {{- $display = printf "%s.jpeg" $stem -}}
+  {{- else if fileExists (printf "static%s.webp" $stem) -}}
+    {{- $display = printf "%s.webp" $stem -}}
   {{- end -}}
 {{- end -}}
 {{- $display | absURL -}}
+{{- end -}}
 {{- end -}}

@@ -4,6 +4,11 @@
   "framework": null,
   "redirects": [
     {
+      "source": "/posts/2026/03/bundance-is-not-a-mindset-it-is-a-mechanism/",
+      "destination": "/posts/2026/03/abundance-is-not-a-mindset-it-is-a-mechanism/",
+      "permanent": true
+    },
+    {
       "source": "/posts/2025/06/20-whimsical-affirmations-to-enchant-your-inner-world/",
       "destination": "/posts/2025/06/-20-whimsical-affirmations-to-enchant-your-inner-world/",
       "permanent": true
@@ -26,11 +31,6 @@
     {
       "source": "/posts/2026/03/imagining-vs-anticipating-why-the-difference-matters/",
       "destination": "/posts/2026/03/the-difference-between-imagining-something-and-anticipating-it-and-why-it-matters/",
-      "permanent": true
-    },
-    {
-      "source": "/posts/2026/03/abundance-is-not-a-mindset-it-is-a-mechanism/",
-      "destination": "/posts/2026/03/bundance-is-not-a-mindset-it-is-a-mechanism/",
       "permanent": true
     },
     {

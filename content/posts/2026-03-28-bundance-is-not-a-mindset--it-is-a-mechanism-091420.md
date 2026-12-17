@@ -1,6 +1,6 @@
 ---
 title: "Abundance is not a mindset — it is a mechanism"
-slug: "bundance-is-not-a-mindset-it-is-a-mechanism"
+slug: "abundance-is-not-a-mindset-it-is-a-mechanism"
 date: 2026-03-28T05:14:20+00:00
 categories:
   - "Sparklebox Realm"

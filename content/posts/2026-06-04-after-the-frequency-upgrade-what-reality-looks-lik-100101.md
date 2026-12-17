@@ -24,6 +24,7 @@ faqs:
     a: "You might notice recurring synchronicities, a heightened sense of intuition, or a feeling that your internal state more directly influences external outcomes."
   - q: "What should you expect after undergoing a frequency upgrade?"
     a: "Expect a period of adjustment as your old reference points dissolve, often followed by a deeper clarity and a sense of navigating reality with greater coherence."
+slug: "after-the-frequency-upgrade-what-reality-looks-like-when-your-perception-has-been-mathematically-recalibrated"
 ---
 
 For years I believed the world was broken. Not metaphorically — literally cracked. Like the sky was a screen and somewhere along the way, the signal had been dropped. I spent years looking for the right channel. Therapy, routines, manifesting, detoxing, boundary-setting. I did the work. I said the affirmations. I visualised. I felt it real. And still, the same Tuesday kept happening.

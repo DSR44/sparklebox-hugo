@@ -28,7 +28,7 @@ faqs:
     a: "Perceptive authorship is an active, grounded practice of consciously choosing how you perceive and engage with existing financial flows, whereas manifestation often focuses on attracting something not yet present through belief alone."
   - q: "How can I start noticing the money I'm already magneticizing?"
     a: "Begin by auditing your daily financial interactions with curiosity, not judgment—track small inflows, value exchanges, and opportunities you typically overlook to shift your perception toward abundance that's already there."
-slug: "the-money-you-re-magneticizing-but-ignoring"
+slug: "the-money-youre-already-magneticizing-but-pretending-not-to-notice"
 ---
 Something strange happens when you check your bank balance at 2 AM. The numbers don't change, but the story you're telling about them does. And here's the part nobody mentions: you're the author of that story, the narrator, and the only reader who matters. The rest is just static.
 

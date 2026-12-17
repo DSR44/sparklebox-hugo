@@ -24,7 +24,7 @@ faqs:
     a: "Confidence can be performative and situation-dependent, while quiet certainty is an internal, consistent state of knowing that doesn't fluctuate with external circumstances. It's less about proving and more about being."
   - q: "How does The Frequency Upgrade help achieve this state?"
     a: "The program provides tools and frameworks to identify and shift ingrained mental and emotional patterns, helping to recalibrate your baseline cognitive frequency toward greater coherence and calm assurance."
-slug: "quiet-certainty-calibrating-your-cognitive-frequency"
+slug: "the-quiet-certainty-of-someone-whose-cognitive-frequency-has-been-calibrated"
 ---
 
 For years I believed certainty was loud. That the people who had figured something out spoke with volume, with the kind of authority that silenced rooms. I watched them present their lives like polished presentations, all edges smoothed, all doubts edited out. I tried to copy the performance. I practiced saying "I know" in mirrors. I rehearsed confidence until it felt like armor.

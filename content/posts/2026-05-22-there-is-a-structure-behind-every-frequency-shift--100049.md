@@ -30,7 +30,7 @@ faqs:
     a: "Structure provides the stable framework that allows energy to reorganize naturally. Without it, shifts remain temporary or chaotic."
   - q: "What does Elle Vida mean by 'the opposite of self-help' in frequency work?"
     a: "She refers to moving away from self-focused effort and toward co-creation with universal intelligence. This means listening and allowing rather than constantly doing."
-slug: "the-structure-behind-frequency-shifts-opposite-of-self-help"
+slug: "there-is-a-structure-behind-every-frequency-shift-and-it-is-the-opposite-of-what-the-self-help-industry-sells"
 ---
 There is a tightness in your throat right now. Not pain. Just pressure. A quiet constriction that appears every time someone says "you just need to believe it" or "raise your frequency" or "change your mindset." That feeling is not failure. It is intelligence.
 

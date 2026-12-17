@@ -24,6 +24,7 @@ faqs:
     a: "Consuming clarity is passively absorbing information, like scrolling or listening. Compiling it means actively organizing, summarizing, or applying that knowledge to make it stick."
   - q: "What are practical steps to compile clarity instead of just consuming it?"
     a: "Start by taking notes on what you learn, then set aside time to review and connect those ideas. Turn insights into actionable steps or teach them to someone else to solidify understanding."
+slug: "what-happens-when-you-stop-consuming-clarity-and-start-compiling-it"
 ---
 
 Nobody tells you that clarity isn't something you find. It's something you download, then immediately overwrite with the next scroll, the next podcast, the next guru promising the missing piece. You think you're collecting wisdom. You're actually hoarding noise in a prettier font.

@@ -19,7 +19,7 @@ keywords:
   - "alchemy"
   - "consciousness"
   - "transformation"
-slug: "breaking-the-anxiety-loop-reclaim-authority-over-your-perception"
+slug: "the-anxiety-loop-how-to-reclaim-authority-over-your-own-perception"
 ---
 The Anxiety Loop: How to Reclaim Authority Over Your Own Perception
 

@@ -15,6 +15,7 @@ cover:
   image: "/pinterest-images/adapt-06-how-to-recalibrate-starting-with-yourself.png"
   alt: "How to recalibrate — starting with yourself"
 draft: false
+slug: "how-to-recalibrate-starting-with-yourself"
 ---
 
 The mirror doesn't lie, but lately it doesn't quite register either. You stand there in the morning, hand cool against the porcelain, looking at a face that should spark recognition—yours—but instead it delivers something closer to white noise. Like a radio between stations. You know it's you. The eyes track when you move. But the signal of "self" has gone quiet, adapted into the background hum of just another morning. This is sensory gating at its most intimate. Your nervous system learned that this reflection requires no action, no change, no alert. So it stopped sending the memo upstairs. The face became furniture. You became, to yourself, part of the wallpaper.

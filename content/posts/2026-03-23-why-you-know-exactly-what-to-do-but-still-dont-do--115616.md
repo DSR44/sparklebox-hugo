@@ -28,6 +28,7 @@ faqs:
     a: "No, knowledge alone isn't enough because your subconscious beliefs often override conscious intentions. True change requires working on the deeper layers of perception first."
   - q: "Can mental alchemy really break procrastination cycles?"
     a: "Yes, mental alchemy transforms your relationship with tasks by altering the emotional charge behind them. This makes action feel like a natural next step rather than a struggle."
+slug: "why-you-know-exactly-what-to-do-but-still-dont-do-it"
 ---
 I was standing in the grocery store checkout line when I felt it—that familiar tug between knowing and doing. The chocolate bar I'd promised myself I'd stop stress-eating sat right there at eye level, whispering its sweet surrender. My hand reached for it while my mind recited every reason not to. This dance again. This knowing better but not doing better.
 

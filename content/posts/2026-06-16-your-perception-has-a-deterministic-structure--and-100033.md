@@ -27,7 +27,7 @@ faqs:
     a: "Sit for sixty seconds without reaching for input. Notice what your hands want to do. That urge isn't boredom — it's your baseline frequency trying to maintain itself through stimulation. The silence test reveals your current calibration more accurately than any meditation app because it shows you exactly how much your nervous system depends on external noise to keep its predictions running."
   - q: "What happens when you change what you anticipate?"
     a: "The reset happens not by changing your thoughts but by changing what you anticipate. Not \"I will be successful\" but \"I can feel how next week already knows I am.\" The equation is straightforward: anticipated outcome equals nervous system response equals reality organization. Simple doesn't mean easy. Most people spend years learning to fear accurately. It takes less time to learn generative antici"
-slug: "your-perception-has-a-deterministic-structure"
+slug: "your-perception-has-a-deterministic-structure-and-once-you-see-the-equation-you-cannot-go-back-to-guessing"
 ---
 
 

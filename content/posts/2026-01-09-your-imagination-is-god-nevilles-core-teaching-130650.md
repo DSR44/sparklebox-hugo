@@ -30,6 +30,7 @@ faqs:
     a: "Perception isn’t a mirror reflecting the world—it’s the doorway through which the world arrives. Neville believed that your internal state, or consciousness, is the cause, and your external reality is the effect. What you assume to be true internally will eventually manifest externally. This means changing your life starts with changing how you perceive yourself and your circumstances."
   - q: "How can I apply Neville’s teachings in my daily life?"
     a: "Start by noticing what you’re repeatedly imagining yourself to be. Are you imagining success, love, and fulfillment, or are you dwelling on lack and limitation? Once you become aware of your dominant thoughts, you can consciously shift them. Use techniques like the “feeling of the wish fulfilled”—vividly imagine a scene that implies your desire is already real, and feel the emotions of that realit"
+slug: "your-imagination-is-god-nevilles-core-teaching"
 ---
 
 The moonlight finds me again tonight, as it often does when I’m ready to remember something I’ve been trying to forget. Its soft glow reminds me of the quiet whisper of Neville Goddard’s teachings, which have guided me on my journey of self-discovery. Tonight, I want to share the heart of his philosophy, the idea that reshaped how I see the world and my place in it: your imagination is God.

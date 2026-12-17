@@ -24,6 +24,7 @@ faqs:
     a: "They fail because they treat frequency as a feeling to be chased rather than a foundational state to be recalibrated, leading to temporary shifts at best."
   - q: "How can I tell if my frequency upgrade has become permanent?"
     a: "You'll notice a consistent, effortless resonance with desired realities, not just in moments of practice but as your automatic way of being."
+slug: "i-built-a-system-that-turns-the-frequency-upgrade-from-a-feeling-into-a-permanent-recalibration"
 ---
 
 Perception isn't just how you see reality—it's how reality sees you back.

@@ -24,7 +24,7 @@ faqs:
     a: "The nervous system treats novelty as information and repetition as background. P50 auditory gating studies show the brain's evoked potential drops sharply after the first stimulus in a paired-click paradigm; by the second click, the cortex has already decided the signal is irrelevant (Boutros & Torello, 2003). Your body does this with emotional stressors too. The first late-night argument spikes c"
   - q: "What does it mean if nothing in this article surprised you?"
     a: "Journaling prompt: What stopped registering in my life not because it healed, but because I stopped listening?"
-slug: "why-repeated-stress-stops-registering-the-hidden-cost"
+slug: "why-repeated-stress-stops-registering-and-what-that-costs-your-baseline"
 ---
 
 

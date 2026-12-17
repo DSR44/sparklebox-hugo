@@ -15,6 +15,7 @@ cover:
   image: "/pinterest-images/adapt-05-when-adaptation-exhausts-its-inputs-the-pattern-behind-the-s.png"
   alt: "When adaptation exhausts its inputs — the pattern behind the stuck baseline"
 draft: false
+slug: "when-adaptation-exhausts-its-inputs-the-pattern-behind-the-stuck-baseline"
 ---
 
 There will come a Tuesday when you reach for the usual input and find it empty. Not broken. Just... finished. The scroll that once numbed you now feels like sand in the fingers. The background noise that drowned your thoughts has become its own kind of silence, heavy and strange.

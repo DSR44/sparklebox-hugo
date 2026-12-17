@@ -33,6 +33,7 @@ faqs:
     a: "When you notice you’re at Beta—and you will, dozens of times today—don’t scold yourself. Beta is not failure; it is a loyal security guard who has simply forgotten the building is already safe. Thank him, hand him a cup of tea, walk to the window. The guard will follow your body’s cue; the body always leads the mind home."
   - q: "Can I train my brain to access Alpha Prime more easily?"
     a: "One last practice for the ride home: pick a colour you rarely notice—moss green, petrol blue, the exact beige of dry grass. Set an intention to spot it three times before evening. Each time you do, inhale for two counts, exhale for four. You are linking Alpha’s relaxed openness to a measurable external trigger. Within a week your retina will start finding that colour without effort, and the breath"
+slug: "how-to-tell-your-cognitive-frequency-without-tech"
 ---
 
 Remember when you could feel the difference between thinking and scrolling? That thin edge where your mind went from humming to clattering, like a radio dial slipping off station. You noticed it once, then forgot to notice again.

@@ -28,6 +28,7 @@ faqs:
     a: "Yes, perception architecture—how you frame and interpret stressors—directly influences your emotional and physiological responses. By consciously reshaping these narratives, you can intervene before resilience turns into a silent crisis."
   - q: "What are signs that my resilience is actually hiding deeper issues?"
     a: "Watch for persistent fatigue, emotional numbness, or a sense of going through the motions without genuine engagement. These often indicate that resilience is functioning as a shield rather than a sustainable strength."
+slug: "quiet-fracture-when-resilience-becomes-your-final-warning"
 ---
 The fact that you're not falling apart means you're probably already broken in exactly the right way.
 

@@ -24,6 +24,7 @@ faqs:
     a: "Imagining a vacation might involve picturing a beach scene for fun, while anticipating it includes planning, excitement, and perhaps anxiety about details. The latter shapes your experience before it even happens."
   - q: "How does perceptive authorship relate to imagining and anticipating?"
     a: "Perceptive authorship, as discussed by Elle Vida, suggests we create our reality through perception. Recognizing whether we're imagining or anticipating helps us consciously author our experiences and avoid self-fulfilling prophecies."
+slug: "imagining-vs-anticipating-why-the-difference-matters"
 ---
 I used to think that if I could picture it clearly enough, it would have to come true.  
 I would lie on the rug in my tiny studio, lights off, city humming below, and build the scene in my mind like a film director: the hallway of the flat I wanted, the smell of coffee drifting from the kitchen, the particular sound of a particular person turning the key in the lock.  

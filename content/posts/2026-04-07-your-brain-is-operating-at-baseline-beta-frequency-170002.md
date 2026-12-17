@@ -25,6 +25,7 @@ faqs:
     a: "Not necessarily, but you may find your relationship with stimulants changes. An upgraded frequency often brings natural energy, which can reduce the perceived need for external stimulants."
   - q: "Where can I learn more about the methods for upgrading my brain's frequency?"
     a: "The full article by Elle Vida explores the concept and touches on practices. For deeper techniques, look into guided neurofeedback, specific meditation protocols, or frequency-following response audio programs."
+slug: "your-brain-is-operating-at-baseline-beta-frequency-and-you-probably-never-chose-the-upgrade"
 ---
 Your brain came pre-installed.  
 You never pressed accept.  

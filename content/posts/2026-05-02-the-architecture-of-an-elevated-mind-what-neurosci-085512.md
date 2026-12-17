@@ -30,6 +30,7 @@ faqs:
     a: "Science describes the biological mechanisms, such as neurotransmitter release and neural synchronization, while the lived experience is subjective and holistic. The feeling often includes a sense of unity or insight that transcends the sum of its biological parts."
   - q: "How can I train my brain to reach an elevated state more often?"
     a: "Practices like focused meditation, mindfulness, and deep contemplation can strengthen the neural circuits associated with elevated states. Consistent practice helps your brain more easily access these pathways, making the experience more accessible over time."
+slug: "the-neuroscience-of-an-elevated-mind-vs-what-you-actually-feel"
 ---
 The coffee had gone cold twenty minutes ago, but your fingers still cup the ceramic like it might warm back up if you just sit here long enough. Outside, someone’s car alarm keeps stuttering every forty-three seconds—an accidental metronome that makes the silence inside your kitchen feel staged. The screen in front of you is blank except for one blinking cursor. You’re waiting for the sentence that will prove you’re still thinking clearly, still you, still capable of finishing a single thought without checking your phone for relief.
 

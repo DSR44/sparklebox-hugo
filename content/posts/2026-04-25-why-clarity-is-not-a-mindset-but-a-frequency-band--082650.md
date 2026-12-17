@@ -30,6 +30,7 @@ faqs:
     a: "Yes, you can consciously shift your cognitive frequency through specific practices that quiet background noise and align your attention. It's a skill of tuning, not just hoping for a clear thought."
   - q: "What are signs you're on the wrong frequency for clarity?"
     a: "Key signs include persistent mental fog, difficulty making decisions, and feeling overwhelmed by options. You might also notice that clear insights only come in rare, accidental moments of calm."
+slug: "clarity-is-a-frequency-band-not-a-mindset"
 ---
 Ninety-three percent of people report feeling mentally foggy at least once a week.  
 And yet we keep selling clarity as a mindset—as if the brain were a stubborn toddler refusing to sit in the “right” chair.  

@@ -8,7 +8,7 @@ tags:
   - "writing"
   - "quiet hour"
   - "perception"
-description: "There's a moment that happens at night, or sometimes in the grey of early morning, when you're lying there with the phone still warm in..."
+description: "Discover why writing down your thoughts instead of endlessly scrolling can boost productivity and mental clarity, backed by science."
 cover:
   image: "/quiet-hour/qh-01-journal.png"
   alt: "The hour you stop scrolling and write it down"

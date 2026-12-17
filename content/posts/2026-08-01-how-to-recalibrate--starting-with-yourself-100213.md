@@ -10,7 +10,7 @@ tags:
   - "dopamine baseline"
   - "consciousness"
   - "perception"
-description: "The mirror doesn't lie, but lately it doesn't quite register either. You stand there in the morning, hand cool against the porcelain, looking at a..."
+description: "Discover evidence-based strategies to recalibrate your mindset and habits, starting with yourself, for lasting personal growth and transformation."
 cover:
   image: "/pinterest-images/adapt-06-how-to-recalibrate-starting-with-yourself.png"
   alt: "How to recalibrate — starting with yourself"

@@ -1,5 +1,5 @@
 ---
-title: "Turn Frequency Upgrades Into Permanent Recalibration"
+title: "System Turns Frequency Upgrade into Permanent Recalibration"
 date: 2026-06-19T12:00:37+00:00
 categories:
   - "The Frequency Upgrade"
@@ -9,7 +9,7 @@ tags:
   - "perception"
   - "cognitive upgrade"
   - "theta state"
-description: "Discover the evidence-based system that permanently recalibrates your frequency, transforming a fleeting feeling into a lasting, measurable upgrade."
+description: "Discover how to transform fleeting frequency upgrades into lasting recalibration with a proven system that reshapes perception permanently."
 cover:
   image: "/pinterest-images/8224400168_frequency-elevation-frequency-design.png"
   alt: "I built a system that turns the frequency upgrade from a feeling into a permanent recalibration"

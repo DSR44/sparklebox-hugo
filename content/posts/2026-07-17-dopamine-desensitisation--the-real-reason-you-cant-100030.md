@@ -1,5 +1,5 @@
 ---
-title: "Dopamine desensitisation — the real reason you can't stop scrolling"
+title: "Dopamine Desensitisation: Why You Can’t Stop Scrolling"
 date: 2026-07-17T12:00:33+00:00
 categories:
   - "The Adaptation Protocol"

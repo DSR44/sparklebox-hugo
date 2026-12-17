@@ -9,7 +9,7 @@ tags:
   - "perception"
   - "cognitive upgrade"
   - "theta state"
-description: "Discover how calibrating your cognitive frequency fosters a quiet certainty, enabling decisive clarity and unshakeable confidence in your choices."
+description: "Discover how cognitive frequency calibration fosters unwavering certainty and enhances mental clarity in this insightful, evidence-based exploration."
 cover:
   image: "/pinterest-images/8224403074_frequency-elevation-consciousness-map.png"
   alt: "The quiet certainty of someone whose cognitive frequency has been calibrated"

@@ -9,7 +9,7 @@ tags:
   - "perception"
   - "cognitive upgrade"
   - "theta state"
-description: "The Constellation Compiler exists because novelty isn't random. It follows mathematics so precise it becomes indistinguishable from consciousness. Eve..."
+description: "Discover how the Constellation Compiler merges novelty, consciousness, and deterministic mathematics to unlock groundbreaking possibilities in computational"
 cover:
   image: "/pinterest-images/8224400955_fractal-mind-calibration-art.png"
   alt: "The Constellation Compiler: what becomes possible when novelty and consciousness meet deterministic mathematics"

@@ -9,7 +9,7 @@ tags:
   - "perception"
   - "cognitive upgrade"
   - "theta state"
-description: "Discover why clarity isn't found but built—learn how compiling your own insights transforms passive consumption into actionable knowledge that sticks."
+description: "Discover why compiling clarity, not just consuming it, transforms your decision-making and boosts productivity with actionable, evidence-based strategies."
 cover:
   image: "/pinterest-images/8224400452_vesica-piscis-frequency-art.png"
   alt: "What happens when you stop consuming clarity and start compiling it"

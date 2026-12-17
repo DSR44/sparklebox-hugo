@@ -8,7 +8,7 @@ tags:
   - "alchemy"
   - "consciousness"
   - "transformation"
-description: "Discover the science behind the knowing-doing gap. Learn evidence-based strategies to overcome procrastination and finally take action on your goals."
+description: "Discover the evidence-based reasons behind why you know exactly what to do but still don’t take action—and learn how to overcome it effectively."
 cover:
   image: "/generic-post-images/leonardo-41.jpg"
   alt: "Why you know exactly what to do but still don't do it"

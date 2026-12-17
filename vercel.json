@@ -4,6 +4,21 @@
   "framework": null,
   "redirects": [
     {
+      "source": "/posts/2026/06/stop-consuming-clarity-and-start-compiling-it/",
+      "destination": "/posts/2026/06/what-happens-when-you-stop-consuming-clarity-and-start-compiling-it/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/06/turn-frequency-upgrades-into-permanent-recalibration/",
+      "destination": "/posts/2026/06/i-built-a-system-that-turns-the-frequency-upgrade-from-a-feeling-into-a-permanent-recalibration/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/07/why-repeated-stress-stops-registering-the-hidden-cost/",
+      "destination": "/posts/2026/07/why-repeated-stress-stops-registering-and-what-that-costs-your-baseline/",
+      "permanent": true
+    },
+    {
       "source": "/-the-dreambox-archive/",
       "destination": "/posts/",
       "permanent": true

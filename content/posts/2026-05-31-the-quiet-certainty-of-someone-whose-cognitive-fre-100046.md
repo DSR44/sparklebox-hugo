@@ -1,5 +1,5 @@
 ---
-title: "Quiet Certainty: Calibrating Your Cognitive Frequency"
+title: "The Calm Confidence of a Calibrated Cognitive Frequency"
 date: 2026-05-31T12:00:46+00:00
 categories:
   - "The Frequency Upgrade"

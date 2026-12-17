@@ -1,5 +1,5 @@
 ---
-title: "The Money You're Magneticizing But Ignoring"
+title: "The Money You’re Magnetizing (But Ignoring)"
 date: 2026-04-01T10:31:35+00:00
 categories:
   - "Sparklebox Realm"

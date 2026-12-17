@@ -1,5 +1,5 @@
 ---
-title: "Quiet Fracture: When Resilience Becomes Your Final Warning"
+title: "The Quiet Fracture: Why Resilience Could Signal Warning"
 date: 2026-04-06T06:35:46+00:00
 categories:
   - "Sparklebox Realm"

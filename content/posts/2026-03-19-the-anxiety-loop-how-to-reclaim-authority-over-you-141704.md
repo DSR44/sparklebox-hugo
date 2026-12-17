@@ -1,5 +1,5 @@
 ---
-title: "Breaking the Anxiety Loop: Reclaim Authority Over Your Perception"
+title: "Break the Anxiety Loop: Regain Control Over Your Perception"
 date: 2026-03-19T10:17:04+00:00
 categories:
   - "Sparklebox Realm"

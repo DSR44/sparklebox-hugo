@@ -1,5 +1,5 @@
 ---
-title: "The Constellation Compiler: what becomes possible when novelty and consciousness meet deterministic mathematics"
+title: "The Constellation Compiler: Novelty Meets Deterministic Mathematics"
 date: 2026-06-22T12:00:33+00:00
 categories:
   - "The Frequency Upgrade"
@@ -24,7 +24,6 @@ faqs:
     a: "The model posits that novelty arises from underlying mathematical structures that are highly ordered and predictable. What seems random is actually the result of complex, deterministic processes."
   - q: "What new possibilities emerge when novelty and consciousness meet in mathematics?"
     a: "This convergence enables systems that can generate creative, seemingly conscious outputs while being grounded in deterministic rules. It opens doors to AI that feels more intuitive and alive."
-
 ---
 
 The Constellation Compiler exists because novelty isn't random. It follows mathematics so precise it becomes indistinguishable from consciousness.

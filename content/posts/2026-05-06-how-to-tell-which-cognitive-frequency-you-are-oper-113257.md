@@ -1,5 +1,5 @@
 ---
-title: "How to Tell Your Cognitive Frequency Without Tech"
+title: "How to Identify Your Current Cognitive Frequency Without Tech"
 date: 2026-05-06T13:32:57+00:00
 categories:
   - "The Frequency Upgrade"

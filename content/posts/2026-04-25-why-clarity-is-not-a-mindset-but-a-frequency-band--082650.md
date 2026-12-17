@@ -1,5 +1,5 @@
 ---
-title: "Clarity Is a Frequency Band, Not a Mindset"
+title: "Clarity Is a Frequency Band Most Are Tuned Wrongly To"
 date: 2026-04-25T10:26:50+00:00
 categories:
   - "The Frequency Upgrade"

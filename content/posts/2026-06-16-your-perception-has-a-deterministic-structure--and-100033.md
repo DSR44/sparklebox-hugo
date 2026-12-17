@@ -1,5 +1,5 @@
 ---
-title: "Your Perception Has a Deterministic Structure"
+title: "Your Perception Has a Deterministic Structure—See the Equation"
 date: 2026-06-16T12:00:33+00:00
 categories:
   - "The Frequency Upgrade"

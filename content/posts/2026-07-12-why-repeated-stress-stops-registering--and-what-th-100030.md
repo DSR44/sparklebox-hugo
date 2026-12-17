@@ -1,5 +1,5 @@
 ---
-title: "Why Repeated Stress Stops Registering: The Hidden Cost"
+title: "Why Chronic Stress Fades and Its Impact on Your Baseline"
 date: 2026-07-12T12:00:30+00:00
 categories:
   - "The Adaptation Protocol"

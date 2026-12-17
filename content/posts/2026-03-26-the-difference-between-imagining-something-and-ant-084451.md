@@ -1,5 +1,5 @@
 ---
-title: "Imagining vs Anticipating: Why the Difference Matters"
+title: "Imagining vs Anticipating: Why It Matters"
 date: 2026-03-26T04:44:51+00:00
 categories:
   - "Sparklebox Realm"

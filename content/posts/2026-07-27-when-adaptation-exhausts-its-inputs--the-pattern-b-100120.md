@@ -1,5 +1,5 @@
 ---
-title: "When adaptation exhausts its inputs — the pattern behind the stuck baseline"
+title: "When Adaptation Hits Its Limits — The Stuck Baseline Pattern"
 date: 2026-07-27T12:01:21+00:00
 categories:
   - "The Adaptation Protocol"

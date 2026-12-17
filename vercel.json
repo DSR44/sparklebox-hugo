@@ -4,21 +4,1726 @@
   "framework": null,
   "redirects": [
     {
+      "source": "/-the-dreambox-archive/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/-the-dreamtoolkit-/",
+      "destination": "/the-dreamtoolkit/",
+      "permanent": true
+    },
+    {
+      "source": "/DALL%C2%B7E-2025-01-23-20.07.51-A-futuristic-underwater-city-concept-inspired-by-Ocean-Spiral-in-Japan.-The-city-spirals-down-into-the-deep-sea-featuring-glowing-biodomes-advanced-.webp",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/DALL%C2%B7E-2025-01-23-20.08.14-A-futuristic-concept-image-of-the-Vertical-Forest-skyscrapers-in-Milan-Italy.-The-buildings-are-covered-in-lush-green-vegetation-with-balconies-over.webp",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/auric-bloom-inner-dawn-illumination--sparklebox-realm/",
+      "destination": "/categories/sparklebox-realm/",
+      "permanent": true
+    },
+    {
+      "source": "/categories/-the-time-labyrinth/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/categories/the-sparklebox-method/page/2/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/categories/thedreamtoolkit/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/celestium-beyond-the-veil--sparklebox-realm/",
+      "destination": "/categories/sparklebox-realm/",
+      "permanent": true
+    },
+    {
+      "source": "/chalice-of-flow-water-air-portal--sparklebox-realm/",
+      "destination": "/categories/sparklebox-realm/",
+      "permanent": true
+    },
+    {
+      "source": "/chamber-of-resonance-earth-portal--sparklebox-realm/",
+      "destination": "/categories/sparklebox-realm/",
+      "permanent": true
+    },
+    {
+      "source": "/community/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/confirmation/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/dark-cherry-red-makeup-4g8kqj9b2z/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/dreamscapes-daily-affirmations-2/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/dune-inspired-fashion/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ember-gate-fire-portal--sparklebox-realm/",
+      "destination": "/categories/sparklebox-realm/",
+      "permanent": true
+    },
+    {
+      "source": "/lunar-haven-quiet-sky-sanctuary--sparklebox-realm/",
+      "destination": "/categories/sparklebox-realm/",
+      "permanent": true
+    },
+    {
+      "source": "/order-history/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/baking-soda-hacks-5gkzqjv8wr/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/beyond-the-obstacle/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/bucket-list-destinations-5h7k2g9j4b/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/cafecore-aesthetic-3f8jklqzvd/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/castlecore-decor-4f8gtr2bqw-2/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/castlecore-decor-4f8gtr2bqw/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/christmas-decor-3k5j9wq4rs/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/christmas-wallpaper-9f7gk8qj4d/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/coffin-nail-designs-8f7jklq3zx/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/collaboration-magic/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/cozy-winter-outfits-5x8j7f3q1z/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/dark-cherry-red-makeup-4g8kqj9b2z/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/diy-face-masks-5h2j8k4x6l/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/diy-natural-remedies-8f7gkqz2w1/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/diy-personalized-gifts-4rj9h2gq1k/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/diy-protein-bars-8f3jklqz2n/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/family-dinner-ideas-4g7h9j2k8x/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/fashion-styles-jazz-culture-7dbqqwjah9/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/festive-christmas-nail-decorations-4g7jklzq3r/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/fusion-tacos-d4e5g7h8j9/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/geometric-french-nail-3kmpxw6z1j/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/gothic-outfit-ideas-4kz9qjv2h6/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/growth-unlocked/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/harajuku-fashion-styles-4k9d2zj3p5/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/holiday-drinks-nye-4f8jzq1rwx/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/holiday-outfits-5kzj2bghwp/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/japandi-fusion-living-rooms-5g8kzj1pqr/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/minimalistic-home-decor-trends-8f3jklm1qz-2/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/motivational-quotes-4kfj9z8wqp/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/nye-hairstyles-2k4j6m7f9g/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/red-nail-designs-4k8tqj2b6h/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/romanian-castles-6zqjhw3k1d/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/sustainable-knits-h3jf7kqz59/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/velvet-jumpsuits-nye-4k9h2jv7qx/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/vintage-christmas-decorations-5h8j2k3lmn-2/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/winter-goth-makeup-7dbqqwjah9/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/12/winter-table-setup-8jzqk2l3fg/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/10-weird-funny-tik-tok-trends-you-need-to-see/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/avoid-these-pitfalls-gym-3k9zjhdqwe/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/baggy-t-shirt-5g6h8j4k2l/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/berlin-inspired-fashion-looks-8f4kq2j1z4/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/biohacking-optimize-health-performance-with-science/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/black-hair-color-trends-8f3wqzjv5l/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/books-life-purpose-7dbqqwjah9/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/chatgpt-vs-deepseek-r1/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/diy-home-decor-ideas-on-a-budget-stylish-affordable-hacks/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/diy-valentines-gifts-melt-heart-8g3kfrj2bm/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/dune-inspired-fashion/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/embrace-nature-therapy/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/embracing-soup-mode/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/fast-metabolism-diet-4jklxqztnb/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/futuristic-architecture/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/how-to-create-a-serene-home/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/hurkle-durkling-the-viral-trend/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/japanese-interior-design-trends-8f4jklqzrt/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/kids-room-organization-2g3t8qfjk2/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/modern-surrealism-how-to-add-whimsy-to-your-interior-design/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/moon-bathing-the-new-nighttime-wellness-trend-for-relaxation/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/natural-herbs-8jz3xq1k2d/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/new-tech-gadgets-5h7j2kq9fc/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/passport-bros-a-tik-toks-controversial-trend/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/protein-packed-international-dishes-5k2j8h9z1w/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/protein-smoothies-9xjtbkqzxr/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/quick-and-easy-recipes-for-busy-days/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/red-hair-color-4xpj9s8vtr/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/sculptural-metal-accessories/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/surprising-facts-about-coffee-3kjt9bq7fx/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/swicy-the-sweet-and-spicy-food-trend-taking-over-2025/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/the-fairy-look-a-whimsical-fashion-trend/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/the-future-of-fashion/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/the-rise-of-ai-as-online-influencer/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/the-sprinkle-sprinkle-movement-how-shera7-took-over-the-internet/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/thrift-flip-transform-secondhand-finds-into-trendy-outfits/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/top-10-hidden-gem-apps-you-need-to-know/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/top-10-passive-income-ideas-to-start-in-2025/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/top-ai-jobs-no-coding/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/transform-living-room-4hgj2kq9z1/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/turkish-dishes-8f4jzq1k2w/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/valentines-day-nail-trends-2025/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/vision-board-ideas-8fj2kq4wz1/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/weekend-wellness-simple-ways-to-relax-and-recharge/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/01/wellness-tips-aura-beauty-revolution-9dfghjklqz/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/10-diy-energy-balls-for-a-powerful-nutrient-boost/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/10-effective-detox-methods-to-beat-brain-fog/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/10-futuristic-cities-you-need-to-see/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/10-natural-ingredients-for-youthful-skin/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/18-powerful-mindset-shifts-you-need-to-embrace-for-ultimate-success/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/2025-wedding-trends-embrace-intimacy-and-vibrancy/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/40-small-diy-projects-to-refresh-your-home/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/5-diy-lip-tints-with-natural-ingredients-for-a-glossy-glow/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/5-wellness-trends-that-are-taking-over-2025/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/6-popular-chinese-online-shopping-websites-revealed/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/affordable-longevity-hacks-inspired-by-bryan-johnson/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/ai-skincare-innovations-5j8k3h2d9f/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/beyond-consumption-how-ai-is-changing-personal-experiences/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/boho-knitwear-for-spring-the-cozy-chic-trend-loved-by-all/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/chat-gpt-future-3f5g7d2kq1/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/cheap-protein-bars-easy-diy-recipes-to-save-money/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/diy-natural-exfoliators-for-glowing-summer-skin-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/dopamine-decor-design-a-home-that-sparks-joy/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/effortless-dinner-party-tips-for-a-memorable-evening-hosting-guide/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/experiences-over-things-why-living-for-moments-is-the-future/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/exploring-modern-surrealism-in-home-decor/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/future-nostalgia-merging-2000s-trends-with-ai-futurism/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/healthy-recipes-8kqj6tpqzr/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/ozempic-vs-natural-weight-loss-pros-cons-explained/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/primary-play-trend-8z3h2k4d1a/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/revolutionizing-health/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/sea-witch-makeup-5g7h8k2j1z/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/self-care-rituals-5kqz9t8xqj/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/summer-beauty-guide-5g7tq3j9kl/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/surreal-soirees-are-2025s-trendiest-events/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/the-psychology-of-fashion-what-your-style-says-about-you/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/the-rise-of-eclectic-maximalism/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/the-rise-of-sentimental-fashion-clothing-with-meaning-is-the-new-luxury/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/the-secret-to-feeling-like-that-girl/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/turkish-bridal-couture-a-global-fashion-revolution/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/unlock-beyonce-cowboy-carter-fashion-secrets-8gfrqkzjwd/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/unlock-your-signature-scent-7dbqqwjah9/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/02/why-shop-at-these-chinese-e-commerce-stores/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/-day-2-7-days-of-becoming/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/-day-3-within-yourself/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/-day-6-of-becoming-the-whispering-oracles-heartbeat/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/-lupita-and-the-mirror-of-becoming/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/10-wild-beauty-tools-to-elevate-your-self-care-in-2025/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/ai-dream-affirmations-for-confidence/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/ai-dream-therapy-your-gateway-to-immersive-mental-wellness/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/ai-driven-fairytales-and-folklore-fashion-the-future-of-enchanting-style/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/ai-powered-wellness-trends-the-future-of-digital-well-being/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/awaken-your-radiance/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/beginners-guide-to-the-75-soft-challenge/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/budget-friendly-suril-soirees-dream-decor-ideas/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/crafting-your-surreal-soiree-transform-spaces-with-dreamlike-ambiance/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/dreamscape-daily-affirmations-day-4-of-becoming/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/dreamscape-daily-affirmations/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/dreamwave-interfaces-the-future-of-ai-driven-aesthetic-ui/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/open-your-inner-oasis/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/redefining-celebrations-with-nesting-party-ideas/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/simple-morning-rituals-to-start-your-day-right/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/step-into-your-brilliance/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/the-dreamweavers-journey-unraveling-the-mysteries-of-immersive-ai-wellness/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/the-weaver-of-shadows/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/unlock-the-magic-of-the-dreamweaver-within/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/unlock-your-inner-dynamo/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/whimsical-fashion-trends-2025/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/03/whispers-of-the-cosmic-frequency-exploring-brainwave-entrainment/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/an-enchanting-world-a-poetic-exploration/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/before-the-words-why-feeling-comes-first/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/cybersage-guardian-of-the-neon-wilds/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/dreamsseedlings-of-reality/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/dreamwalker-protagonist-a-journey-through-the-labyrinthine-mirror/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/embracing-universal-abundance-unlocking-the-power-of-unwavering-trust/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/in-slumbers-quiet-hush-a-poetic-exploration-of-dreams/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/lunas-guide-to-cosmic-cartography-and-inner-peace/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/mirrored-minds--a-reflection-of-reality-/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/mirrored-minds--the-boomerang-wisdom-of-life/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/mirrored-minds-attracting-abundance-through-divine-alignment/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/mirrored-minds-exploring-the-cosmos-within/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/mirrored-minds-the-dance-of-detachment-a-path-to-inner-success/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/sing-of-glimmers-and-healing/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/the-glass-slipper-and-the-whispered-promise-of-hope/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/the-secret-garden-of-memories/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/the-singularitys-orphans-a-tale-of-sparkling-souls/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/the-time-looping-scientist/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/04/the-whispering-woods-a-tale-of-ancient-prophecies-and-timeless-wisdom/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/%EF%B8%8F-cancer-the-healing-waters-of-emotional-truth-oracle-growth-series-day-3/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/%EF%B8%8F-gemini-the-bridge-of-communication-and-duality/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/%EF%B8%8F-taurus-grounding-the-anchor-in-chaos/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/%EF%B8%8F-the-bottle-between-realities-a-tale-of-thought-and-dream/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/%EF%B8%8F-the-clockmaker-of-vespara-a-tale-of-quiet-gratitude/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/%EF%B8%8F-the-enigma-within-a-dreamscape-journey-through-identity-and-illusion/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/-aries-the-flamewalkers-quest/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/-cosmic-whispers-the-celestial-calling/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/-loop-breaker-affirmations-for-emotional-liberation-energetic-renewal/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/-lunas-starry-night-a-bedtime-journey-through-the-stars/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/-moonlit-wings-a-tale-from-the-vale-of-sorelia/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/-soulful-self-care/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/-sparklebox-soul-affirmations-may-26/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/-the-golden-unfolding-a-journey-of-letting-go/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/-the-painter-of-possible-worlds/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/-the-secret-life-of-ladybugs-a-tale-of-tiny-magic-and-inner-light/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/-the-time-travelers-reality-weaver/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/-the-tree-of-memories-a-tale-of-forgiveness/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/05/-your-sparklebox-gift-blooming-inner-light/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/%EF%B8%8F-%EF%B8%8F-capricorn-the-builder-of-sacred-foundations/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/%EF%B8%8F-title-the-mirror-without-a-frame/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/%EF%B8%8F-unlocking-your-inner-sparklebox/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/-%EF%B8%8F-sagittarius-the-cosmic-archers-flame/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/-20-whimsical-affirmations-to-enchant-your-inner-world/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/-elvidas-mirror-box-the-mirror-did-not-break-i-did/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/-manifestation-masterpieces-a-sparklebox-of-divine-affirmations/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/-snapspells-3-visualization-rituals-to-instantly-reclaim-your-light/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/-sparklebox-pocket-theater-a-soft-stage-for-sacred-energy/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/-sparklebox-pocket-theater-presents/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/-the-echo-beneath-the-badge/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/-the-garden-of-whimsy-a-healing-story-for-when-your-inner-voice-feels-distant/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/libra-divine-balance-oracle/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/oracles-growth-day-5-of-12/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/scorpio-rebirth-power-oracle/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/snapspells-3-instant-mood-shifters-for-energy-clarity/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/the-gridborn-and-the-gossamer-path/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/the-sculptor-who-refused-the-mold-a-dreamweaver-tale-of-creative-truth/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/virgo-sacred-order-magic/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/06/where-the-blackbird-sings-a-tale-of-beauty-amid-the-chaos/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/07/%EF%B8%8F-avatar-oasis-part-6-caia-delmares-botanical-stillness-reality/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/07/-a-whimsy-of-light-todays-sparkle-affirmation/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/07/avatar-oasis-part-1-step-into-celestes-dream-life/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/07/avatar-oasis-part-2-step-into-serena-vales-ceo-reality/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/07/avatar-oasis-part-3-step-into-vivienne-solis-secret-world-of-soft-power/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/07/avatar-oasis-part-4-lucien-virells-solitary-rhythm/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/07/avatar-oasis-part-5-nova-saints-velvet-discipline-reality/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/07/base-class-chapter2/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/07/bioluminescent-dreamcodes-crystalline-affirmations-for-quantum-consciousness/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/07/sparklebox-base-class-chapter-1-linguistic-rewiring/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/07/when-the-world-feels-heavy-let-the-whimsy-clouds-hold-you/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/08/base-class-chapter-3-cosmic-fusion-of-language-energy-intention/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/08/bioluminescent-dreamcodes-a-two-part-ritual-to-rewire-reality-through-light/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/08/sacred-transformation-mysteries-in-whispered-alignment/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/09/avatar-oasis-part-7-solene-the-sunbound-frequency/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/09/base-class-4-break-the-echo-loop/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/09/bioluminescent-dreams-dream-coded-affirmations-by-elvida/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/09/dream-coded-affirmations-for-boosting-confidence-and-achieving-success/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/09/loneliness-in-a-numb-world-elle-vidas-mirror-box/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/09/snap-spells-toss-grip-applause-micro-rituals-to-trigger-the-frequency-of-success/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/09/the-creator-self-the-myth-of-the-broken-mind-sparklebox-base-class-5/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/09/what-if-youre-not-lost-just-outgrowing-the-script/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/-from-lead-to-gold-the-art-of-inner-transformation/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/aphrodites-skincare-ritual/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/awakening-to-the-mystical-hour-unveiling-the-secrets-of-3-am/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/channeling-isis-ancient-egyptian-goddess-wisdom-for-modern-women/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/feeling-is-the-secret-the-alchemy-of-inner-reality--sparklebox-realm-by-elle-vida/",
+      "destination": "/categories/sparklebox-realm/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/from-assumptions-to-alchemy-the-evolution-of-sparklebox/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/harnessing-cosmic-energy-for-daily-transformation/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/how-to-energy-cleanse-after-toxic-people/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/how-to-make-ease-your-superpower-elle-vidas-mirror-box-sparklebox/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/moon-magic-test-unveiling-the-lunar-gates-of-perception/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/mystical-alchemy-teachings-from-ancient-tribes-elle-vida-sparklebox/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/mystical-wisdom-for-your-journey-vol.-1/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/mystical-wisdom-for-your-journey-vol.-2/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/mystical-wisdom-for-your-journey-vol.-3/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/mystical-wisdom-for-your-journey-vol.-4/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/mystical-wisdom-for-your-journey-vol.-5/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/quantum-mystic-dream-coded-affirmations-for-entangled-realities/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/sacred-geometry-the-hidden-code-of-the-universe/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/sacred-soundscapes-exploring-the-healing-properties-of-binaural-beats-and-isochronic-tones-for-meditation-and-spiritual-growth/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/synchronicity-or-coincidence-how-to-tell-the-difference/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/the-369-method-teslas-manifestation-secret/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/the-7-sacred-feminine-archetypes-a-portal-to-remembering-your-sovereignty/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/the-alchemy-of-sacred-boundaries-where-love-and-limitation-entwine/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/the-cartography-of-dreams-navigating-the-uncharted-territories-of-the-soul/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/the-dark-crucible-unpacking-the-spiritual-purpose-of-your-worst-year/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/the-goddess-in-your-skin-unveiling-aphrodites-skincare-ritual/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/the-magnetic-heart-a-full-moon-guide-to-calling-in-your-soulmate/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/the-memory-of-water-unraveling-the-mysteries-of-our-collective-unconscious/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/the-sacred-art-of-awakening-5-minute-morning-rituals-to-ignite-your-inner-spark/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/thehiddenworkfire/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/unlock-your-potential-5-sparklebox-secrets-to-boost-confidence-and-productivity/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/unlocking-the-secrets-of-transmutational-alchemy-a-journey-of-spiritual-transformation/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/10/your-skincare-routine-is-self-love-witchcraft/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/11/from-self-doubt-to-self-worship-embracing-your-inner-goddess-and-unleashing-your-power/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/11/mayan-calendar-wisdom-for-2025-unpacking-the-cycles-of-time/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/11/metamorphosis-caterpillar-to-butterfly/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/11/soul-connections-the-unseen-forces-that-shape-us/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/11/the-dark-feminine-reclaiming-your-power-through-shadow-rage-and-sacred-rebellion/",
+      "destination": "/posts/2026/01/the-dark-feminine-and-reclaiming-power/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/11/the-shadows-gold-hidden-strengths/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/11/the-spiritual-lesson-in-my-netflix-binge/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/04/there-is-a-frequency-your-nervous-system-reaches-only-when-it-stops-optimising-most-people-have-felt-it-once/",
+      "destination": "/posts/2026/04/the-frequency-your-nervous-system-reaches-when-it-stops-optimising/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/04/why-clarity-is-not-a-mindset-but-a-frequency-band-and-why-most-people-are-tuned-to-the-wrong-one/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/05/how-to-tell-which-cognitive-frequency-you-are-operating-at-right-now-without-any-technology/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/05/the-architecture-of-an-elevated-mind-what-neuroscience-calls-it-vs-what-you-actually-feel-when-it-happens/",
+      "destination": "/posts/2026/05/the-neuroscience-of-an-elevated-mind-vs-what-you-actually-feel/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/05/the-equation-nobody-in-wellness-talks-about-where-deterministic-math-meets-consciousness/",
+      "destination": "/posts/2026/05/where-deterministic-math-meets-consciousness/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/05/the-quiet-certainty-of-someone-whose-cognitive-frequency-has-been-calibrated/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/05/when-your-thinking-starts-to-feel-like-a-tuned-instrument-that-is-not-a-metaphor-and-it-is-not-random/",
+      "destination": "/posts/2026/05/when-your-thinking-feels-like-a-tuned-instrument/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/05/you-will-know-the-upgrade-happened-when-these-five-things-quietly-change/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/06/i-built-a-system-that-turns-the-frequency-upgrade-from-a-feeling-into-a-permanent-recalibration/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/06/most-people-will-stay-at-baseline-beta-not-because-they-cannot-shift-but-because-they-never-discover-there-is-somewhere-to-shift-to/",
+      "destination": "/posts/2026/06/most-people-stay-at-baseline-beta-they-never-discover-more/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/06/what-happens-when-you-stop-consuming-clarity-and-start-compiling-it/",
+      "destination": "/posts/2026/06/stop-consuming-clarity-and-start-compiling-it/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/06/your-perception-has-a-deterministic-structure-and-once-you-see-the-equation-you-cannot-go-back-to-guessing/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/07/why-repeated-stress-stops-registering-and-what-that-costs-your-baseline/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy/",
+      "destination": "/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/products/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/receipt/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/romanian-castles-6zqjhw3k1d/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/rose-veil-water-portal--sparklebox-realm/",
+      "destination": "/categories/sparklebox-realm/",
+      "permanent": true
+    },
+    {
+      "source": "/search-post/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/shadow-vault-reclaim-your-fragments--sparklebox-realm/",
+      "destination": "/categories/sparklebox-realm/",
+      "permanent": true
+    },
+    {
+      "source": "/soundbox/",
+      "destination": "/musebox-dreams/",
+      "permanent": true
+    },
+    {
+      "source": "/sparklebox-tarot/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/-elvidas-mirror-box-the-alchemical-descent/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/-the-oracles-grove/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/aesthetic/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/ai-fashion/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/architecture/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/bussiness/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/dinner-ideas/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/dreamcore-wellness/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/forest-bathing/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/futuristic-cities/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/healthy-eating/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/lunch-ideas/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/mango-habanero-salsa/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/maximalist-makeover/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/meditation-under-the-moon/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/moonlight-therapy/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/nail-art-stickers/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/relaxation/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/sci-fi-fashion-trends/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/sleep-habits/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/stress-relief/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/summer-ready/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/the-library-of-dreams/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/winter-style/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/transaction-failed/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "sparklebox.blog" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "sparklebox.blog"
+        }
+      ],
       "destination": "https://www.sparklebox.blog/:path*",
       "permanent": true
     },
-    { "source": "/dreamtoolkit", "destination": "/the-dreamtoolkit/", "permanent": true },
-    { "source": "/dreamtoolkit/", "destination": "/the-dreamtoolkit/", "permanent": true },
-    { "source": "/library-of-dreams", "destination": "/posts/", "permanent": true },
-    { "source": "/library-of-dreams/", "destination": "/posts/", "permanent": true },
-    { "source": "/tarot", "destination": "https://sparklebox-tarot.streamlit.app/", "permanent": true },
-    { "source": "/tarot/", "destination": "https://sparklebox-tarot.streamlit.app/", "permanent": true },
-    { "source": "/the-hidddenwork", "destination": "/the-hidden-work-a-modern-initiation-into-mental-alchemy/", "permanent": true },
-    { "source": "/the-hidddenwork/", "destination": "/the-hidden-work-a-modern-initiation-into-mental-alchemy/", "permanent": true },
-    { "source": "/tag/:path*", "destination": "/posts/", "permanent": true },
-    { "source": "/category/:path*", "destination": "/posts/", "permanent": true },
+    {
+      "source": "/dreamtoolkit",
+      "destination": "/the-dreamtoolkit/",
+      "permanent": true
+    },
+    {
+      "source": "/dreamtoolkit/",
+      "destination": "/the-dreamtoolkit/",
+      "permanent": true
+    },
+    {
+      "source": "/library-of-dreams",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/library-of-dreams/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/tarot",
+      "destination": "https://sparklebox-tarot.streamlit.app/",
+      "permanent": true
+    },
+    {
+      "source": "/tarot/",
+      "destination": "https://sparklebox-tarot.streamlit.app/",
+      "permanent": true
+    },
+    {
+      "source": "/the-hidddenwork",
+      "destination": "/the-hidden-work-a-modern-initiation-into-mental-alchemy/",
+      "permanent": true
+    },
+    {
+      "source": "/the-hidddenwork/",
+      "destination": "/the-hidden-work-a-modern-initiation-into-mental-alchemy/",
+      "permanent": true
+    },
+    {
+      "source": "/tag/:path*",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/category/:path*",
+      "destination": "/posts/",
+      "permanent": true
+    },
     {
       "source": "/:file(.*-1024x775\\.jpg)",
       "destination": "/images/sparklebox-og.png",
@@ -32,22 +1737,40 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
       ]
     },
     {
       "source": "/musebox-dreams",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     },
     {
       "source": "/",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     }
   ]

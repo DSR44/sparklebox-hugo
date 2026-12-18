@@ -22,7 +22,7 @@ Sparklebox is a **consciousness & perception architecture** blog — not a lifes
 | **The Frequency Upgrade (The Map)** | Cognitive frequency bands (Beta → Alpha Prime) | [The Path](/the-path/) · [Hub](/frequency-upgrade/) |
 | **Sparklebox Realm** | Core philosophy essays — perception, anticipation, body | [Browse →](/categories/sparklebox-realm/) |
 | **Mystical Wisdom** | Ancient teachings through a futuristic lens | [Browse →](/categories/mystical-wisdom-series/) |
-| **Dream and Muse Tools** | Musebox, Dream Toolkit, visual frequency language | [Browse →](/categories/dream-and-muse-tools/) · [Musebox](/musebox-dreams/) |
+| **Dream and Muse Tools** | Musebox and visual frequency language | [Browse →](/categories/dream-and-muse-tools/) · [Musebox](/musebox-dreams/) |
 
 ## Tools / practice objects
 
@@ -34,7 +34,7 @@ Sparklebox is a **consciousness & perception architecture** blog — not a lifes
 ## Supporting series
 
 - [Daily Affirmations](/categories/daily-affirmations/) — homepage transmissions (body-first language)
-- [Musebox Dreams](/musebox-dreams/) · [Dream Toolkit](/the-dreamtoolkit/) — live interactive tools (pillar: Dream and Muse Tools)
+- [Musebox Dreams](/musebox-dreams/) — live interactive tool (pillar: Dream and Muse Tools)
 - [Ancient Wisdom](/categories/ancient-wisdom/) — cross-cultural inner maps
 - [Transmutational Alchemy](/categories/transmutational-alchemy/) — shadow and initiation work
 

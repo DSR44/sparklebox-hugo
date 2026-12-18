@@ -39,8 +39,7 @@ A mystical figure seated on a floating chaise of woven twilight clouds, dressed 
 
 ## ✨ Continue Your Journey
 
-- [🌌 Explore DreamToolkit Portals](/the-dreamtoolkit/)
 - [🔮 Sparklebox Tarot](https://sparklebox-tarot.streamlit.app/)
 - [🌙 Enter The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/)
 
-*Discover transformational portals, mystical tools, and guided practices for your inner alchemy journey.*
+*Tarot, the Hidden Work, and the rest of the sanctuary are here when you want them.*

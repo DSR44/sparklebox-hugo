@@ -64,7 +64,7 @@ faqs:
 
 ✨ **Elle Vida | Sparklebox**
 
-*Explore more: [Dream Portals](/the-dreamtoolkit/) • [Musebox](/musebox-dreams/) • [Soundbox](/soundbox/)*
+*Explore more: [Musebox](/musebox-dreams/)*
 
 ## Related reading
 

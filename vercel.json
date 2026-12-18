@@ -210,7 +210,7 @@
     },
     {
       "source": "/-the-dreamtoolkit-/",
-      "destination": "/the-dreamtoolkit/",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -1826,12 +1826,62 @@
     },
     {
       "source": "/dreamtoolkit",
-      "destination": "/the-dreamtoolkit/",
+      "destination": "/",
       "permanent": true
     },
     {
       "source": "/dreamtoolkit/",
-      "destination": "/the-dreamtoolkit/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/the-dreamtoolkit",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/the-dreamtoolkit/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ember_gate_portal.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/rose_veil_portal.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/chalice_of_flow_portal.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/chamber_of_resonance_portal.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/lunar_haven_portal.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/auric_bloom_portal.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/celestium_portal.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/shadow_vault_portal.html",
+      "destination": "/",
       "permanent": true
     },
     {

@@ -20,7 +20,7 @@ If you're exploring how **perception shapes reality**, you're in the right place
 - **Brain frequency bands** — beta, alpha, theta, Alpha Prime as a navigable hierarchy
 - **Anticipation theory** — imagination vs future materialisation (Elle Vida's framework)
 - **Mental alchemy** — language, assumption, and the Sparklebox Method
-- **Dream & muse tools** — Musebox, Dream Portals, daily affirmations
+- **Dream & muse tools** — Musebox and daily affirmations
 
 ## Browse by path
 
@@ -37,7 +37,7 @@ If you're exploring how **perception shapes reality**, you're in the right place
 - [The Frequency Upgrade (The Map)](/frequency-upgrade/) — cognitive frequency campaign
 - [Sparklebox Realm](/categories/sparklebox-realm/) — perception & consciousness essays
 - [Mystical Wisdom Series](/categories/mystical-wisdom-series/) — ancient teachings
-- [Dream and Muse Tools](/categories/dream-and-muse-tools/) — Musebox, Dream Toolkit, affirmations
+- [Dream and Muse Tools](/categories/dream-and-muse-tools/) — Musebox and affirmations
 
 ---
 

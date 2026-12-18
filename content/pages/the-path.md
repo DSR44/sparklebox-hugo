@@ -104,7 +104,6 @@ description: "Sparklebox by Elle Vida — The Map and The Reset. A novel framewo
 <p class="sb-path-meta sb-path-meta--center">The Path is the core work. These hold the frequency between transmissions.</p>
 <div class="sb-path-tools">
 <a href="/musebox-dreams/">Musebox Dreams</a>
-<a href="/the-dreamtoolkit/">Dream Toolkit</a>
 <a href="/">Daily Affirmations</a>
 <a href="/the-sparkle-bazaar/">Sparkle Bazaar</a>
 </div>

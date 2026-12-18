@@ -100,11 +100,6 @@ copyright = "© Elle Vida · Sparklebox — Perception is Creation"
     weight = 12
 
   [[menu.main]]
-    name = "Dream Portals"
-    url = "/the-dreamtoolkit/"
-    weight = 13
-
-  [[menu.main]]
     name = "Tarot"
     url = "https://sparklebox-tarot.streamlit.app/"
     weight = 14

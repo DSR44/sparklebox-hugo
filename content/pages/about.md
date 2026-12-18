@@ -24,7 +24,6 @@ Founded by **Elle Vida**, Sparklebox offers:
 
 - **[The Path](/the-path/)** — the core work: **The Map** (Frequency Upgrade) + **The Reset** (Adaptation Protocol)
 - **Daily Musebox** — AI visual prompts & mantras
-- **8 Dream Portals** — interactive elemental realms
 - **Tarot & The Drift** — live AI oracle experiences
 
 ## The Philosophy
@@ -46,7 +45,6 @@ Elle Vida is a writer, perception architect, and creator of Sparklebox — build
 - [The Path — Map & Reset](/the-path/)
 - [The Map — Frequency Upgrade](/frequency-upgrade/)
 - [The Reset — Adaptation Protocol](/adaptation-protocol/)
-- [Enter Dream Portals](/the-dreamtoolkit/)
 - [Musebox AI](/musebox-dreams/)
 - [Start Here](/start-here/)
 - [Contact](/contact/)

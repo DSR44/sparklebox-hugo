@@ -16,9 +16,13 @@
       "why": "First Hour, published off-schedule on a Thursday so the series could be read before the Wednesday cadence."
     }
   ],
+  "header_rule": "Every Book of Hours post must ship with params.pinterest set to the printed pin. OpenClaw posts that file and does not draw another. If the line is missing, OpenClaw generates a pin.",
   "next": {
     "hour": 2,
     "topic": "The 369 method: what to actually write, and when",
-    "due": "2026-12-23"
+    "due": "2026-12-23",
+    "slug": "the-369-method-what-to-actually-write-and-when",
+    "cover": "/book-of-hours/369-method-cover.jpg",
+    "pinterest": "/pinterest-images/book-of-hours-02-369-method.jpg"
   }
 }

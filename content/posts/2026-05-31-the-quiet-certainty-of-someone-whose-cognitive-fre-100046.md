@@ -78,3 +78,9 @@ The question isn't whether you can get there. You're already there in moments. T
 - [How to tell which cognitive frequency you are operating at r](https://www.sparklebox.blog/posts/2026/05/how-to-tell-which-cognitive-frequency-you-are-oper/)
 - [After the frequency upgrade: what reality looks like when yo](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-lik/)
 - [Embodying your desired frequency](https://www.sparklebox.blog/posts/2025/11/embodying-your-desired-frequency/)
+
+## What is cognitive calibration?  
+Cognitive calibration is when your brain shifts from operating at Baseline Beta, a reactive and scanning frequency, to a state where thoughts become clearer and the nervous system focuses on capacity rather than survival.  
+
+## How does cognitive calibration affect certainty?  
+Cognitive calibration transforms certainty into a quiet, intrinsic state that feels like remembering rather than knowing, removing the need to prove or convince others of it.

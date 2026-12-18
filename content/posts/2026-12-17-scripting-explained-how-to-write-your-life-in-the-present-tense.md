@@ -14,6 +14,11 @@ params:
   hour: 1
   eyebrow: "THE WRITTEN WORD"
   pinterest: "/pinterest-images/book-of-hours-01-scripting.jpg"
+faqs:
+  - q: "What is scripting, and how does it work?"
+    a: "Scripting is a practice where you write in present tense about an ordinary scene, focusing on sensory details like the weight of a mug or the temperature of water, to rehearse a perception until it feels like memory."
+  - q: "What is the purpose of scripting?"
+    a: "The purpose of scripting is to create a page that leaves you quieter and more specific, as if you were writing down a day you had already been in, helping you move from memory in the morning."
 ---
 
 *THE WRITTEN WORD*

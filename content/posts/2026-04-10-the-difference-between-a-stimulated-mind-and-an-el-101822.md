@@ -1,5 +1,5 @@
 ---
-title: "The difference between a stimulated mind and an elevated one is not effort — it is frequency"
+title: "Stimulated vs. Elevated Mind: It’s About Frequency, Not Effort"
 date: 2026-04-10T12:18:22+00:00
 categories:
   - "The Frequency Upgrade"
@@ -21,7 +21,9 @@ keywords:
   - "perception"
   - "cognitive upgrade"
   - "theta state"
----Stimulation feels like chasing.  
+slug: "the-difference-between-a-stimulated-mind-and-an-elevated-one-is-not-effort-it-is-frequency"
+---
+Stimulation feels like chasing.  
 Elevation feels like arriving.
 
 Same mind. Different frequency.

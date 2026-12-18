@@ -74,3 +74,8 @@ The Constellation Compiler uses SHA-256 hashing to produce outputs that are dete
 
 ## What role does Alpha frequency play in the Compiler's process?  
 When encountering novelty, the brain's Alpha frequency spikes, signaling meaningful processing, and the Compiler mirrors this mechanism to generate cognitive artifacts that evolve and drift like thoughts.
+
+## Related reading
+
+- [Where Deterministic Math Meets Consciousness](https://www.sparklebox.blog/posts/2026/05/the-equation-nobody-in-wellness-talks-about-where-/)
+- [Your Perception Has a Deterministic Structure—See the Equati](https://www.sparklebox.blog/posts/2026/06/your-perception-has-a-deterministic-structure-and-once-you-see-the-equation-you-cannot-go-back-to-guessing/)

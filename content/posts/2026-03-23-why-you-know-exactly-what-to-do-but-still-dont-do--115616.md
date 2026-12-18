@@ -95,3 +95,11 @@ faqs:
 - [528 Hz and emotional healing](https://www.sparklebox.blog/posts/2026/04/the-frequency-of-forgetting-what-528-hz-actually-h/)
 - [outgrowing the script you follow](https://www.sparklebox.blog/posts/2025/09/what-if-youre-not-lost-just-outgrowing-the-script/)
 - [hurting even after doing everything right](https://www.sparklebox.blog/posts/2026/04/why-you-still-hurt-even-after-you-did-everything-r/)
+
+## Why do we struggle to act on what we know intellectually?
+
+Our nervous system craves predictability and perceives novelty as a potential threat, even if the change is positive. This biological response, driven by the amygdala, prioritizes survival over change, making it difficult to act on intellectual knowledge.
+
+## How does our nervous system influence our ability to change?
+
+The prefrontal cortex may urge us to pursue new goals, but the nervous system resists by prioritizing safety and familiarity. Change requires convincing the body that the new choice is safe, which takes time and patience.

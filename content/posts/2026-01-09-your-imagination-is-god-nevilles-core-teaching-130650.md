@@ -8,7 +8,7 @@ tags:
   - "alchemy"
   - "consciousness"
   - "transformation"
-description: "Discover how Neville's core teaching reveals that your imagination is God, empowering you to shape reality through evidence-based, transformative insights."
+description: "Discover how Neville's core teaching reveals that your imagination is God, empowering you to manifest your desires with evidence-based insights."
 cover:
   image: "/generic-post-images/cosmic-1.jpg"
   alt: "Your imagination is God: Neville's core teaching"
@@ -20,7 +20,8 @@ keywords:
   - "consciousness"
   - "transformation"
 
-lastmod: 2026-12-17
+lastmod: 2026-12-18
+slug: "your-imagination-is-god-nevilles-core-teaching"
 faqs:
   - q: "How does imagination shape reality?"
     a: "Neville teaches that imagination isn’t separate from the physical world—it’s the bridge between your inner thoughts and outer experiences. When you imagine something vividly, you’re not just daydreaming; you’re planting seeds in the soil of your consciousness. These seeds grow into your lived reality. This isn’t a metaphor; it’s a literal truth. Your imagination is the lens through which your worl"
@@ -30,7 +31,8 @@ faqs:
     a: "Perception isn’t a mirror reflecting the world—it’s the doorway through which the world arrives. Neville believed that your internal state, or consciousness, is the cause, and your external reality is the effect. What you assume to be true internally will eventually manifest externally. This means changing your life starts with changing how you perceive yourself and your circumstances."
   - q: "How can I apply Neville’s teachings in my daily life?"
     a: "Start by noticing what you’re repeatedly imagining yourself to be. Are you imagining success, love, and fulfillment, or are you dwelling on lack and limitation? Once you become aware of your dominant thoughts, you can consciously shift them. Use techniques like the “feeling of the wish fulfilled”—vividly imagine a scene that implies your desire is already real, and feel the emotions of that realit"
-slug: "your-imagination-is-god-nevilles-core-teaching"
+  - q: "How does imagination shape reality?"
+    a: "Neville teaches that imagination is the bridge between your inner thoughts and outer experiences, planting seeds in your consciousness that grow into your lived reality."
 ---
 
 The moonlight finds me again tonight, as it often does when I’m ready to remember something I’ve been trying to forget. Its soft glow reminds me of the quiet whisper of Neville Goddard’s teachings, which have guided me on my journey of self-discovery. Tonight, I want to share the heart of his philosophy, the idea that reshaped how I see the world and my place in it: your imagination is God.

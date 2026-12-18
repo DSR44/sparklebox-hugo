@@ -16,6 +16,11 @@ draft: false
 params:
   quiet_hour_id: "qh-01-journal"
 slug: "the-hour-you-stop-scrolling-and-write-it-down"
+faqs:
+  - q: "What is the main problem with constant scrolling?"
+    a: "The main problem with constant scrolling is that it dulls your perception, making your inner world quieter and causing you to borrow your sense of self from external sources rather than listening to your own thoughts."
+  - q: "How can writing help improve self-perception?"
+    a: "Writing helps improve self-perception by allowing you to externalize your thoughts, making them visible and easier to examine, which shifts your lens of understanding and helps you question your assumptions."
 ---
 
 There's a moment that happens at night, or sometimes in the grey of early morning, when you're lying there with the phone still warm in your hand and your thumb moving on autopilot. The room is quiet. Your body is tired in a way sleep won't fix. And somewhere under all that scrolling, a thought — a real one — tries to surface. Something you noticed about yourself today. Something you want. Something you're afraid of. It arrives, and then the next video swallows it, and it's gone.

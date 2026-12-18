@@ -1,5 +1,5 @@
 ---
-title: "The Path"
+title: "The Path: Perception Is Creation — The Map and The Reset"
 slug: "the-path"
 author: "Elle Vida"
 layout: landing

@@ -1,5 +1,5 @@
 ---
-title: "All Posts"
+title: "All Posts: Essays on Perception & Mental Alchemy"
 description: "Every Sparklebox essay by Elle Vida — The Path (Map + Reset), perception architecture, mental alchemy, and consciousness tools."
 faqs:
   - q: "How does Elle Vida's 'The Path' framework help with personal transformation?"

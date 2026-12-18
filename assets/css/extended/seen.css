@@ -116,13 +116,36 @@ body:has(.sb-seen) .header .nav {
 }
 
 @media (max-width: 768px) {
+  body:has(.sb-seen) .header {
+    position: relative !important;
+    background: rgba(10, 1, 24, 0.96) !important;
+    backdrop-filter: blur(16px) !important;
+    border-bottom: 1px solid rgba(139, 92, 246, 0.22) !important;
+  }
+
   .sb-seen__screen {
     justify-content: flex-start;
-    padding-top: 11.5rem;
+    padding: 1.25rem 1rem 2.5rem;
   }
 
   .sb-seen__screen[data-screen="output"].sb-seen__screen--active {
-    padding-top: 11.5rem;
+    padding-top: 1.25rem;
+  }
+
+  .sb-seen__progress {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    margin: 0 0 1rem;
+  }
+
+  .sb-seen__deco--ring {
+    top: 28%;
+  }
+
+  .sb-seen__eye--hero img {
+    width: 112px;
   }
 }
 
@@ -776,10 +799,14 @@ body:has(.sb-seen) .header .nav {
 
 @media (max-width: 480px) {
   .sb-seen__progress {
-    top: 4rem;
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    margin: 0 0 0.75rem;
   }
 
   .sb-seen__screen {
-    padding-top: 4.5rem;
+    padding: 1rem 0.9rem 2rem;
   }
 }

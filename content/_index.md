@@ -51,7 +51,7 @@ title: "Welcome to the Sparklebox Sanctuary"
 <div class="sb-qh-feature__copy">
 <p class="sb-qh-feature__eyebrow">Weekly practice</p>
 <h2 id="sb-boh-feature-title" class="sb-qh-feature__title">The Book of Hours</h2>
-<p class="sb-qh-feature__lead">One practice a week. The steps, where it comes from, and a single sentence of the structure underneath.</p>
+<p class="sb-qh-feature__lead">Scripting, the 369 method, the hour before sleep. A practice you can finish the night you read it.</p>
 <div class="sb-qh-feature__actions">
 <a class="sb-btn sb-btn--primary" href="/categories/the-book-of-hours/">Browse the series</a>
 <a class="sb-qh-feature__text-cta" href="/posts/2026/12/scripting-explained-how-to-write-your-life-in-the-present-tense/">Read the latest →</a>

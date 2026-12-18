@@ -29,7 +29,7 @@ Sparklebox is a **consciousness & perception architecture** blog — not a lifes
 | | What it is | Start here |
 |---|----------|------------|
 | **Tools of the Quiet Hour** | Physical companions for the sit, the page, the tone — honest friend notes, not a shop | [Browse →](/categories/tools-of-the-quiet-hour/) |
-| **The Book of Hours** | One practice a week — the steps, the lineage, one sentence of the structure underneath | [Browse →](/categories/the-book-of-hours/) |
+| **The Book of Hours** | A weekly practice you can finish in one sitting: scripting, the 369 method, the hour before sleep | [Browse →](/categories/the-book-of-hours/) |
 
 ## Supporting series
 

@@ -64,16 +64,16 @@ title: "Welcome to the Sparklebox Sanctuary"
 <div class="sb-affirmation__scanlines" aria-hidden="true"></div>
 <div class="affirmation-header">
 <span class="sb-affirmation__eyebrow">Daily Nervous System Check-In</span>
-<h2>Thursday Night Body Dump</h2>
-<span class="date">December 17, 2026</span>
+<h2>Let It Rattle Out</h2>
+<span class="date">December 18, 2026</span>
 </div>
 <div class="sb-checkin__body">
-<p class="sb-checkin__hook">Your hips have been holding a seated position so long they&#x27;ve forgotten they can swing. Right now, they&#x27;re probably locked at a ninety-degree angle like a door someone forgot to close.</p>
+<p class="sb-checkin__hook">Your knees have been locked straight since you got out of bed—probably without you deciding anything about it. Locked joints are your body&#x27;s way of standing guard, even on a Friday morning when nothing&#x27;s coming.</p>
 <p class="sb-checkin__label">What your nervous system is doing</p>
-<p class="sb-checkin__science">Your nervous system regulation runs partly on proprioception—feedback from your joints and muscles telling your brain where you are in space. When you sit still for hours, that signal goes quiet, and your brain fills the silence with a low hum of alertness. Movement turns the signal back on, and the hum drops.</p>
+<p class="sb-checkin__science">Your nervous system runs a background threat scan constantly, and stiffening your joints is one of its quiet &quot;ready&quot; signals. The catch is that tension doesn&#x27;t just drain when the threat passes—it needs a signal that the moment is over. Shake is that signal. Mammals literally tremble after a scare to discharge stress chemistry, and your body still honors the same exit ramp.</p>
 <p class="sb-checkin__label">The reset · 60 seconds</p>
-<div class="sb-checkin__reset">Stand up. Swing one leg like a pendulum—forward and back, ten times, letting it be loose and slightly ridiculous. Switch legs, ten more. Then shake each leg out for five seconds like you&#x27;re flicking water off it. Keep your gaze soft on a fixed point if you get dizzy. Sixty seconds total, and you can do it while waiting for the kettle.</div>
-<p class="sb-checkin__close">Your lymphatic system has no pump of its own—it relies entirely on muscle movement to circulate. You just ran a full fluid flush on a sixty-second budget.</p>
+<div class="sb-checkin__reset">Stand up and soften your gaze. Unlock your knees—just let them bend a little. Now shake out one leg for ten seconds, loose and lazy, like you&#x27;re flicking water off it. Switch legs, ten seconds. Then shake your hands and arms for ten, letting your shoulders jiggle along. Finish with three slow exhales through your mouth, letting your jaw hang slack on each one. Ninety seconds, total, and nobody has to know you&#x27;re doing it.</div>
+<p class="sb-checkin__close">Your muscles dump a measurable amount of tension load within seconds of shaking—the tremor response is one of the fastest natural discharge mechanisms your body has.</p>
 </div>
 </div>
 

@@ -59,18 +59,21 @@ title: "Welcome to the Sparklebox Sanctuary"
 </div>
 </section>
 
-<div class="affirmation-card sb-affirmation sb-checkin sb-checkin--quiet">
+<div class="affirmation-card sb-affirmation sb-checkin">
+<div class="sb-affirmation__neon-bar" aria-hidden="true"></div>
+<div class="sb-affirmation__scanlines" aria-hidden="true"></div>
 <div class="affirmation-header">
 <span class="sb-affirmation__eyebrow">Daily Nervous System Check-In</span>
-<h2>Slow-Mo Morning Switch</h2>
-<span class="date">December 12, 2026</span>
+<h2>Thursday Night Body Dump</h2>
+<span class="date">December 17, 2026</span>
 </div>
 <div class="sb-checkin__body">
-<p class="sb-checkin__hook">Your tongue has glued itself to the roof of your mouth, morning dryness running the show.</p>
+<p class="sb-checkin__hook">Your hips have been holding a seated position so long they&#x27;ve forgotten they can swing. Right now, they&#x27;re probably locked at a ninety-degree angle like a door someone forgot to close.</p>
 <p class="sb-checkin__label">What your nervous system is doing</p>
-<p class="sb-checkin__science">The vagus nerve exits your skull behind your ear and wanders down through your throat. When its upper branches get gentle, rhythmic stimulation, they flip your internal dial from “ON alert” to “OK restore,” dropping heart rate and letting digestion wake up.</p>
+<p class="sb-checkin__science">Your nervous system regulation runs partly on proprioception—feedback from your joints and muscles telling your brain where you are in space. When you sit still for hours, that signal goes quiet, and your brain fills the silence with a low hum of alertness. Movement turns the signal back on, and the hum drops.</p>
 <p class="sb-checkin__label">The reset · 60 seconds</p>
-<div class="sb-checkin__reset">Soft-focus your gaze, let your jaw hang slack. Now hum at a low, steady pitch for four slow counts, feel the buzz in your chest and throat. Pause two counts. Repeat four rounds (≈45 seconds). Each hum massages the vagus like a tiny mobile masseur.</div>
-<p class="sb-checkin__close">Within one minute your blood pressure measurably dips and saliva starts flowing again—biology, not wishful thinking.</p>
+<div class="sb-checkin__reset">Stand up. Swing one leg like a pendulum—forward and back, ten times, letting it be loose and slightly ridiculous. Switch legs, ten more. Then shake each leg out for five seconds like you&#x27;re flicking water off it. Keep your gaze soft on a fixed point if you get dizzy. Sixty seconds total, and you can do it while waiting for the kettle.</div>
+<p class="sb-checkin__close">Your lymphatic system has no pump of its own—it relies entirely on muscle movement to circulate. You just ran a full fluid flush on a sixty-second budget.</p>
 </div>
 </div>
+

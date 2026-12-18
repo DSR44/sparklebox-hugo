@@ -1,327 +1,17 @@
 {
-  "/Ignisia.jpg": {
-    "height": 1200,
-    "webp": "/Ignisia.webp",
-    "width": 901
-  },
-  "/Lucid_Origin_A_celestial_goddess_of_light_draped_in_flowing_ro_1_1cc2e496-4688-4dc9-b60a-d3b7a1efb33c.jpg": {
-    "height": 1200,
-    "webp": "/Lucid_Origin_A_celestial_goddess_of_light_draped_in_flowing_ro_1_1cc2e496-4688-4dc9-b60a-d3b7a1efb33c.webp",
-    "width": 901
-  },
-  "/Lucid_Origin_A_celestial_water_goddess_emerging_from_a_luminou_3_d55d33ad-7d5e-413b-983b-90a4fc82ffdd.jpg": {
-    "height": 1200,
-    "webp": "/Lucid_Origin_A_celestial_water_goddess_emerging_from_a_luminou_3_d55d33ad-7d5e-413b-983b-90a4fc82ffdd.webp",
-    "width": 901
-  },
-  "/Lucid_Origin_A_divine_masculine_figure_standing_at_the_thresho_3_454e0609-270f-400a-b771-c03d99fce234.jpg": {
-    "height": 1200,
-    "webp": "/Lucid_Origin_A_divine_masculine_figure_standing_at_the_thresho_3_454e0609-270f-400a-b771-c03d99fce234.webp",
-    "width": 901
-  },
-  "/Lucid_Origin_A_divine_masculine_figure_wrapped_in_robes_of_pal_2_672c4c0a-14db-4698-889a-e2521984e018.jpg": {
-    "height": 1200,
-    "webp": "/Lucid_Origin_A_divine_masculine_figure_wrapped_in_robes_of_pal_2_672c4c0a-14db-4698-889a-e2521984e018.webp",
-    "width": 901
-  },
-  "/Lucid_Origin_Auryn_The_Architect_of_Renewal_A_radiant_masculin_0_3c6777c4-143b-4887-8b4a-0228ec84a2d8.jpg": {
-    "height": 1200,
-    "webp": "/Lucid_Origin_Auryn_The_Architect_of_Renewal_A_radiant_masculin_0_3c6777c4-143b-4887-8b4a-0228ec84a2d8.webp",
-    "width": 901
-  },
-  "/Lucid_Origin_Caelion_The_Eternal_Architect_A_vast_masculine_ar_0_71c1bf65-f3b0-4791-a6c7-14a872c531db.jpg": {
-    "height": 1200,
-    "webp": "/Lucid_Origin_Caelion_The_Eternal_Architect_A_vast_masculine_ar_0_71c1bf65-f3b0-4791-a6c7-14a872c531db.webp",
-    "width": 901
-  },
-  "/Lucid_Origin_Caelith_The_Keeper_of_the_Open_Sky_A_majestic_mas_3_59eb8444-efc3-46a3-94dc-e6addb390efc.jpg": {
-    "height": 1200,
-    "webp": "/Lucid_Origin_Caelith_The_Keeper_of_the_Open_Sky_A_majestic_mas_3_59eb8444-efc3-46a3-94dc-e6addb390efc.webp",
-    "width": 901
-  },
-  "/Lucid_Origin_Elyra_The_Bringer_of_Morning_A_luminous_ethereal__0_63729fad-7f0f-4f6c-999e-1cbb9edbe625.jpg": {
-    "height": 1200,
-    "webp": "/Lucid_Origin_Elyra_The_Bringer_of_Morning_A_luminous_ethereal__0_63729fad-7f0f-4f6c-999e-1cbb9edbe625.webp",
-    "width": 901
-  },
-  "/Lucid_Origin_Image_PromptA_celestial_goddess_of_radiance_emerg_0_847b6710-29a3-43a4-a65f-39d4e0ecf0be.jpg": {
-    "height": 1200,
-    "webp": "/Lucid_Origin_Image_PromptA_celestial_goddess_of_radiance_emerg_0_847b6710-29a3-43a4-a65f-39d4e0ecf0be.webp",
-    "width": 901
-  },
-  "/Lucid_Origin_Kaelion_The_Keeper_of_the_Abyss_A_towering_mascul_0_18e58477-2e4f-4c27-9d83-9033d026d2dd.jpg": {
-    "height": 1200,
-    "webp": "/Lucid_Origin_Kaelion_The_Keeper_of_the_Abyss_A_towering_mascul_0_18e58477-2e4f-4c27-9d83-9033d026d2dd.webp",
-    "width": 901
-  },
-  "/Lucid_Origin_Nyxara_The_Silent_Flame_A_divine_feminine_archety_3_47b20d35-4590-4e6a-893a-ccdef3ed3bc6.jpg": {
-    "height": 1200,
-    "webp": "/Lucid_Origin_Nyxara_The_Silent_Flame_A_divine_feminine_archety_3_47b20d35-4590-4e6a-893a-ccdef3ed3bc6.webp",
-    "width": 901
-  },
-  "/Lucid_Origin_Selunara_The_Dreamkeeper_of_Light_A_divine_femini_2_2254dd8e-915a-4698-acd0-a3aca9f11f64.jpg": {
-    "height": 1200,
-    "webp": "/Lucid_Origin_Selunara_The_Dreamkeeper_of_Light_A_divine_femini_2_2254dd8e-915a-4698-acd0-a3aca9f11f64.webp",
-    "width": 901
-  },
-  "/Lucid_Origin_Seraphiel_The_Prism_of_Return_A_luminous_androgyn_1_ef6606b6-96ab-47d3-99b3-a0c91c2bebcf.jpg": {
-    "height": 1200,
-    "webp": "/Lucid_Origin_Seraphiel_The_Prism_of_Return_A_luminous_androgyn_1_ef6606b6-96ab-47d3-99b3-a0c91c2bebcf.webp",
-    "width": 901
-  },
-  "/Lucid_Origin__Image_Prompt__Atlas_The_God_of_Resonant_DesignA__1_38968ab5-4f42-46fe-a24b-f5793de68ea2.jpg": {
-    "height": 1200,
-    "webp": "/Lucid_Origin__Image_Prompt__Atlas_The_God_of_Resonant_DesignA__1_38968ab5-4f42-46fe-a24b-f5793de68ea2.webp",
-    "width": 901
-  },
-  "/Pyrope.jpg": {
-    "height": 1200,
-    "webp": "/Pyrope.webp",
-    "width": 901
-  },
-  "/generic-post-images/alchemy-1.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/alchemy-1.webp",
-    "width": 1200
-  },
-  "/generic-post-images/alchemy-2.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/alchemy-2.webp",
-    "width": 1200
-  },
-  "/generic-post-images/alchemy-3.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/alchemy-3.webp",
-    "width": 1200
-  },
   "/generic-post-images/alchemy-4.png": {
     "height": 1200,
     "webp": "/generic-post-images/alchemy-4.webp",
     "width": 1200
-  },
-  "/generic-post-images/alchemy-alchemy_mediation_soundbath_1013.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/alchemy-alchemy_mediation_soundbath_1013.webp",
-    "width": 1200
-  },
-  "/generic-post-images/alchemy-alchemy_tarot_pfp_1013.png": {
-    "height": 1200,
-    "webp": "/generic-post-images/alchemy-alchemy_tarot_pfp_1013.webp",
-    "width": 1200
-  },
-  "/generic-post-images/alchemy-sparklebox_alchemy_a_surreal_digital_alchemy_chamb_1013.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/alchemy-sparklebox_alchemy_a_surreal_digital_alchemy_chamb_1013.webp",
-    "width": 901
-  },
-  "/generic-post-images/alchemy-sparklebox_alchemy_a_surreal_digital_alchemy_chamb_1013_01.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/alchemy-sparklebox_alchemy_a_surreal_digital_alchemy_chamb_1013_01.webp",
-    "width": 1200
-  },
-  "/generic-post-images/alchemy-sparklebox_alchemy_a_surreal_digital_alchemy_chamb_1013_02.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/alchemy-sparklebox_alchemy_a_surreal_digital_alchemy_chamb_1013_02.webp",
-    "width": 901
-  },
-  "/generic-post-images/aphrodite.png": {
-    "height": 1200,
-    "webp": "/generic-post-images/aphrodite.webp",
-    "width": 908
-  },
-  "/generic-post-images/aphrodite_beauty.png": {
-    "height": 1200,
-    "webp": "/generic-post-images/aphrodite_beauty.webp",
-    "width": 1200
-  },
-  "/generic-post-images/beauty-1.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/beauty-1.webp",
-    "width": 1200
-  },
-  "/generic-post-images/beauty-2.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/beauty-2.webp",
-    "width": 1200
-  },
-  "/generic-post-images/beauty-3.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/beauty-3.webp",
-    "width": 672
-  },
-  "/generic-post-images/beauty-4.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/beauty-4.webp",
-    "width": 672
-  },
-  "/generic-post-images/beauty-bathroom-1.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/beauty-bathroom-1.webp",
-    "width": 1002
-  },
-  "/generic-post-images/beauty-bathroom-2.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/beauty-bathroom-2.webp",
-    "width": 1002
-  },
-  "/generic-post-images/beauty-bathroom-3.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/beauty-bathroom-3.webp",
-    "width": 1200
-  },
-  "/generic-post-images/beauty-bathroom-4.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/beauty-bathroom-4.webp",
-    "width": 1002
-  },
-  "/generic-post-images/beauty-ritual-1.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/beauty-ritual-1.webp",
-    "width": 1002
-  },
-  "/generic-post-images/beauty-ritual-2.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/beauty-ritual-2.webp",
-    "width": 1002
-  },
-  "/generic-post-images/beauty-ritual-3.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/beauty-ritual-3.webp",
-    "width": 1002
-  },
-  "/generic-post-images/beauty-ritual-4.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/beauty-ritual-4.webp",
-    "width": 1002
-  },
-  "/generic-post-images/celestial-1.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/celestial-1.webp",
-    "width": 901
   },
   "/generic-post-images/cosmic-1.jpg": {
     "height": 1200,
     "webp": "/generic-post-images/cosmic-1.webp",
     "width": 1200
   },
-  "/generic-post-images/cosmic-2.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/cosmic-2.webp",
-    "width": 901
-  },
-  "/generic-post-images/cosmic-cosmic_fusion_1013.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/cosmic-cosmic_fusion_1013.webp",
-    "width": 1200
-  },
-  "/generic-post-images/cosmic-sparklebox_cosmic_a_cosmic_alchemical_temple_float_1013.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/cosmic-sparklebox_cosmic_a_cosmic_alchemical_temple_float_1013.webp",
-    "width": 1200
-  },
-  "/generic-post-images/cosmic-sparklebox_cosmic_a_cosmic_alchemical_temple_float_1013_01.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/cosmic-sparklebox_cosmic_a_cosmic_alchemical_temple_float_1013_01.webp",
-    "width": 1200
-  },
-  "/generic-post-images/cosmic-sparklebox_cosmic_cosmic2_1013.png": {
-    "height": 1200,
-    "webp": "/generic-post-images/cosmic-sparklebox_cosmic_cosmic2_1013.webp",
-    "width": 1200
-  },
-  "/generic-post-images/cosmic-sparklebox_cosmic_cosmic_1013.png": {
-    "height": 1200,
-    "webp": "/generic-post-images/cosmic-sparklebox_cosmic_cosmic_1013.webp",
-    "width": 1200
-  },
-  "/generic-post-images/crystal-crystal_garden_1013.png": {
-    "height": 1200,
-    "webp": "/generic-post-images/crystal-crystal_garden_1013.webp",
-    "width": 669
-  },
-  "/generic-post-images/crystal-sparklebox_crystal_a_colossal_crystalline_chamber__1013.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/crystal-sparklebox_crystal_a_colossal_crystalline_chamber__1013.webp",
-    "width": 1200
-  },
-  "/generic-post-images/crystal-sparklebox_crystal_a_colossal_crystalline_chamber__1013_01.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/crystal-sparklebox_crystal_a_colossal_crystalline_chamber__1013_01.webp",
-    "width": 901
-  },
-  "/generic-post-images/crystal-sparklebox_crystal_a_colossal_crystalline_chamber__1013_02.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/crystal-sparklebox_crystal_a_colossal_crystalline_chamber__1013_02.webp",
-    "width": 1200
-  },
-  "/generic-post-images/crystal-sparklebox_crystal_a_colossal_crystalline_chamber__1013_03.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/crystal-sparklebox_crystal_a_colossal_crystalline_chamber__1013_03.webp",
-    "width": 901
-  },
-  "/generic-post-images/dreamcore-mirror-1.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/dreamcore-mirror-1.webp",
-    "width": 1200
-  },
-  "/generic-post-images/floating-castle-1.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/floating-castle-1.webp",
-    "width": 1002
-  },
-  "/generic-post-images/floating-castle-2.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/floating-castle-2.webp",
-    "width": 1002
-  },
-  "/generic-post-images/floating-castle-3.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/floating-castle-3.webp",
-    "width": 1002
-  },
-  "/generic-post-images/floating-castle-4.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/floating-castle-4.webp",
-    "width": 1002
-  },
   "/generic-post-images/foggy-forest-1.jpg": {
     "height": 1200,
     "webp": "/generic-post-images/foggy-forest-1.webp",
-    "width": 1200
-  },
-  "/generic-post-images/foggy-forest-2.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/foggy-forest-2.webp",
-    "width": 1200
-  },
-  "/generic-post-images/foggy-forest-3.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/foggy-forest-3.webp",
-    "width": 1002
-  },
-  "/generic-post-images/foggy-forest-4.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/foggy-forest-4.webp",
-    "width": 1200
-  },
-  "/generic-post-images/goddess-1.jpg": {
-    "height": 901,
-    "webp": "/generic-post-images/goddess-1.webp",
-    "width": 1200
-  },
-  "/generic-post-images/goddess-2.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/goddess-2.webp",
-    "width": 1200
-  },
-  "/generic-post-images/goddess-3.jpg": {
-    "height": 901,
-    "webp": "/generic-post-images/goddess-3.webp",
-    "width": 1200
-  },
-  "/generic-post-images/goddess-4.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/goddess-4.webp",
     "width": 1200
   },
   "/generic-post-images/goddess-5.jpg": {
@@ -329,109 +19,9 @@
     "webp": "/generic-post-images/goddess-5.webp",
     "width": 1200
   },
-  "/generic-post-images/goddess-6.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/goddess-6.webp",
-    "width": 1200
-  },
-  "/generic-post-images/goddess-7.jpg": {
-    "height": 901,
-    "webp": "/generic-post-images/goddess-7.webp",
-    "width": 1200
-  },
-  "/generic-post-images/goddess-8.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/goddess-8.webp",
-    "width": 1200
-  },
-  "/generic-post-images/goddess_beauty_ritual.png": {
-    "height": 1200,
-    "webp": "/generic-post-images/goddess_beauty_ritual.webp",
-    "width": 669
-  },
-  "/generic-post-images/indigo-stars-1.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/indigo-stars-1.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-1.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-1.webp",
-    "width": 672
-  },
-  "/generic-post-images/leonardo-10.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-10.webp",
-    "width": 672
-  },
-  "/generic-post-images/leonardo-11.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-11.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-12.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-12.webp",
-    "width": 672
-  },
-  "/generic-post-images/leonardo-13.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-13.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-14.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-14.webp",
-    "width": 672
-  },
   "/generic-post-images/leonardo-15.jpg": {
     "height": 1200,
     "webp": "/generic-post-images/leonardo-15.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-16.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-16.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-17.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-17.webp",
-    "width": 672
-  },
-  "/generic-post-images/leonardo-18.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-18.webp",
-    "width": 672
-  },
-  "/generic-post-images/leonardo-19.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-19.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-2.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-2.webp",
-    "width": 672
-  },
-  "/generic-post-images/leonardo-20.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-20.webp",
-    "width": 672
-  },
-  "/generic-post-images/leonardo-21.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-21.webp",
-    "width": 901
-  },
-  "/generic-post-images/leonardo-22.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-22.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-23.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-23.webp",
     "width": 1200
   },
   "/generic-post-images/leonardo-24.jpg": {
@@ -439,89 +29,14 @@
     "webp": "/generic-post-images/leonardo-24.webp",
     "width": 1200
   },
-  "/generic-post-images/leonardo-25.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-25.webp",
-    "width": 672
-  },
-  "/generic-post-images/leonardo-26.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-26.webp",
-    "width": 672
-  },
-  "/generic-post-images/leonardo-27.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-27.webp",
-    "width": 672
-  },
-  "/generic-post-images/leonardo-28.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-28.webp",
-    "width": 672
-  },
-  "/generic-post-images/leonardo-29.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-29.webp",
-    "width": 901
-  },
-  "/generic-post-images/leonardo-3.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-3.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-30.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-30.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-31.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-31.webp",
-    "width": 901
-  },
-  "/generic-post-images/leonardo-32.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-32.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-33.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-33.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-34.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-34.webp",
-    "width": 672
-  },
-  "/generic-post-images/leonardo-35.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-35.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-36.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-36.webp",
-    "width": 672
-  },
   "/generic-post-images/leonardo-37.jpg": {
     "height": 1200,
     "webp": "/generic-post-images/leonardo-37.webp",
     "width": 1200
   },
-  "/generic-post-images/leonardo-38.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-38.webp",
-    "width": 1200
-  },
   "/generic-post-images/leonardo-39.jpg": {
     "height": 1200,
     "webp": "/generic-post-images/leonardo-39.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-4.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-4.webp",
     "width": 1200
   },
   "/generic-post-images/leonardo-40.jpg": {
@@ -534,158 +49,9 @@
     "webp": "/generic-post-images/leonardo-41.webp",
     "width": 1200
   },
-  "/generic-post-images/leonardo-42.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-42.webp",
-    "width": 901
-  },
   "/generic-post-images/leonardo-43.jpg": {
     "height": 1200,
     "webp": "/generic-post-images/leonardo-43.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-44.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-44.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-45.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-45.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-46.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-46.webp",
-    "width": 672
-  },
-  "/generic-post-images/leonardo-47.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-47.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-48.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-48.webp",
-    "width": 672
-  },
-  "/generic-post-images/leonardo-49.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-49.webp",
-    "width": 672
-  },
-  "/generic-post-images/leonardo-5.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-5.webp",
-    "width": 672
-  },
-  "/generic-post-images/leonardo-50.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-50.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-51.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-51.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-52.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-52.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-6.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-6.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-7.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-7.webp",
-    "width": 1200
-  },
-  "/generic-post-images/leonardo-8.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-8.webp",
-    "width": 672
-  },
-  "/generic-post-images/leonardo-9.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/leonardo-9.webp",
-    "width": 1200
-  },
-  "/generic-post-images/moon-moon_cresendt_1013.png": {
-    "height": 1200,
-    "webp": "/generic-post-images/moon-moon_cresendt_1013.webp",
-    "width": 1200
-  },
-  "/generic-post-images/moon-sparklebox_moon_caelith_the_keeper_of_the_open_sky_1013.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/moon-sparklebox_moon_caelith_the_keeper_of_the_open_sky_1013.webp",
-    "width": 901
-  },
-  "/generic-post-images/moon-sparklebox_moon_caelith_the_keeper_of_the_open_sky_1013_01.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/moon-sparklebox_moon_caelith_the_keeper_of_the_open_sky_1013_01.webp",
-    "width": 1200
-  },
-  "/generic-post-images/moon-sparklebox_moon_caelith_the_keeper_of_the_open_sky_1013_02.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/moon-sparklebox_moon_caelith_the_keeper_of_the_open_sky_1013_02.webp",
-    "width": 1200
-  },
-  "/generic-post-images/moon-sparklebox_moon_caelith_the_keeper_of_the_open_sky_1013_03.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/moon-sparklebox_moon_caelith_the_keeper_of_the_open_sky_1013_03.webp",
-    "width": 901
-  },
-  "/generic-post-images/moon-spell-1.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/moon-spell-1.webp",
-    "width": 1002
-  },
-  "/generic-post-images/moon-spell-2.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/moon-spell-2.webp",
-    "width": 1002
-  },
-  "/generic-post-images/moon-spell-3.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/moon-spell-3.webp",
-    "width": 1200
-  },
-  "/generic-post-images/moon-spell-4.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/moon-spell-4.webp",
-    "width": 1002
-  },
-  "/generic-post-images/mystical-2.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/mystical-2.webp",
-    "width": 1200
-  },
-  "/generic-post-images/mystical-3.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/mystical-3.webp",
-    "width": 1200
-  },
-  "/generic-post-images/mystical-4.webp": {
-    "height": 1080,
-    "width": 1080
-  },
-  "/generic-post-images/mystical-5.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/mystical-5.webp",
-    "width": 1200
-  },
-  "/generic-post-images/mystical-6.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/mystical-6.webp",
-    "width": 901
-  },
-  "/generic-post-images/mystical-mystical_alchemist_standing_in_a_warm_g_0_255f6b1d_1013.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/mystical-mystical_alchemist_standing_in_a_warm_g_0_255f6b1d_1013.webp",
     "width": 1200
   },
   "/generic-post-images/mystical-mystical_alchemist_standing_in_a_warm_g_1_4b5868cc_1013.jpg": {
@@ -696,11 +62,6 @@
   "/generic-post-images/mystical-mystical_alchemist_standing_in_a_warm_g_2_04cc1f02_1013.jpg": {
     "height": 1200,
     "webp": "/generic-post-images/mystical-mystical_alchemist_standing_in_a_warm_g_2_04cc1f02_1013.webp",
-    "width": 1200
-  },
-  "/generic-post-images/mystical-mystical_alchemist_standing_in_a_warm_g_3_f826d71b_1013.jpg": {
-    "height": 1200,
-    "webp": "/generic-post-images/mystical-mystical_alchemist_standing_in_a_warm_g_3_f826d71b_1013.webp",
     "width": 1200
   },
   "/generic-post-images/mystical-mystical_velvety_black_chamber_where_th_0_92392523_1013.jpg": {
@@ -716,11 +77,6 @@
   "/images/sparklebox-og.png": {
     "height": 800,
     "webp": "/images/sparklebox-og.webp",
-    "width": 1200
-  },
-  "/pinterest-images/8224163181_higher-self-affirmations.png": {
-    "height": 1200,
-    "webp": "/pinterest-images/8224163181_higher-self-affirmations.webp",
     "width": 1200
   },
   "/pinterest-images/8224399717_frequency-shift-brain-upgrade.png": {
@@ -907,5 +263,10 @@
     "height": 1200,
     "webp": "/pinterest-images/adapt-06-how-to-recalibrate-starting-with-yourself.webp",
     "width": 1200
+  },
+  "/pinterest-images/book-of-hours-01-scripting.jpg": {
+    "height": 1200,
+    "webp": "/pinterest-images/book-of-hours-01-scripting.webp",
+    "width": 800
   }
 }

@@ -118,3 +118,9 @@ description: "Sparklebox by Elle Vida — The Map and The Reset. A novel framewo
 </div>
 
 </div>
+
+## Related reading
+
+- [The Tao and the art of effortless creation](https://www.sparklebox.blog/posts/2026/03/the-tao-and-the-art-of-effortless-creation/)
+- [Your Perception Has a Deterministic Structure—See the Equati](https://www.sparklebox.blog/posts/2026/06/your-perception-has-a-deterministic-structure-and-once-you-see-the-equation-you-cannot-go-back-to-guessing/)
+- [Reality After Your Perception Is Mathematically Recalibrated](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-like-when-your-perception-has-been-mathematically-recalibrated/)

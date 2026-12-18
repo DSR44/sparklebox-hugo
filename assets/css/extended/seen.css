@@ -35,10 +35,13 @@ body:has(.sb-seen) .main {
 }
 
 body:has(.sb-seen) .header {
-  position: absolute;
-  z-index: 20;
-  background: transparent;
-  border: none;
+  position: absolute !important;
+  z-index: 20 !important;
+  width: 100%;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
 }
 
 body:has(.sb-seen) .header .nav {
@@ -110,6 +113,17 @@ body:has(.sb-seen) .header .nav {
   justify-content: flex-start;
   padding-top: 4.5rem;
   padding-bottom: 3rem;
+}
+
+@media (max-width: 768px) {
+  .sb-seen__screen {
+    justify-content: flex-start;
+    padding-top: 11.5rem;
+  }
+
+  .sb-seen__screen[data-screen="output"].sb-seen__screen--active {
+    padding-top: 11.5rem;
+  }
 }
 
 .sb-seen__inner {

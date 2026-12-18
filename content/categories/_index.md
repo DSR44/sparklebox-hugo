@@ -28,7 +28,7 @@ Sparklebox is a **consciousness & perception architecture** blog — not a lifes
 
 | | What it is | Start here |
 |---|----------|------------|
-| **Tools of the Quiet Hour** | Physical companions for the sit, the page, the tone — honest friend notes, not a shop | [Browse →](/categories/tools-of-the-quiet-hour/) |
+| **Tools of the Quiet Hour** | The hour you put the phone down — one object, and how it actually gets used | [Browse →](/categories/tools-of-the-quiet-hour/) |
 | **The Book of Hours** | A weekly practice you can finish in one sitting: scripting, the 369 method, the hour before sleep | [Browse →](/categories/the-book-of-hours/) |
 
 ## Supporting series

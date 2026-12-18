@@ -1,20 +1,12 @@
 ---
 title: "Tools of the Quiet Hour"
-description: "Physical companions for the sit, the page, the tone — practice tools with honest notes from Elle Vida. Not a shop. Sparklebox · perception is creation."
+description: "The hour you put the phone down. One object at a time — a journal, a light, the page that keeps the thought."
 ---
 
-**Tools of the Quiet Hour** is for the objects that meet you in the practice — a page, a tone, a sit, a room that gets quieter when the light turns down.
+The quiet hour starts when the phone goes face down. One light stays on. You write the thought the feed almost kept.
 
-These are not roundup dumps or gadget reviews. Each post stays with **one tool** and the human hour it serves. When a room-style piece gathers a few companions, it is still about the hour — not a cart.
+Each week stays with a single object and the way it actually gets used, the way you'd tell someone what sits on your nightstand. The first is a lined journal: start with the body, catch one assumption, close the book.
 
-Amazon links appear as ordinary words in the sentence when a tool is named. As an Amazon Associate I earn from qualifying purchases.
+[The hour you stop scrolling and write it down](/posts/2026/12/the-hour-you-stop-scrolling-and-write-it-down/).
 
-## Start here
-
-1. [All Quiet Hour posts](/categories/tools-of-the-quiet-hour/) — this page lists them as they go live
-2. [Start Here](/start-here/) — the wider Sparklebox path
-3. [The Path](/the-path/) — Map + Reset if you want the architecture work first
-
----
-
-*Sparklebox is a consciousness & perception architecture blog by Elle Vida.*
+As an Amazon Associate I earn from qualifying purchases.

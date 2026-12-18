@@ -36,7 +36,7 @@ title: "Welcome to the Sparklebox Sanctuary"
 <div class="sb-qh-feature__copy">
 <p class="sb-qh-feature__eyebrow">New series</p>
 <h2 id="sb-qh-feature-title" class="sb-qh-feature__title">Tools of the Quiet Hour</h2>
-<p class="sb-qh-feature__lead">One practice object at a time — for the hour you stop scrolling and come back to yourself. Short reads, real tools, Amazon links when they earn a place.</p>
+<p class="sb-qh-feature__lead">The hour you put the phone down. One object, and how to use it before the night runs out.</p>
 <div class="sb-qh-feature__actions">
 <a class="sb-btn sb-btn--primary" href="/categories/tools-of-the-quiet-hour/">Browse the series</a>
 <a class="sb-qh-feature__text-cta" href="/posts/2026/12/the-hour-you-stop-scrolling-and-write-it-down/">Read the latest →</a>

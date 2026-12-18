@@ -77,7 +77,7 @@ The neural pathways that make Alpha Prime accessible just got a little wider. Th
 
 *Calibration is Creation.*
 
-## What are some related readings on this topic?
+## Related reading
 
 - [when you stop consuming clarity](https://www.sparklebox.blog/posts/2026/06/what-happens-when-you-stop-consuming-clarity-and-s/)
 - [what 528 Hz actually heals](https://www.sparklebox.blog/posts/2026/04/the-frequency-of-forgetting-what-528-hz-actually-h/)

@@ -72,7 +72,7 @@ The neural pathways that make Alpha Prime accessible just got a little wider. Th
 
 *Calibration is Creation.*
 
-## What are some related readings on this topic?
+## Related reading
 
 - [how possibilities become reality](https://www.sparklebox.blog/posts/2026/03/how-a-possibility-becomes-a-reality-without-force/)
 - [Bohm's hidden reality](https://www.sparklebox.blog/posts/2025/11/the-implicate-order-bohms-hidden-reality/)

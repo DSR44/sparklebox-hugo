@@ -59,7 +59,7 @@ What you felt while reading—the numbness, the threshold, the adapted frequency
 
 *The Map showed you the territory. The Reset shows you why the lock engaged.*  
 
-## What related reading materials are available?  
+## Related reading  
 - [your brain's theta state](https://www.sparklebox.blog/posts/2026/04/theta-state-is-where-your-brain-stops-performing-a/)  
 - [when repeated stress stops registering](https://www.sparklebox.blog/posts/2026/07/why-repeated-stress-stops-registering--and-what-th/)  
 - [compile clarity like code](https://www.sparklebox.blog/posts/2026/05/what-if-your-brain-could-compile-clarity-the-way-a/)

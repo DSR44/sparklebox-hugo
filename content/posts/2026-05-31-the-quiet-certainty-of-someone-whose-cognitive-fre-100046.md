@@ -73,7 +73,7 @@ The question isn't whether you can get there. You're already there in moments. T
 
 *This is not for everyone. This is for the ones who noticed.*
 
-## What are some related readings on this topic?
+## Related reading
 
 - [How to tell which cognitive frequency you are operating at r](https://www.sparklebox.blog/posts/2026/05/how-to-tell-which-cognitive-frequency-you-are-oper/)
 - [After the frequency upgrade: what reality looks like when yo](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-lik/)

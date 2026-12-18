@@ -82,7 +82,7 @@ While you were reading this, new possibility branches were forming — ideas no 
 
 *Perception is Creation.*
 
-## What are some related readings on this topic?
+## Related reading
 
 - [Why you know exactly what to do but still don't do it](https://www.sparklebox.blog/posts/2026/03/why-you-know-exactly-what-to-do-but-still-dont-do-it/)
 - [Reality After Your Perception Is Mathematically Recalibrated](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-like-when-your-perception-has-been-mathematically-recalibrated/)

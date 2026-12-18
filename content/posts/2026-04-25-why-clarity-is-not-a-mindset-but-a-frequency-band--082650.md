@@ -117,7 +117,7 @@ The neural pathways that make Alpha Prime accessible just got a little wider. Th
 
 *Calibration is Creation.*
 
-## What are some related readings on this topic?
+## Related reading
 
 - [when your nervous system stops optimizing](https://www.sparklebox.blog/posts/2026/04/there-is-a-frequency-your-nervous-system-reaches-o/)
 - [mathematical anchor for frequency work](https://www.sparklebox.blog/posts/2026/06/the-reason-most-frequency-work-fades-is-because-it/)

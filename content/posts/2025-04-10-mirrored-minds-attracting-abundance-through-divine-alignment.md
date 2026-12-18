@@ -57,6 +57,6 @@ Craft a daily mantra that resonates with your unique energy and goals. For examp
 
 **🪞 *With love from the* *Mirrored Minds* *series.***
 
-## What are some related readings on this topic?
+## Related reading
 
 - [Abundance is not a mindset — it is a mechanism](https://www.sparklebox.blog/posts/2026/03/abundance-is-not-a-mindset-it-is-a-mechanism/)

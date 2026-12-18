@@ -62,7 +62,7 @@ faqs:
 • [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/) — Mental Alchemy Guide
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals
 
-## What related reading is recommended?
+## Related reading
 
 - [these visualization rituals](https://www.sparklebox.blog/posts/2025/06/✨-snapspells-3-visualization-rituals-to-instantly-reclaim-your-light/)
 - [the deterministic structure of perception](https://www.sparklebox.blog/posts/2026/06/your-perception-has-a-deterministic-structure--and/)

@@ -81,7 +81,7 @@ There is a mathematical structure behind every frequency shift you just experien
 
 *Calibration is Creation.*
 
-## What are some related readings on this topic?
+## Related reading
 
 - [what 528 Hz actually heals](https://www.sparklebox.blog/posts/2026/04/the-frequency-of-forgetting-what-528-hz-actually-h/)
 - [why frequency work fades](https://www.sparklebox.blog/posts/2026/06/the-reason-most-frequency-work-fades-is-because-it/)

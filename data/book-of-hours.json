@@ -1,0 +1,24 @@
+{
+  "series": "The Book of Hours",
+  "cadence": "Wednesday 10:00, after Sunday Quiet Hour",
+  "affiliate_tag": "manalbenjabeu-20",
+  "published": [
+    {
+      "hour": 1,
+      "date": "2026-12-17",
+      "slug": "scripting-explained-how-to-write-your-life-in-the-present-tense",
+      "eyebrow": "THE WRITTEN WORD",
+      "topic": "Scripting, explained: how to write your life in the present tense",
+      "tool": "lined journal",
+      "asin": "B0GTDBXDZT",
+      "cover": "/book-of-hours/scripting-cover.jpg",
+      "pinterest": "/pinterest-images/book-of-hours-01-scripting.jpg",
+      "why": "First Hour, published off-schedule on a Thursday so the series could be read before the Wednesday cadence."
+    }
+  ],
+  "next": {
+    "hour": 2,
+    "topic": "The 369 method: what to actually write, and when",
+    "due": "2026-12-23"
+  }
+}

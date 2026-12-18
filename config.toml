@@ -75,6 +75,11 @@ copyright = "© Elle Vida · Sparklebox — Perception is Creation"
 
   # Tools & more (dropdown)
   [[menu.main]]
+    name = "Book of Hours"
+    url = "/categories/the-book-of-hours/"
+    weight = 9
+
+  [[menu.main]]
     name = "Quiet Hour"
     url = "/categories/tools-of-the-quiet-hour/"
     weight = 9

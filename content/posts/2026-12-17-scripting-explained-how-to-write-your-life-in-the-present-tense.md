@@ -4,7 +4,7 @@ slug: "scripting-explained-how-to-write-your-life-in-the-present-tense"
 date: 2026-12-17T19:00:00-05:00
 categories:
   - "The Book of Hours"
-description: "Scripting in the present tense: one page, ten minutes before sleep, written as a scene you can stand inside."
+description: "Learn how scripting in the present tense transforms your mindset with one page, ten minutes before sleep—craft a life you can step into today."
 cover:
   image: "/book-of-hours/scripting-cover.jpg"
   alt: "An open illuminated book on a stone altar in a violet night garden"

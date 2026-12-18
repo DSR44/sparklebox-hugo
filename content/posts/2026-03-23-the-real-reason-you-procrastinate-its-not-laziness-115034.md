@@ -78,3 +78,9 @@ When a task feels overwhelming or threatens your self-esteem, your brain perceiv
 Yes, chronic procrastination can be linked to conditions like ADHD, depression, or perfectionism, where emotional regulation is a core challenge.  
 - **What are some evidence-based ways to stop procrastinating?**  
 Strategies include breaking tasks into tiny steps, using the 'two-minute rule' to start, and practicing self-compassion to reduce the shame that fuels avoidance.
+
+## Why do I procrastinate even on tasks I want to do?  
+Procrastination isn’t about wanting or not wanting to do something; it’s about the emotions tied to the task, such as fear of failure or feeling overwhelmed, which leads to avoidance as a form of self-protection.  
+
+## How is procrastination linked to anxiety?  
+Procrastination is linked to anxiety because tasks that feel threatening—due to complexity, unfamiliarity, or self-worth concerns—trigger a stress response, making avoidance feel safer in the moment, though the anxiety grows over time.

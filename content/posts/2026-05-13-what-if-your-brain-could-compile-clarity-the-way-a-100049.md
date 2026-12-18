@@ -175,3 +175,9 @@ There is a mathematical structure behind every frequency shift you just experien
 → [**Enter The Drift**](https://huggingface.co/spaces/FutureHAi/thedrift) — Watch the mathematics generate in real time.
 
 *Calibration is Creation.*
+
+## What is Baseline Beta, and how does it affect mental clarity?  
+Baseline Beta is a reactive frequency tuned for scanning, assessing, and performing tasks, but it often leads to mental noise and reduced creative insight. It causes repetitive thinking and overwhelming to-do lists, mistaking mental noise for clarity.
+
+## What is Alpha Prime, and how does it differ from Baseline Beta?  
+Alpha Prime is a higher frequency where the nervous system stops trying to optimize and instead dissolves problems into obviousness. It thinks cleaner, not faster, and one insight in Alpha Prime can have the generative power of six hours of Beta strategizing.

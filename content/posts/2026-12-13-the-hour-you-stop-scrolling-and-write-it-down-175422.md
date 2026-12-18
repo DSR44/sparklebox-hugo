@@ -53,3 +53,9 @@ As an Amazon Associate I earn from qualifying purchases.
 → [Browse the category](/categories/tools-of-the-quiet-hour/)
 
 *Perception is Creation.*
+
+## What is the main problem with constant scrolling?  
+The main problem with constant scrolling is that it dulls your perception, making your inner world quieter and causing you to borrow your sense of self from external sources rather than listening to your own thoughts.
+
+## How can writing help improve self-perception?  
+Writing helps improve self-perception by allowing you to externalize your thoughts, making them visible and easier to examine, which shifts your lens of understanding and helps you question your assumptions.

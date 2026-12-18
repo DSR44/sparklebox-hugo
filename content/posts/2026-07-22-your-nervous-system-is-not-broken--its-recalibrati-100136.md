@@ -72,3 +72,11 @@ What you felt while reading — the numbness, the threshold, the adapted frequen
 → [**The Path**](/the-path/) — Map + Reset together.
 
 *These are detection and mapping protocols. Full recalibration is being built — transmission by transmission.*
+
+## Why does silence feel uncomfortable?
+
+Silence feels uncomfortable because your brain has adapted to constant notifications and stimuli, interpreting stillness as absence or threat rather than peace. This desensitization occurs because your nervous system has calibrated to a high-frequency environment.
+
+## How can you recalibrate your nervous system?
+
+You can recalibrate your nervous system by sitting in unfiltered quiet, allowing discomfort without fixing it, and engaging in sensory resets like cold water on the wrists or bare feet on tile. These actions remind your body of the physical world and help shift your baseline frequency.

@@ -53,3 +53,9 @@ As an Amazon Associate I earn from qualifying purchases.
 → [Browse the series](/categories/the-book-of-hours/)
 
 *Perception is Creation. The practice is the door.*
+
+## What is scripting, and how does it work?  
+Scripting is a practice where you write in present tense about an ordinary scene, focusing on sensory details like the weight of a mug or the temperature of water, to rehearse a perception until it feels like memory.  
+
+## What is the purpose of scripting?  
+The purpose of scripting is to create a page that leaves you quieter and more specific, as if you were writing down a day you had already been in, helping you move from memory in the morning.

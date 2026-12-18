@@ -61,3 +61,9 @@ What you felt while reading — the numbness, the threshold, the adapted frequen
 → [**Join the Sanctuary**](/#subscribe) — transmissions from Elle Vida. No noise.
 
 *Recalibration is Creation.*
+
+## What is the purpose of the Input Fast?  
+The Input Fast is a bankruptcy declaration where, for forty-eight hours, you consume nothing new, forcing your system to extract nourishment from depth rather than breadth.
+
+## How does sensory recalibration work?  
+Sensory recalibration involves focusing on the quietest sound in your environment until it disappears, sharpening your attention to hear what lies beneath it, effectively lowering the sensory floor.

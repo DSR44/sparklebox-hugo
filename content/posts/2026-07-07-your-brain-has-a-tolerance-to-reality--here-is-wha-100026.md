@@ -63,3 +63,9 @@ What you felt while reading—the numbness, the threshold, the adapted frequency
 - [your brain's theta state](https://www.sparklebox.blog/posts/2026/04/theta-state-is-where-your-brain-stops-performing-a/)  
 - [when repeated stress stops registering](https://www.sparklebox.blog/posts/2026/07/why-repeated-stress-stops-registering--and-what-th/)  
 - [compile clarity like code](https://www.sparklebox.blog/posts/2026/05/what-if-your-brain-could-compile-clarity-the-way-a/)
+
+## How does sensory gating help the brain conserve energy?  
+Sensory gating helps the brain conserve energy by reducing awareness of unchanging inputs, such as background noise or persistent stress, allowing it to focus on more important stimuli.
+
+## Can sensory gating make us less sensitive to subtle changes?  
+Yes, sensory gating raises our threshold for noticing subtle shifts in our surroundings, making us less sensitive to moments of quiet or stillness over time.

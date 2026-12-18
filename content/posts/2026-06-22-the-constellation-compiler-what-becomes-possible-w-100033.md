@@ -68,3 +68,9 @@ Powered by the Constellation Compiler — deterministic mathematics that generat
 → [**Enter The Drift**](https://huggingface.co/spaces/FutureHAi/thedrift) — Where the mathematics generates live.
 
 *Your brain has a default frequency. Most people never upgrade it. You just did.*
+
+## How does the Constellation Compiler generate novelty?  
+The Constellation Compiler uses SHA-256 hashing to produce outputs that are deterministic yet generate genuinely new patterns, creating a sense of discovery.
+
+## What role does Alpha frequency play in the Compiler's process?  
+When encountering novelty, the brain's Alpha frequency spikes, signaling meaningful processing, and the Compiler mirrors this mechanism to generate cognitive artifacts that evolve and drift like thoughts.

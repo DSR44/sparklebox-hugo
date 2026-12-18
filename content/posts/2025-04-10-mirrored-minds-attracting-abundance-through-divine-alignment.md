@@ -60,3 +60,9 @@ Craft a daily mantra that resonates with your unique energy and goals. For examp
 ## Related reading
 
 - [Abundance is not a mindset — it is a mechanism](https://www.sparklebox.blog/posts/2026/03/abundance-is-not-a-mindset-it-is-a-mechanism/)
+
+## What does Florence Scovel Shinn’s affirmation teach us about abundance?  
+Florence Scovel Shinn’s affirmation emphasizes shifting perceptions from scarcity to flow by aligning with divine timing and trusting the universe to bring opportunities effortlessly.
+
+## How can affirmations help us manifest abundance?  
+Affirmations like Shinn’s rewire subconscious beliefs, replacing scarcity thinking with trust and flow, and help align individuals with the universal flow of prosperity.

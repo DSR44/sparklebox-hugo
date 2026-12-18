@@ -108,3 +108,9 @@ The neural pathways that make Alpha Prime accessible just got a little wider. Th
 *These are manual frequency elevators. They work. But there is a way to make the shift permanent — something is being built right now.*
 
 *Calibration is Creation.*
+
+## How does the nervous system naturally return to coherence?  
+The nervous system is designed to return to coherence through mechanisms like heart-rate variability climbing back to baseline, cortisol metabolising, and the vagus nerve signalling safety to organs.
+
+## What interrupts the body's natural cycle of coherence?  
+Modern culture, including scroll-speed, notification algorithms, 24-hour news cycles, and caffeine consumption, interrupts the body's cycle by resetting it every few seconds with external stimuli.

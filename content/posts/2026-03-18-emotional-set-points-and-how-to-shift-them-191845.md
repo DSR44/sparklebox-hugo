@@ -68,3 +68,9 @@ faqs:
 
 • [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/) — Mental Alchemy Guide
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals
+
+## What are emotional set points?  
+Emotional set points are like default settings on our emotional thermostat, determining how we feel, react, and respond to the world around us, rooted in our perceptions, beliefs, and memories.  
+
+## How can we shift our emotional set points?  
+We can shift our emotional set points by practicing self-inquiry, changing our perceptions, reframing our beliefs, and acknowledging underlying patterns tied to specific memories or experiences.

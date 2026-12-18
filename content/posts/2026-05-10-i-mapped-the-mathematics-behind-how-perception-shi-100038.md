@@ -92,3 +92,11 @@ There is a mathematical structure behind every frequency shift you just experien
 → [**Enter The Drift**](https://huggingface.co/spaces/FutureHAi/thedrift) — Watch the mathematics generate in real time.
 
 *Calibration is Creation.*
+
+## What’s the Shortest Route to the Right Frequency?
+
+The shortest route to the right frequency is to stop straining and instead anticipate something small you already believe will happen, allowing your brain to shift naturally into Theta state.  
+
+## Why Does Clarity Arrive Differently Than Expected?
+
+Clarity arrives when you stop treating your nervous system like a vending machine and stop forcing affirmations, allowing your brain to conserve energy and shift to a more natural state.

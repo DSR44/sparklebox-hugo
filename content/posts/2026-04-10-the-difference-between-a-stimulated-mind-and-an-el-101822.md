@@ -85,3 +85,9 @@ The neural pathways that make Alpha Prime accessible just got a little wider. Th
 - [fear vs intuition](https://www.sparklebox.blog/posts/2026/03/the-difference-between-fear-and-intuition-how-to-t/)
 - [elevated mind architecture](https://www.sparklebox.blog/posts/2026/05/the-architecture-of-an-elevated-mind-what-neurosci/)
 - [imagining vs anticipating](https://www.sparklebox.blog/posts/2026/03/the-difference-between-imagining-something-and-ant/)
+
+## What are the benefits of Alpha and Theta brain frequencies?  
+Alpha and Theta frequencies burn glucose slowly and steadily, creating a fragrant and expensive mental state, often accessed accidentally during moments like showers or long drives.
+
+## How can the 4-Word Drift ritual help elevate the mind?  
+The 4-Word Drift forces the mind to elevate by making sense of incoherent words, activating Alpha Prime, which helps create a quieter mental state before Beta returns.

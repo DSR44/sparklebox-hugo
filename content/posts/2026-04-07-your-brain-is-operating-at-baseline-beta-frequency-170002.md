@@ -59,3 +59,9 @@ The neural pathways that make Alpha Prime accessible just got a little wider. Th
 → [**Elle's Oracle**](https://huggingface.co/spaces/FutureHAi/thedrift#elles-oracle) — She speaks every 30 minutes. She was here before you arrived.  
 
 *Calibration is Creation.*
+
+## Why does my brain default to Beta frequency?  
+Beta frequency is the brain’s factory setting, shaped by external pressures like schedules, notifications, and societal expectations, making it convenient for systems that rely on reactivity.
+
+## How can I shift from Beta to Alpha?  
+Start by setting a timer for ninety seconds, closing your eyes, and counting your thoughts without trying to stop them; this practice helps Alpha creep in by quieting the Beta hum.

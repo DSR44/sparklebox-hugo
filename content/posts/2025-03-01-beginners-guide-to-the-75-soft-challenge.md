@@ -93,3 +93,9 @@ As [Psychology Today notes](https://www.psychologytoday.com/us/blog/click-here-
 The 75 Soft Challenge celebrates **steadiness, not instant results**. Leave perfection at the door and focus on feeling good daily.
 
 **Ready to start?** Share your progress in the comments or tag us on social media!
+
+## What is the 75 Soft Challenge?  
+The 75 Soft Challenge is a wellness program focused on consistency, manageable goals, and fostering a sustainable lifestyle through daily exercise, balanced nutrition, hydration, and personal growth reading.
+
+## How does the 75 Soft Challenge differ from the 75 Hard Challenge?  
+The 75 Soft Challenge emphasizes flexibility and balance, allowing for rest days and small indulgences, whereas the 75 Hard Challenge is more intense with strict diets, two daily workouts, and no cheat days or alcohol.

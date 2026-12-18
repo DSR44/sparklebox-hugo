@@ -55,3 +55,11 @@ What you felt while reading — the numbness, the threshold, the adapted frequen
 → [**Join the Sanctuary**](/#subscribe) — transmissions from Elle Vida. No noise.
 
 *Recalibration is Creation.*
+
+## What is sensory gating and how does it affect self-perception?
+
+Sensory gating is a neurological adaptation where the brain filters predictable stimuli, such as your reflection in the mirror, to conserve energy. This causes the "self" to fade into the background, making you less noticeable to yourself.
+
+## How can you recalibrate your sense of self?
+
+Recalibration begins by restoring the signal of yourself to yourself, such as by placing your palms on a mirror and asking, "Who is here?" to reconnect with your body's sensations and memories.

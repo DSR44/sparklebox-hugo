@@ -78,3 +78,9 @@ What you felt while reading — the numbness, the threshold, the adapted frequen
 *These are detection and mapping protocols. Full recalibration is being built — transmission by transmission.*  
 
 © 2026 Sparklebox | Written by Elle Vida
+
+## What is dopamine desensitisation?  
+Dopamine desensitisation occurs when dopamine receptors downregulate due to variable reward schedules, such as social media feeds, raising the brain’s threshold for what registers as worth attention.  
+
+## Why does stopping scrolling feel difficult?  
+Stopping feels difficult because dopamine desensitisation shifts your baseline, making ordinary silence feel flat and stillness seem like a lack of stimulation.

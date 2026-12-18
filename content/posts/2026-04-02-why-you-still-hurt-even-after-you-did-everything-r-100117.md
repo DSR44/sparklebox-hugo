@@ -86,3 +86,9 @@ While you were reading this, new possibility branches were forming — ideas no 
 
 - [Why you know exactly what to do but still don't do it](https://www.sparklebox.blog/posts/2026/03/why-you-know-exactly-what-to-do-but-still-dont-do-it/)
 - [Reality After Your Perception Is Mathematically Recalibrated](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-like-when-your-perception-has-been-mathematically-recalibrated/)
+
+## Why Doesn’t Healing Happen on Schedule?  
+Healing doesn’t follow a predictable timeline because emotional pain moves unpredictably, pooling and reappearing in unexpected ways, unlike physical injuries which often heal linearly.  
+
+## Why Does Trying to Heal Sometimes Make It Worse?  
+The harder you chase healing, the further it slips away, as desperation can make you clumsy and distract from the subtle, peripheral moments where real healing often occurs.

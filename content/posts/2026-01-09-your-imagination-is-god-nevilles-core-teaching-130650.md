@@ -71,3 +71,9 @@ faqs:
 ✨ **Explore more from Sparklebox:**  
 • [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/) — Mental Alchemy Guide  
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals
+
+## How does imagination shape reality?  
+Neville teaches that imagination is the bridge between your inner thoughts and outer experiences, planting seeds in your consciousness that grow into your lived reality.
+
+## What is the role of assumption in Neville’s philosophy?  
+Assumption is the cornerstone of Neville’s teachings, emphasizing the importance of embodying the feeling of your desire being true to align yourself with its reality.

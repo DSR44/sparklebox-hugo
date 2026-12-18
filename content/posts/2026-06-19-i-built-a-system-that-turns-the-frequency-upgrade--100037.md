@@ -77,7 +77,7 @@ Powered by the Constellation Compiler — deterministic mathematics that generat
 
 *Your brain has a default frequency. Most people never upgrade it. You just did.*
 
-## Related reading
+## What are some related readings on this topic?
 
 - [how high performers process reality](https://www.sparklebox.blog/posts/2026/04/something-is-shifting-in-how-high-performers-proce/)
 - [when your nervous system stops optimizing](https://www.sparklebox.blog/posts/2026/04/there-is-a-frequency-your-nervous-system-reaches-o/)

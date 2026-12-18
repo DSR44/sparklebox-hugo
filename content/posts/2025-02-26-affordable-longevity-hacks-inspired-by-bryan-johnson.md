@@ -29,7 +29,7 @@ When it comes to rewriting the rules of aging, Bryan Johnson has become a househ
 
 But here’s the good news—achieving improved health and longevity doesn’t need to cost millions. By focusing on the core principles of his Blueprint, you can integrate affordable, practical steps into your life and begin your own longevity journey.
 
-## The Core Principles of Bryan Johnson’s Blueprint
+## What are the core principles of Bryan Johnson’s Blueprint?
 
 **1. Optimized Diet and Meal Timing**
 
@@ -89,7 +89,7 @@ One aspect of Blueprint that's hard to ignore is Johnson’s extensive supplemen
 
 Want advanced options? Supplements like NMN (a precursor to NAD+) and senolytics, which help remove harmful “zombie cells,” are gaining popularity in longevity circles. Although pricier, they offer targeted support for cellular repair. You can read more about senolytics and NMN [[here]](https://nypost.com/2025/02/19/health/controversial-supplements-can-get-rid-of-zombie-cells-that-speed-up-aging/).
 
-## Free or Low-Cost Longevity Hacks
+## What are some free or low-cost longevity hacks?
 
 
 Bryan Johnson’s rigorous approach is indeed impressive, but many of his core principles are accessible to anyone. Here are a few no-cost additions to your wellness toolbox:

@@ -36,7 +36,7 @@ You're answering emails at midnight, making breakfast while on conference calls,
 
 Inside, something else entirely.
 
-## The Excellence Trap
+## What is the Excellence Trap?
 
 We've built a culture where falling apart is the only acceptable proof that something's wrong. Your doctor won't believe your pain until you're bedridden. Your friends won't notice your struggle until you cancel plans three times in a row. Your boss won't acknowledge your burnout until you stop producing entirely.
 
@@ -44,7 +44,7 @@ The bar for being "unwell" keeps rising. Used to be, a nervous breakdown meant s
 
 The truth sits like a stone in your throat: you're not okay, but you're not not-okay enough for anyone to notice. Not even yourself, most days.
 
-## The Physics of Breaking
+## How does the Physics of Breaking work?
 
 Here's what nobody tells you about resilience: it's not a measure of strength but of distribution. The building doesn't fall because stress spreads across its frame. You stay standing because the weight distributes across the hidden fractures you've learned to work around.
 

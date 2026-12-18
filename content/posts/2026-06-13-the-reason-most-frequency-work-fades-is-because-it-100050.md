@@ -121,7 +121,7 @@ Powered by the Constellation Compiler — deterministic mathematics that generat
 
 *Your brain has a default frequency. Most people never upgrade it. You just did.*
 
-## Related reading
+## What are some related readings on this topic?
 
 - [what reality looks like after](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-lik/)
 - [what 528 Hz actually heals](https://www.sparklebox.blog/posts/2026/04/the-frequency-of-forgetting-what-528-hz-actually-h/)

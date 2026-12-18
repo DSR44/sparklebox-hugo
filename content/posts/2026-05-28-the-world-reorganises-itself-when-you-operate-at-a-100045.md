@@ -89,7 +89,7 @@ Let the body listen for the cue it has been waiting for.
 
 *This is not for everyone. This is for the ones who noticed.*
 
-## Related reading
+## What are some related readings on this topic?
 
 - [when the world feels heavy](https://www.sparklebox.blog/posts/2025/07/when-the-world-feels-heavy-let-the-whimsy-clouds-hold-you/)
 - [perception's deterministic structure](https://www.sparklebox.blog/posts/2026/06/your-perception-has-a-deterministic-structure--and/)

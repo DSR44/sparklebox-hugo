@@ -69,7 +69,7 @@ Perception is not a mirror. It's a doorway. And the quiet work is learning to te
 • [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/) — Mental Alchemy Guide
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals
 
-## Related reading
+## What are some related readings on this topic?
 
 - [synchronicity vs coincidence](https://www.sparklebox.blog/posts/2025/10/synchronicity-or-coincidence-how-to-tell-the-diffe/)
 - [stimulated vs elevated mind](https://www.sparklebox.blog/posts/2026/04/the-difference-between-a-stimulated-mind-and-an-el/)

@@ -34,7 +34,7 @@ The notification arrived at 3:47 AM. Not a text, not an email—your left should
 
 You call it injury. Your body calls it exfiltration.
 
-## The Physics of Permission
+## What is the physics behind permission?
 
 We've been sold a beautiful lie about wellness: that health is something we build, like a tower we keep adding floors to. The truth is more unsettling. Your body isn't a construction project—it's a democracy where every cell gets a vote, and they've been voting you out for months.
 
@@ -42,7 +42,7 @@ The pain in your shoulder isn't random. It's calculated. While you were grinding
 
 What we never admit about burnout is how democratic it is. Your body doesn't betray you—it unionizes against you. Each micro-trauma, every ignored signal, becomes evidence in a case your anatomy has been quietly building. The verdict isn't delivered in courtrooms but in 3 AM awakenings, in thyroid panels that finally refuse to pretend normal, in backs that seize during the simple act of reaching for a coffee mug.
 
-## The Inverse Law of Reinvention
+## What does the inverse law of reinvention state?
 
 Here's what the wellness industry won't tell you: the more you try to become someone else, the faster your original self will sabotage the operation. Every transformation narrative sells the same drug—that you can leave yourself behind like a snake sheds skin. But your body keeps the receipts.
 

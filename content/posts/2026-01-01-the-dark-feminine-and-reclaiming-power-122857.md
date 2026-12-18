@@ -65,7 +65,7 @@ faqs:
 • [The Hidden Work](/the-hidden-work-a-modern-initiation-into-mental-alchemy/) — Mental Alchemy Guide
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals
 
-## Related reading
+## What are some related readings on this topic?
 
 - [The Dark Feminine: Reclaiming Your Power Through Shadow, Rag](https://www.sparklebox.blog/posts/2025/11/the-dark-feminine-reclaiming-your-power-through-sh/)
 - [Dark night of the soul navigation](https://www.sparklebox.blog/posts/2025/11/dark-night-of-the-soul-navigation/)

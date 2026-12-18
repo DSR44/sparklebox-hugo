@@ -32,13 +32,13 @@ faqs:
 ---
 The woman in the YouTube video promises that 528 Hz will repair my DNA, and I want to believe her the way I wanted to believe my ex would come back if I just texted the right combination of words. She's sitting in front of singing bowls with 2.3 million views and a comment section full of people claiming their tumors disappeared, their anxiety melted, their dead plants bloomed back to life. Somewhere between the fourth and fifth minute, I realize I'm listening to this the same way I used to listen to his voicemails at 3 AM—not for the content, but for the shape of something I've lost.
 
-## The Sound of Missing Someone
+## What does the sound of missing someone feel like?
 
 The first time I played 528 Hz in my apartment, my neighbor knocked to ask if I was running some kind of medical device. I told her it was just healing music, and she looked at me the way people look at you when you say you're "manifesting" your rent money. But here's what I didn't tell her: I'd been playing it on loop for three days straight, not because I felt anything happening, but because I couldn't remember what my father's voice sounded like anymore, and the frequency was filling a silence I didn't know how to name.
 
 Scientists will tell you that 528 Hz is just a sound wave, same as any other, that the idea of "DNA repair frequencies" belongs in the same category as crystals that cure cancer or oils that erase trauma. They're not wrong. But they're also missing something fundamental about why millions of people are streaming these tones while the world burns through its twenty-fourth month of unprecedented everything. The healing isn't in the frequency itself—it's in what we stop hearing when we listen to it.
 
-## The Space Between Vibrations
+## What exists in the space between vibrations?
 
 I spent six months interviewing people who swear by healing frequencies. Sarah, a hospice nurse from Portland, plays 528 Hz in her terminal patients' rooms and claims 73% of them live longer than predicted. Marcus, a sound engineer who lost his daughter to an overdose, sleeps with 528 Hz playing through bone-conduction headphones because it's the only thing that stops the dreams where he's searching for her voice in a stadium full of strangers. Their stories should contradict each other—Sarah's about life extension, Marcus's about acceptable loss—but they don't. They rhyme.
 

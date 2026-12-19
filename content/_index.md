@@ -64,16 +64,16 @@ title: "Welcome to the Sparklebox Sanctuary"
 <div class="sb-affirmation__scanlines" aria-hidden="true"></div>
 <div class="affirmation-header">
 <span class="sb-affirmation__eyebrow">Daily Nervous System Check-In</span>
-<h2>Let It Rattle Out</h2>
-<span class="date">December 18, 2026</span>
+<h2>The Saturday Exhale</h2>
+<span class="date">December 19, 2026</span>
 </div>
 <div class="sb-checkin__body">
-<p class="sb-checkin__hook">Your knees have been locked straight since you got out of bed—probably without you deciding anything about it. Locked joints are your body&#x27;s way of standing guard, even on a Friday morning when nothing&#x27;s coming.</p>
+<p class="sb-checkin__hook">Your breath is sitting high in your chest right now—short, quiet, like it&#x27;s trying not to bother anyone. Even on a Saturday, your body is still running Monday&#x27;s pace.</p>
 <p class="sb-checkin__label">What your nervous system is doing</p>
-<p class="sb-checkin__science">Your nervous system runs a background threat scan constantly, and stiffening your joints is one of its quiet &quot;ready&quot; signals. The catch is that tension doesn&#x27;t just drain when the threat passes—it needs a signal that the moment is over. Shake is that signal. Mammals literally tremble after a scare to discharge stress chemistry, and your body still honors the same exit ramp.</p>
+<p class="sb-checkin__science">Your diaphragm has a direct line to your vagus nerve, the main branch of your parasympathetic nervous system. When breathing gets shallow and chest-led, your body reads it as a threat signal—even if nothing&#x27;s actually wrong. Slow, even breathing flips that signal back to safe.</p>
 <p class="sb-checkin__label">The reset · 60 seconds</p>
-<div class="sb-checkin__reset">Stand up and soften your gaze. Unlock your knees—just let them bend a little. Now shake out one leg for ten seconds, loose and lazy, like you&#x27;re flicking water off it. Switch legs, ten seconds. Then shake your hands and arms for ten, letting your shoulders jiggle along. Finish with three slow exhales through your mouth, letting your jaw hang slack on each one. Ninety seconds, total, and nobody has to know you&#x27;re doing it.</div>
-<p class="sb-checkin__close">Your muscles dump a measurable amount of tension load within seconds of shaking—the tremor response is one of the fastest natural discharge mechanisms your body has.</p>
+<div class="sb-checkin__reset">Soften your gaze down toward the floor. Breathe in through your nose for 4 counts, hold for 4, exhale for 4, hold empty for 4. That&#x27;s box breathing—one square per cycle. Do four full squares, about 45 seconds. On the exhales, let your shoulders drop a half inch lower than you think they need to. If the holds feel tight, drop all the counts to 3. The shape matters more than the size.</div>
+<p class="sb-checkin__close">A single slow exhale stimulates the vagus nerve and measurably lowers your heart rate within seconds—your body has been carrying this reset button all along; you just rarely press it before noon.</p>
 </div>
 </div>
 

@@ -40,6 +40,9 @@
 {{- end }}
 
 <header class="header">
+    <a class="sb-letterhead" href="{{ "" | absLangURL }}" aria-label="Sparklebox home">
+        <img src="/images/elle-vida-letterhead.webp" alt="Elle Vida" width="1200" height="400">
+    </a>
     <nav class="nav">
         <div class="logo">
             {{- $label_text := (site.Params.label.text | default site.Title) }}

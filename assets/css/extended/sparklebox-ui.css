@@ -3522,3 +3522,16 @@ a.sb-play-card .sb-play-card__chev {
     padding: 0.95rem 0.1rem;
   }
 }
+
+/* Letterhead sits above the menu on every page. The menu stays usable underneath. */
+.header .sb-letterhead {
+  display: block;
+  line-height: 0;
+  background: #070b16;
+}
+
+.header .sb-letterhead img {
+  display: block;
+  width: 100%;
+  height: auto;
+}

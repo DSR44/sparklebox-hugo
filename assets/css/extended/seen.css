@@ -855,3 +855,48 @@ body:has(.sb-seen) .sb-seen__progress {
   justify-content: center;
   margin: 0.35rem 0 1rem;
 }
+
+@media (min-width: 769px) {
+  body:has(.sb-seen) .sb-seen__screen[data-screen="hero"] {
+    padding-top: 0.75rem;
+    padding-bottom: 1.25rem;
+  }
+
+  body:has(.sb-seen) .sb-seen__eye--hero img {
+    width: 120px;
+  }
+
+  body:has(.sb-seen) .sb-seen__eye--hero {
+    margin-bottom: 0.6rem;
+  }
+
+  body:has(.sb-seen) .sb-seen__brand {
+    font-size: 2.4rem;
+  }
+
+  body:has(.sb-seen) .sb-seen__intro {
+    margin-bottom: 1rem;
+  }
+
+  body:has(.sb-seen) .sb-seen__question {
+    min-height: 0;
+  }
+
+  body:has(.sb-seen) .sb-seen__screen[data-screen="questions"] {
+    padding-top: 0.45rem;
+    padding-bottom: 0.6rem;
+  }
+
+  body:has(.sb-seen) .sb-seen__inner--question {
+    padding-top: 1rem;
+    padding-bottom: 0.7rem;
+  }
+
+  body:has(.sb-seen) .sb-seen__nav {
+    margin-top: 0.85rem;
+  }
+
+  body:has(.sb-seen) .sb-seen__textarea {
+    min-height: 84px;
+  }
+}

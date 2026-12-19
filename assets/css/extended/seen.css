@@ -829,3 +829,29 @@ body:has(.sb-seen) .header .nav {
     padding-bottom: 1rem;
   }
 }
+
+/* The letterhead made the header taller. Keep each SEEN screen in the space under it. */
+body:has(.sb-seen) .sb-seen {
+  min-height: 0;
+}
+
+body:has(.sb-seen) .sb-seen__screen {
+  position: relative;
+  inset: auto;
+  min-height: 0;
+  justify-content: flex-start;
+  padding: 1.25rem 1.25rem 2.5rem;
+}
+
+body:has(.sb-seen) .sb-seen__screen[data-screen="output"].sb-seen__screen--active {
+  padding-top: 1.25rem;
+}
+
+body:has(.sb-seen) .sb-seen__progress {
+  position: relative;
+  top: auto;
+  left: auto;
+  transform: none;
+  justify-content: center;
+  margin: 0.35rem 0 1rem;
+}

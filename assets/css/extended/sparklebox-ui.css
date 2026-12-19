@@ -272,7 +272,7 @@ nav a:hover,
   height: 100%;
   max-height: none !important;
   object-fit: cover;
-  object-position: 62% 18%;
+  object-position: 74% 62%;
   border-radius: 0 !important;
   transform: scale(1.02);
   animation: sbHeroDrift 18s ease-in-out infinite alternate;
@@ -1287,7 +1287,7 @@ body.home main {
   }
 
   .sb-brand-hero__visual {
-    object-position: 68% 16%;
+    object-position: 70% center;
   }
 
   .sb-brand-hero__veil {
@@ -3541,5 +3541,13 @@ a.sb-play-card .sb-play-card__chev {
     height: 220px;
     object-fit: cover;
     object-position: 70% 28%;
+  }
+}
+
+@media (max-width: 768px) {
+  .header .sb-letterhead img {
+    height: 96px;
+    object-fit: cover;
+    object-position: center;
   }
 }

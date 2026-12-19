@@ -4,7 +4,7 @@ title: "Welcome to the Sparklebox Sanctuary"
 
 <section class="sb-brand-hero sb-brand-hero--bleed">
 <div class="sb-brand-hero__media" aria-hidden="true">
-<img class="sb-brand-hero__visual" src="/images/home/selunara-hero.jpg" alt="" width="901" height="1200" loading="eager" fetchpriority="high">
+<img class="sb-brand-hero__visual" src="/images/home/elle-vida-hero.webp" alt="" width="901" height="1200" loading="eager" fetchpriority="high">
 </div>
 <div class="sb-brand-hero__veil" aria-hidden="true"></div>
 <div class="sb-brand-hero__glow" aria-hidden="true"></div>

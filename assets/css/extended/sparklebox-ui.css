@@ -3535,3 +3535,11 @@ a.sb-play-card .sb-play-card__chev {
   width: 100%;
   height: auto;
 }
+
+@media (min-width: 769px) {
+  .header .sb-letterhead img {
+    height: 220px;
+    object-fit: cover;
+    object-position: 70% 28%;
+  }
+}

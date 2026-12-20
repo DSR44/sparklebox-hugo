@@ -64,16 +64,16 @@ title: "Welcome to the Sparklebox Sanctuary"
 <div class="sb-affirmation__scanlines" aria-hidden="true"></div>
 <div class="affirmation-header">
 <span class="sb-affirmation__eyebrow">Daily Nervous System Check-In</span>
-<h2>The Saturday Exhale</h2>
-<span class="date">December 19, 2026</span>
+<h2>The Sunday Pre-Load</h2>
+<span class="date">December 20, 2026</span>
 </div>
 <div class="sb-checkin__body">
-<p class="sb-checkin__hook">Your breath is sitting high in your chest right now—short, quiet, like it&#x27;s trying not to bother anyone. Even on a Saturday, your body is still running Monday&#x27;s pace.</p>
+<p class="sb-checkin__hook">Your jaw is set before you&#x27;ve said a single word today. Sunday does this—it runs tomorrow&#x27;s to-do list through your muscles while you&#x27;re still holding your coffee.</p>
 <p class="sb-checkin__label">What your nervous system is doing</p>
-<p class="sb-checkin__science">Your diaphragm has a direct line to your vagus nerve, the main branch of your parasympathetic nervous system. When breathing gets shallow and chest-led, your body reads it as a threat signal—even if nothing&#x27;s actually wrong. Slow, even breathing flips that signal back to safe.</p>
+<p class="sb-checkin__science">This is anticipatory stress: your brain treats &quot;what might happen Monday&quot; like it&#x27;s already happening, and your body pays the toll now. Your nervous system can&#x27;t tell the difference between a real deadline and a rehearsed one—which is exactly why body-based healing beats talking yourself down.</p>
 <p class="sb-checkin__label">The reset · 60 seconds</p>
-<div class="sb-checkin__reset">Soften your gaze down toward the floor. Breathe in through your nose for 4 counts, hold for 4, exhale for 4, hold empty for 4. That&#x27;s box breathing—one square per cycle. Do four full squares, about 45 seconds. On the exhales, let your shoulders drop a half inch lower than you think they need to. If the holds feel tight, drop all the counts to 3. The shape matters more than the size.</div>
-<p class="sb-checkin__close">A single slow exhale stimulates the vagus nerve and measurably lowers your heart rate within seconds—your body has been carrying this reset button all along; you just rarely press it before noon.</p>
+<div class="sb-checkin__reset">Stand up and shake it out—bilateral tapping. Soften your gaze first, then tap slowly, alternating left and right, on the tops of your thighs: left, right, left, right. Steady rhythm, about one tap per second, for 45 seconds. The alternating pattern gives both brain hemispheres something to track, which interrupts the Monday loop running underneath. If tapping feels loud in a quiet house, cross your arms over your chest and tap your collarbones instead—same effect, lower volume.</div>
+<p class="sb-checkin__close">Your body finishes the stress cycle through movement, not through figuring it out—the shake is the signal that the threat has passed.</p>
 </div>
 </div>
 

@@ -15,6 +15,16 @@ cover:
   image: "/pinterest-images/adapt-04-your-nervous-system-is-not-broken-it-s-recalibrating.png"
   alt: "Your nervous system is not broken — it's recalibrating"
 draft: false
+faqs:
+  - q: "Why does my nervous system feel broken after putting my phone down?"
+    a: "Your nervous system isn't broken; it's recalibrating after constant stimulation. The discomfort is often withdrawal from dopamine-driven checking loops, not evidence that something is permanently wrong."
+  - q: "How long does it take for your nervous system to recalibrate from screen addiction?"
+    a: "There's no fixed timeline, but many people notice shifts within days to a few weeks. Consistency with rest, movement, and reduced stimulation helps the process along."
+  - q: "Is it normal to feel anxious when you stop scrolling?"
+    a: "Yes, it's common to feel restless, anxious, or bored when you remove a habitual source of stimulation. Those sensations usually ease as your nervous system adjusts to a lower baseline."
+  - q: "What helps your nervous system recalibrate after too much phone use?"
+    a: "Slow breathing, time in nature, gentle movement, and boring moments without input can help. The goal is to let your system practice settling without reaching for the phone."
+
 ---
 
 The phone is face-down. Matte black against the wood grain. You placed it there like a flag on conquered ground. And now your thumb keeps hovering over the edge. Not because you miss the content. Because the quiet feels like a dropped call. The room is too still. The air carries no signal, no hum, no demand. You keep checking the silence the way you'd check a pulse. Still flat. Still wrong. The coffee steams untouched. The window shows only sky. Everything is technically perfect. And everything feels slightly starving.

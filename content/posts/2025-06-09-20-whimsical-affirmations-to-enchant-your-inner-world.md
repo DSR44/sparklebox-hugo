@@ -22,6 +22,16 @@ cover:
   image: "/generic-post-images/foggy-forest-1.jpg"
   alt: "🎠 20 Whimsical Affirmations to Enchant Your Inner World"
   caption: "Elle Vida | Sparklebox"
+faqs:
+  - q: "How do whimsical affirmations help with inner healing?"
+    a: "Whimsical affirmations use playful, imaginative language to soften resistance and make inner work feel safer. They can help you reconnect with joy, self-compassion, and a sense of wonder while gently rewiring limiting beliefs."
+  - q: "Can I use these affirmations if I'm new to inner child work?"
+    a: "Yes, this 20-step journey is designed to be gentle and accessible for beginners. You can move at your own pace and simply choose the affirmations that feel most nurturing to you."
+  - q: "When is the best time to practice whimsical affirmations?"
+    a: "Morning and bedtime are ideal because they frame your day and soothe your subconscious. You can also repeat them whenever you need a quick reset or a moment of enchantment."
+  - q: "Do I need to believe affirmations for them to work?"
+    a: "No, belief isn't required for affirmations to have an effect. Consistent repetition can gradually shift your inner dialogue, even if the words feel unfamiliar at first."
+
 ---
 #### **🎩 From the Hat of Hidden Wonders – A Journey Through Magic, Healing, and Joy**
 

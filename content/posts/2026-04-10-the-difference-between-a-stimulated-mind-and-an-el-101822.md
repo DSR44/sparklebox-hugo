@@ -22,6 +22,16 @@ keywords:
   - "cognitive upgrade"
   - "theta state"
 slug: "the-difference-between-a-stimulated-mind-and-an-elevated-one-is-not-effort-it-is-frequency"
+faqs:
+  - q: "How can I tell if my mind is stimulated or elevated?"
+    a: "A stimulated mind feels busy, reactive, and effortful, often chasing thoughts or external input. An elevated mind feels clear, spacious, and intentional, as if it is operating from a higher frequency rather than pushing harder."
+  - q: "Why does an elevated mind depend on frequency rather than effort?"
+    a: "Effort keeps you locked in the same mental patterns, while frequency changes the state from which thoughts arise. When you shift your frequency, clarity and focus become natural instead of forced."
+  - q: "What does Elle Vida mean by The Frequency Upgrade?"
+    a: "The Frequency Upgrade is about changing your internal state rather than just adding more effort or productivity tactics. It focuses on raising your mental frequency so cognition, creativity, and decision-making improve from the root."
+  - q: "How do I shift from a stimulated mind to an elevated mind?"
+    a: "Start by noticing when you are overstimulated and consciously reduce input, breathe, and choose a calmer internal state. From there, small frequency shifts—like gratitude, presence, or intentional focus—can elevate your mind without forcing it."
+
 ---
 Stimulation feels like chasing.  
 Elevation feels like arriving.

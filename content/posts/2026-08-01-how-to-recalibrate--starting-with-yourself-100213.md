@@ -16,6 +16,16 @@ cover:
   alt: "How to recalibrate — starting with yourself"
 draft: false
 slug: "how-to-recalibrate-starting-with-yourself"
+faqs:
+  - q: "How do I start recalibrating my life when I feel stuck?"
+    a: "Start with a personal audit: identify one area causing friction, set a small measurable goal, and adjust daily habits around it. Focusing on yourself first gives you the control and clarity needed before changing external circumstances."
+  - q: "Why is it important to recalibrate yourself before your habits?"
+    a: "Your habits follow your mindset and identity, so recalibrating yourself clarifies what you actually value and want to sustain. Without that internal reset, new routines often feel forced and fade quickly."
+  - q: "What evidence-based strategies help with personal recalibration?"
+    a: "Research supports implementation intentions, self-monitoring, and tiny habit changes that reduce cognitive load. Pair these with regular reflection and adjust based on data rather than guilt."
+  - q: "How long does it take to recalibrate your mindset and habits?"
+    a: "There’s no fixed timeline, but noticeable shifts often appear within 2–4 weeks of consistent small actions. Lasting recalibration is ongoing, with periodic check-ins to refine what works for you."
+
 ---
 
 The mirror doesn't lie, but lately it doesn't quite register either. You stand there in the morning, hand cool against the porcelain, looking at a face that should spark recognition—yours—but instead it delivers something closer to white noise. Like a radio between stations. You know it's you. The eyes track when you move. But the signal of "self" has gone quiet, adapted into the background hum of just another morning. This is sensory gating at its most intimate. Your nervous system learned that this reflection requires no action, no change, no alert. So it stopped sending the memo upstairs. The face became furniture. You became, to yourself, part of the wallpaper.

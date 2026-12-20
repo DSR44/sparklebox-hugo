@@ -110,16 +110,29 @@ function cleanPage(raw) {
   }
 }
 
-async function rememberPage(apiKey, email, page) {
+const SOURCE_RE = /^(direct|utm:[A-Za-z0-9._%+-]{1,64}|ref:[a-z0-9.-]{1,80})$/;
+
+function cleanSource(raw) {
+  if (!raw || typeof raw !== 'string') return '';
+  const s = raw.trim();
+  return SOURCE_RE.test(s) ? s : '';
+}
+
+async function rememberAttribution(apiKey, email, page, source) {
   const clean = cleanPage(page);
-  if (!clean) return;
+  const cleanSrc = cleanSource(source);
+  if (!clean && !cleanSrc) return;
   try {
     const existing = await resendFetch(apiKey, '/contacts/' + encodeURIComponent(email));
     const data = await existing.json();
-    if (data && data.properties && data.properties.signup_page) return;
+    const props = (data && data.properties) || {};
+    const patch = {};
+    if (clean && !props.signup_page) patch.signup_page = clean;
+    if (cleanSrc && !props.signup_source) patch.signup_source = cleanSrc;
+    if (!Object.keys(patch).length) return;
     await resendFetch(apiKey, '/contacts/' + encodeURIComponent(email), {
       method: 'PATCH',
-      body: JSON.stringify({ properties: { signup_page: clean } }),
+      body: JSON.stringify({ properties: patch }),
     });
   } catch (e) {
     /* attribution must not block the signup */
@@ -149,6 +162,7 @@ export default async function handler(req) {
     const body = await req.json();
     const email = (body.email || '').trim().toLowerCase();
     const page = typeof body.page === 'string' ? body.page : '';
+    const attribution = typeof body.attribution === 'string' ? body.attribution : '';
     const source =
       body.source === 'architecture'
         ? 'architecture'
@@ -195,7 +209,7 @@ export default async function handler(req) {
         }),
       });
 
-      await rememberPage(RESEND_API_KEY, email, page);
+      await rememberAttribution(RESEND_API_KEY, email, page, attribution);
       return new Response(
         JSON.stringify({
           status: 'subscribed',
@@ -216,7 +230,7 @@ export default async function handler(req) {
 
     if (source === 'seen') {
       await addContactToSegment(RESEND_API_KEY, email, SANCTUARY_SEGMENT_ID);
-      await rememberPage(RESEND_API_KEY, email, page);
+      await rememberAttribution(RESEND_API_KEY, email, page, attribution);
       return new Response(
         JSON.stringify({ status: 'subscribed', email, series: 'seen' }),
         { status: 200, headers: CORS }
@@ -236,7 +250,7 @@ export default async function handler(req) {
       }),
     });
 
-    await rememberPage(RESEND_API_KEY, email, page);
+    await rememberAttribution(RESEND_API_KEY, email, page, attribution);
     return new Response(JSON.stringify({ status: 'subscribed', email, series: 'sanctuary' }), {
       status: 200,
       headers: CORS,

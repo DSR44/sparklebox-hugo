@@ -26,7 +26,8 @@ document.getElementById('subscribe-form').addEventListener('submit', async funct
     const response = await fetch('/api/subscribe', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email, page: location.origin + location.pathname })
+      body: JSON.stringify({ email, page: location.origin + location.pathname,
+            attribution: (function(){try{var s=new URLSearchParams(location.search).get("utm_source");if(s)return "utm:"+s.replace(/[^A-Za-z0-9._%+-]/g,"").slice(0,64);var r=document.referrer;if(r){var h=new URL(r).hostname.replace(/^www\./,"").toLowerCase();if(h&&h!==location.hostname.replace(/^www\./,""))return "ref:"+h.slice(0,80);}}catch(e){}return "direct";})() })
     });
     const data = await response.json();
     if (data.status === 'subscribed' || data.id) {

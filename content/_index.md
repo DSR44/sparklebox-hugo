@@ -64,16 +64,16 @@ title: "Welcome to the Sparklebox Sanctuary"
 <div class="sb-affirmation__scanlines" aria-hidden="true"></div>
 <div class="affirmation-header">
 <span class="sb-affirmation__eyebrow">Daily Nervous System Check-In</span>
-<h2>The Sunday Pre-Load</h2>
-<span class="date">December 20, 2026</span>
+<h2>The Shortest Day, The Longest Exhale</h2>
+<span class="date">December 21, 2026</span>
 </div>
 <div class="sb-checkin__body">
-<p class="sb-checkin__hook">Your jaw is set before you&#x27;ve said a single word today. Sunday does this—it runs tomorrow&#x27;s to-do list through your muscles while you&#x27;re still holding your coffee.</p>
+<p class="sb-checkin__hook">Your shoulders crept up toward your ears the second the alarm went off, and they haven&#x27;t come down since. It&#x27;s the darkest morning of the year and your body is already braced for a fight it hasn&#x27;t been invited to.</p>
 <p class="sb-checkin__label">What your nervous system is doing</p>
-<p class="sb-checkin__science">This is anticipatory stress: your brain treats &quot;what might happen Monday&quot; like it&#x27;s already happening, and your body pays the toll now. Your nervous system can&#x27;t tell the difference between a real deadline and a rehearsed one—which is exactly why body-based healing beats talking yourself down.</p>
+<p class="sb-checkin__science">Monday mornings trigger what researchers call the cortisol awakening response — your stress hormone spikes 50-75% higher than other days, before anything has even happened. Add a pre-dawn wake-up and your nervous system reads the darkness itself as a threat signal. That&#x27;s not weakness; that&#x27;s ancient wiring doing its job badly in a modern context.</p>
 <p class="sb-checkin__label">The reset · 60 seconds</p>
-<div class="sb-checkin__reset">Stand up and shake it out—bilateral tapping. Soften your gaze first, then tap slowly, alternating left and right, on the tops of your thighs: left, right, left, right. Steady rhythm, about one tap per second, for 45 seconds. The alternating pattern gives both brain hemispheres something to track, which interrupts the Monday loop running underneath. If tapping feels loud in a quiet house, cross your arms over your chest and tap your collarbones instead—same effect, lower volume.</div>
-<p class="sb-checkin__close">Your body finishes the stress cycle through movement, not through figuring it out—the shake is the signal that the threat has passed.</p>
+<div class="sb-checkin__reset">Stay exactly where you&#x27;re sitting. Soften your gaze and let it rest on one neutral spot — the floor works. Press both feet into the ground like you&#x27;re trying to push it away, hold for three counts, then release completely. Do that three times. On the third release, exhale through your mouth for a count of six — twice as long as your inhale. The pressure-into-the-floor gives your proprioceptors something concrete to report, and the extended exhale is the fastest manual override you have for nervous system regulation.</div>
+<p class="sb-checkin__close">Your vagus nerve carries more signals from your body up to your brain than the other way around — change the body&#x27;s input and the brain recalibrates within about 90 seconds. The light&#x27;s coming back from here, physiologically and otherwise.</p>
 </div>
 </div>
 

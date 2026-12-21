@@ -6,6 +6,7 @@ import {
   createAccessToken,
   accessCookieHeader,
 } from '../lib/architecture-auth.js';
+import { sanctuaryWelcomeHtml } from './welcome-signup.js';
 
 const SANCTUARY_SEGMENT_ID =
   process.env.RESEND_AUDIENCE_ID ||
@@ -15,6 +16,10 @@ const SANCTUARY_SEGMENT_ID =
 const ARCHITECTURE_SEGMENT_ID =
   process.env.RESEND_ARCHITECTURE_SEGMENT_ID ||
   '3a8cb3e9-805d-4344-b92e-1bfc12c80652';
+
+const CONFIRMED_SEGMENT_ID =
+  process.env.RESEND_CONFIRMED_SEGMENT_ID ||
+  'c466577a-b305-43cb-80ac-f7aa51f76e2a';
 
 const CORS = {
   'Access-Control-Allow-Origin': '*',
@@ -49,26 +54,6 @@ async function addContactToSegment(apiKey, email, segmentId) {
     `/contacts/${encodeURIComponent(email)}/segments/${segmentId}`,
     { method: 'POST' }
   );
-}
-
-function sanctuaryWelcomeHtml() {
-  return `
-<div style="font-family:-apple-system,BlinkMacSystemFont,sans-serif;max-width:600px;margin:0 auto;background:#0a0118;color:#f1f5f9;">
-  <div style="padding:40px 20px;text-align:center;border-bottom:2px solid #8b5cf6;">
-    <h1 style="color:#f1f5f9;font-size:24px;margin:0;letter-spacing:3px;">SPARKLEBOX</h1>
-    <p style="color:#8b5cf6;font-size:12px;margin:10px 0 0 0;letter-spacing:1px;">by Elle Vida</p>
-  </div>
-  <div style="padding:32px 24px;">
-    <p style="font-size:18px;color:#f1f5f9;margin-bottom:16px;">Hey,</p>
-    <p style="font-size:16px;line-height:1.7;color:#94a3b8;margin-bottom:16px;">Welcome to Sparklebox. I am glad you are here.</p>
-    <p style="font-size:16px;line-height:1.7;color:#94a3b8;margin-bottom:16px;">This is a space where perception becomes creation — where the way you see shapes what you experience. I share what I have learned about frequency, nervous system calibration, and the upgrade path.</p>
-    <p style="font-size:16px;line-height:1.7;color:#94a3b8;margin-bottom:16px;">You will hear from me when there is something worth sharing — new posts, campaign transmissions, and tools as they arrive.</p>
-    <p style="font-size:16px;color:#ec4899;font-weight:600;">Elle Vida</p>
-  </div>
-  <div style="background:#1a0a2e;padding:20px 24px;text-align:center;">
-    <p style="font-size:12px;color:#64748b;margin:0;"><a href="https://www.sparklebox.blog" style="color:#8b5cf6;text-decoration:none;">sparklebox.blog</a> · Reply to unsubscribe</p>
-  </div>
-</div>`;
 }
 
 function architectureWelcomeHtml(readUrl) {
@@ -136,6 +121,15 @@ async function rememberAttribution(apiKey, email, page, source) {
     });
   } catch (e) {
     /* attribution must not block the signup */
+  }
+}
+
+async function addConfirmedSignup(apiKey, email, page) {
+  if (!cleanPage(page)) return;
+  try {
+    await addContactToSegment(apiKey, email, CONFIRMED_SEGMENT_ID);
+  } catch (e) {
+    /* confirmed-list membership must not block the signup */
   }
 }
 
@@ -210,6 +204,7 @@ export default async function handler(req) {
       });
 
       await rememberAttribution(RESEND_API_KEY, email, page, attribution);
+      await addConfirmedSignup(RESEND_API_KEY, email, page);
       return new Response(
         JSON.stringify({
           status: 'subscribed',
@@ -231,6 +226,7 @@ export default async function handler(req) {
     if (source === 'seen') {
       await addContactToSegment(RESEND_API_KEY, email, SANCTUARY_SEGMENT_ID);
       await rememberAttribution(RESEND_API_KEY, email, page, attribution);
+      await addConfirmedSignup(RESEND_API_KEY, email, page);
       return new Response(
         JSON.stringify({ status: 'subscribed', email, series: 'seen' }),
         { status: 200, headers: CORS }
@@ -245,12 +241,13 @@ export default async function handler(req) {
         from: 'Elle Vida <Elle_Vida@sparklebox.blog>',
         reply_to: 'Elle_Vida@sparklebox.blog',
         to: email,
-        subject: 'Welcome to the Sparklebox Sanctuary',
+        subject: 'Welcome to Sparklebox',
         html: sanctuaryWelcomeHtml(),
       }),
     });
 
     await rememberAttribution(RESEND_API_KEY, email, page, attribution);
+    await addConfirmedSignup(RESEND_API_KEY, email, page);
     return new Response(JSON.stringify({ status: 'subscribed', email, series: 'sanctuary' }), {
       status: 200,
       headers: CORS,

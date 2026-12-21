@@ -1925,6 +1925,12 @@
       "permanent": true
     }
   ],
+  "rewrites": [
+    {
+      "source": "/go/:source/:slug/:path*",
+      "destination": "/api/go?source=:source&slug=:slug&path=:path"
+    }
+  ],
   "github": {
     "silent": true
   },

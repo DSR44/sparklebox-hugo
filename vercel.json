@@ -1681,7 +1681,7 @@
     {
       "source": "/soundbox/",
       "destination": "/musebox-dreams/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/sparklebox-tarot/",

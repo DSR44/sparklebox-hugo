@@ -56,6 +56,54 @@ async function addContactToSegment(apiKey, email, segmentId) {
   );
 }
 
+async function sanctuaryMembership(apiKey, email) {
+  const res = await resendFetch(
+    apiKey,
+    `/contacts/${encodeURIComponent(email)}/segments`
+  );
+  if (res.status === 404) return { member: false, joinedAt: 0 };
+  if (!res.ok) return { member: false, joinedAt: 0 };
+  const data = await res.json();
+  const match = (data.data || []).find((segment) => segment.id === SANCTUARY_SEGMENT_ID);
+  if (!match) return { member: false, joinedAt: 0 };
+  const joinedAt =
+    Date.parse(
+      String(match.created_at || '')
+        .replace(' ', 'T')
+        .replace(/\+00$/, '+00:00')
+    ) || 0;
+  return { member: true, joinedAt };
+}
+
+function recentlyJoined(joinedAt) {
+  return joinedAt > 0 && Date.now() - joinedAt < 2 * 60 * 60 * 1000;
+}
+
+async function sendSanctuaryWelcome(apiKey, email) {
+  return resendFetch(apiKey, '/emails', {
+    method: 'POST',
+    headers: { 'Idempotency-Key': `sb-welcome/${email}` },
+    body: JSON.stringify({
+      from: 'Elle Vida <Elle_Vida@sparklebox.blog>',
+      reply_to: 'Elle_Vida@sparklebox.blog',
+      to: email,
+      subject: 'Welcome to Sparklebox',
+      html: sanctuaryWelcomeHtml(),
+    }),
+  });
+}
+
+async function sendSignupEvent(apiKey, email) {
+  return resendFetch(apiKey, '/events/send', {
+    method: 'POST',
+    headers: { 'Idempotency-Key': `sb.signup/${email}` },
+    body: JSON.stringify({
+      event: 'sb.signup',
+      email,
+    }),
+  });
+}
+
 function architectureWelcomeHtml(readUrl) {
   return `
 <div style="font-family:-apple-system,BlinkMacSystemFont,sans-serif;max-width:600px;margin:0 auto;background:#0a0118;color:#f1f5f9;">
@@ -233,18 +281,41 @@ export default async function handler(req) {
       );
     }
 
+    const membership = await sanctuaryMembership(RESEND_API_KEY, email);
     await addContactToSegment(RESEND_API_KEY, email, SANCTUARY_SEGMENT_ID);
 
-    await resendFetch(RESEND_API_KEY, '/emails', {
-      method: 'POST',
-      body: JSON.stringify({
-        from: 'Elle Vida <Elle_Vida@sparklebox.blog>',
-        reply_to: 'Elle_Vida@sparklebox.blog',
-        to: email,
-        subject: 'Welcome to Sparklebox',
-        html: sanctuaryWelcomeHtml(),
-      }),
-    });
+    const firstSignup = !membership.member;
+    const retryRecentSignup = membership.member && recentlyJoined(membership.joinedAt);
+
+    if (firstSignup || retryRecentSignup) {
+      const welcomeRes = await sendSanctuaryWelcome(RESEND_API_KEY, email);
+      const welcomeData = await welcomeRes.json();
+      if (!welcomeData.id) {
+        return new Response(
+          JSON.stringify({
+            error:
+              welcomeData.message ||
+              welcomeData.error ||
+              'Could not send the welcome email',
+          }),
+          { status: 502, headers: CORS }
+        );
+      }
+
+      const eventRes = await sendSignupEvent(RESEND_API_KEY, email);
+      const eventData = await eventRes.json();
+      if (eventData.object !== 'event' || eventData.event !== 'sb.signup') {
+        return new Response(
+          JSON.stringify({
+            error:
+              eventData.message ||
+              eventData.error ||
+              'Could not record the signup event',
+          }),
+          { status: 502, headers: CORS }
+        );
+      }
+    }
 
     await rememberAttribution(RESEND_API_KEY, email, page, attribution);
     await addConfirmedSignup(RESEND_API_KEY, email, page);

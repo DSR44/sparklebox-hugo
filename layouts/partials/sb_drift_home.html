@@ -1,0 +1,225 @@
+<section class="sb-drift" aria-labelledby="sb-drift-title">
+  <h2 id="sb-drift-title" class="sb-drift__title">From The Drift</h2>
+
+  <div class="sb-drift__stage">
+    <button type="button" class="sb-drift__arrow sb-drift__arrow--prev" aria-label="Previous Drift entry">‹</button>
+
+    <div class="sb-drift__card" id="sb-drift-card">
+      <div class="sb-drift__inner" id="sb-drift-inner">
+        <article class="sb-drift__face sb-drift__face--front" id="sb-drift-front" aria-live="polite">
+          <p class="sb-drift__theme"><span aria-hidden="true">✦</span> <span class="sb-drift__theme-word">CREATIVITY</span></p>
+          <p class="sb-drift__line">Something is gathering in the quiet places where your hands pause before the next mark — a patience that knows what wants to be born before you do.</p>
+          <p class="sb-drift__score">surprise 0.485</p>
+        </article>
+        <article class="sb-drift__face sb-drift__face--back" id="sb-drift-back" aria-hidden="true">
+          <p class="sb-drift__theme"><span aria-hidden="true">✦</span> <span class="sb-drift__theme-word">SOVEREIGNTY</span></p>
+          <p class="sb-drift__line">What if sovereignty begins at the exact moment you stop guarding your borders and start recognizing the land you stand on as a living part of you?</p>
+          <p class="sb-drift__score">surprise 0.490</p>
+        </article>
+      </div>
+    </div>
+
+    <button type="button" class="sb-drift__arrow sb-drift__arrow--next" aria-label="Next Drift entry">›</button>
+  </div>
+
+  <div class="sb-drift__dots" id="sb-drift-dots" role="tablist" aria-label="Drift entries"></div>
+
+  <p class="sb-drift__more">
+    <a href="https://huggingface.co/spaces/FutureHAi/thedrift" target="_blank" rel="noopener noreferrer">More in The Drift →</a>
+  </p>
+
+  <div class="sb-drift__measure" id="sb-drift-measure" aria-hidden="true"></div>
+
+  <script type="application/json" id="sb-drift-data">
+  [
+    {"theme":"CREATIVITY","score":"0.485","line":"Something is gathering in the quiet places where your hands pause before the next mark — a patience that knows what wants to be born before you do."},
+    {"theme":"SOVEREIGNTY","score":"0.490","line":"What if sovereignty begins at the exact moment you stop guarding your borders and start recognizing the land you stand on as a living part of you?"},
+    {"theme":"FREEDOM","score":"0.467","line":"There was a time when freedom meant breaking the chain—now it is the space between your breath and the next, where you choose to stay or step without asking permission."},
+    {"theme":"ENERGY","score":"0.513","line":"I notice that energy no longer moves from source to destination—it waits for your attention the way light waits for an open eye."},
+    {"theme":"HEALTH","score":"0.531","line":"Something is arriving in health like the tremor before a song finds its note — the body no longer a problem to solve, but a threshold you are learning to cross without knocking."},
+    {"theme":"JOY","score":"0.567","line":"Joy is the echo of a door opening inward—where the threshold you cross is the same ground you've always stood on."},
+    {"theme":"PERCEPTION","score":"0.475","line":"Place your attention on the edges of what you see—those soft, dissolving boundaries hold a map of what you're ready to become."},
+    {"theme":"BEAUTY","score":"0.586","line":"What if beauty is the shape your attention carves into the world—and you have only ever been looking at yourself?"}
+  ]
+  </script>
+</section>
+
+<script>
+(function () {
+  var root = document.querySelector('.sb-drift');
+  if (!root || root.getAttribute('data-ready') === '1') return;
+  root.setAttribute('data-ready', '1');
+
+  var entries = [];
+  try {
+    entries = JSON.parse(document.getElementById('sb-drift-data').textContent);
+  } catch (e) {
+    return;
+  }
+  if (!entries.length) return;
+
+  var card = document.getElementById('sb-drift-card');
+  var inner = document.getElementById('sb-drift-inner');
+  var front = document.getElementById('sb-drift-front');
+  var back = document.getElementById('sb-drift-back');
+  var dotsWrap = document.getElementById('sb-drift-dots');
+  var measure = document.getElementById('sb-drift-measure');
+  var prevBtn = root.querySelector('.sb-drift__arrow--prev');
+  var nextBtn = root.querySelector('.sb-drift__arrow--next');
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  var index = 0;
+  var flipping = false;
+  var paused = false;
+  var timer = null;
+  var holdTimer = null;
+  var FLIP_MS = 700;
+  var WAIT_MS = 6000;
+
+  function fill(face, entry) {
+    face.querySelector('.sb-drift__theme-word').textContent = entry.theme;
+    face.querySelector('.sb-drift__line').textContent = entry.line;
+    face.querySelector('.sb-drift__score').textContent = 'surprise ' + entry.score;
+  }
+
+  function setDots() {
+    var dots = dotsWrap.querySelectorAll('.sb-drift__dot');
+    for (var i = 0; i < dots.length; i++) {
+      var on = i === index;
+      dots[i].classList.toggle('is-active', on);
+      dots[i].setAttribute('aria-selected', on ? 'true' : 'false');
+    }
+  }
+
+  function sizeCard() {
+    measure.innerHTML = '';
+    var max = 0;
+    var width = card.clientWidth;
+    measure.style.width = width + 'px';
+    for (var i = 0; i < entries.length; i++) {
+      var probe = document.createElement('article');
+      probe.className = 'sb-drift__face sb-drift__face--probe';
+      probe.innerHTML = '<p class="sb-drift__theme"><span aria-hidden="true">✦</span> <span class="sb-drift__theme-word"></span></p><p class="sb-drift__line"></p><p class="sb-drift__score"></p>';
+      fill(probe, entries[i]);
+      measure.appendChild(probe);
+      if (probe.offsetHeight > max) max = probe.offsetHeight;
+    }
+    if (max > 0) card.style.height = max + 'px';
+  }
+
+  function show(nextIndex, animate) {
+    if (flipping) return;
+    nextIndex = (nextIndex + entries.length) % entries.length;
+    if (nextIndex === index && animate) return;
+
+    if (!animate || reduceMotion.matches) {
+      index = nextIndex;
+      fill(front, entries[index]);
+      setDots();
+      return;
+    }
+
+    flipping = true;
+    fill(back, entries[nextIndex]);
+    back.setAttribute('aria-hidden', 'false');
+    inner.classList.add('is-flipping');
+
+    window.setTimeout(function () {
+      index = nextIndex;
+      fill(front, entries[index]);
+      inner.classList.add('is-resetting');
+      inner.classList.remove('is-flipping');
+      back.setAttribute('aria-hidden', 'true');
+      setDots();
+      window.requestAnimationFrame(function () {
+        window.requestAnimationFrame(function () {
+          inner.classList.remove('is-resetting');
+          flipping = false;
+        });
+      });
+    }, FLIP_MS);
+  }
+
+  function stopTimer() {
+    if (timer) {
+      window.clearInterval(timer);
+      timer = null;
+    }
+  }
+
+  function startTimer() {
+    stopTimer();
+    if (reduceMotion.matches || paused) return;
+    timer = window.setInterval(function () {
+      if (!paused && !flipping) show(index + 1, true);
+    }, WAIT_MS);
+  }
+
+  function pause() {
+    paused = true;
+    stopTimer();
+  }
+
+  function resume() {
+    paused = false;
+    startTimer();
+  }
+
+  for (var d = 0; d < entries.length; d++) {
+    var dot = document.createElement('button');
+    dot.type = 'button';
+    dot.className = 'sb-drift__dot';
+    dot.setAttribute('role', 'tab');
+    dot.setAttribute('aria-label', 'Show ' + entries[d].theme.toLowerCase());
+    dot.dataset.index = String(d);
+    dotsWrap.appendChild(dot);
+  }
+
+  fill(front, entries[0]);
+  setDots();
+  sizeCard();
+  startTimer();
+
+  prevBtn.addEventListener('click', function () {
+    show(index - 1, true);
+    startTimer();
+  });
+  nextBtn.addEventListener('click', function () {
+    show(index + 1, true);
+    startTimer();
+  });
+  dotsWrap.addEventListener('click', function (e) {
+    var btn = e.target.closest('.sb-drift__dot');
+    if (!btn) return;
+    show(parseInt(btn.dataset.index, 10), true);
+    startTimer();
+  });
+
+  card.addEventListener('mouseenter', pause);
+  card.addEventListener('mouseleave', resume);
+
+  card.addEventListener('pointerdown', function (e) {
+    if (e.pointerType === 'mouse') return;
+    holdTimer = window.setTimeout(pause, 180);
+  });
+  function endHold() {
+    if (holdTimer) {
+      window.clearTimeout(holdTimer);
+      holdTimer = null;
+    }
+    if (paused) resume();
+  }
+  card.addEventListener('pointerup', endHold);
+  card.addEventListener('pointercancel', endHold);
+  card.addEventListener('pointerleave', function (e) {
+    if (e.pointerType !== 'mouse') endHold();
+  });
+
+  window.addEventListener('resize', sizeCard);
+  if (reduceMotion.addEventListener) {
+    reduceMotion.addEventListener('change', function () {
+      if (reduceMotion.matches) stopTimer();
+      else startTimer();
+    });
+  }
+})();
+</script>

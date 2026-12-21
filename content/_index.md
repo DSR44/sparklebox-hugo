@@ -29,6 +29,8 @@ title: "Welcome to the Sparklebox Sanctuary"
 </div>
 </section>
 
+{{< drift-home >}}
+
 <section class="sb-qh-feature" aria-labelledby="sb-qh-feature-title">
 <div class="sb-qh-feature__media">
 <img src="/quiet-hour/qh-01-journal-pin.png" alt="Tools of the Quiet Hour — open journal under a full moon in a teal forest" width="832" height="1248" loading="lazy">

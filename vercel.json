@@ -1923,11 +1923,6 @@
       "source": "/category/:path*",
       "destination": "/posts/",
       "permanent": true
-    },
-    {
-      "source": "/:file(.*-1024x775\\.jpg)",
-      "destination": "/images/sparklebox-og.png",
-      "permanent": false
     }
   ],
   "github": {

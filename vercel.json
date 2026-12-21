@@ -1923,11 +1923,20 @@
       "source": "/category/:path*",
       "destination": "/posts/",
       "permanent": true
+    },
+    {
+      "source": "/go/(.*)/",
+      "destination": "/go/$1",
+      "permanent": false
     }
   ],
   "rewrites": [
     {
       "source": "/go/:source/:slug/:path*",
+      "destination": "/api/go?source=:source&slug=:slug&path=:path"
+    },
+    {
+      "source": "/go/:source/:slug/:path*/",
       "destination": "/api/go?source=:source&slug=:slug&path=:path"
     }
   ],

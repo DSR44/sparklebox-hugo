@@ -35,7 +35,7 @@ robots: "noindex, nofollow"
   </form>
 
   <p id="unlock-message" class="sb-subscribe__message" hidden></p>
-  <p class="sb-subscribe__fine">Not subscribed yet? <a href="/the-architecture/#subscribe">Join The Layered Tree</a> first.</p>
+  <p class="sb-subscribe__fine">Not subscribed yet? <a href="/#subscribe">Join The Layered Tree</a> first.</p>
 </div>
 </div>
 

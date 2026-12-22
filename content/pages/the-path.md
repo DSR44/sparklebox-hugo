@@ -48,7 +48,7 @@ description: "Sparklebox by Elle Vida — The Map and The Reset. A novel framewo
 </div>
 <div class="sb-path-architecture__cta">
 <p class="sb-path-architecture__hook">If you've been reading Sparklebox, you already know the depth we share openly. This is the layer beneath it — for when you want the whole structure, not just another piece.</p>
-<a href="/the-architecture/#subscribe" class="sb-path-btn sb-path-btn--primary">Enter The Layered Tree →</a>
+<a href="/the-architecture/" class="sb-path-btn sb-path-btn--primary">Enter The Layered Tree →</a>
 <a href="/the-architecture/" class="sb-path-btn">Read what you'll receive</a>
 </div>
 </div>

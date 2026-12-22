@@ -75,7 +75,7 @@ description: "The Reset — your brain adapted to a frequency that was never you
 <li>How to recalibrate — starting with yourself</li>
 </ol>
 </div>
-<a href="/" class="sb-path-btn sb-path-btn--primary">Join the Sanctuary →</a>
+<a href="/#subscribe" class="sb-path-btn sb-path-btn--primary">Join the Sanctuary →</a>
 </section>
 
 <section class="sb-path-block sb-path-block--tools">

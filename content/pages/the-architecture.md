@@ -47,7 +47,17 @@ description: "The Architecture — a six-part subscriber transmission on how per
 <section class="sb-path-block">
 <h2 class="sb-path-heading">How It Works</h2>
 <div class="sb-path-prose">
-<p>All seven readings are on this site. Open the <strong>introduction</strong> to begin, then each layer in turn. Use the email you subscribed with to open them.</p>
+<p>All seven readings are on this site. Open the <strong>introduction</strong> to begin, then each layer in turn. If you are not subscribed yet you will be asked for your email first — the same address opens every layer.</p>
+</div>
+</section>
+
+<section class="sb-path-block">
+<h2 class="sb-path-heading">Enter The Layered Tree</h2>
+<div class="sb-path-prose">
+<p>The reading opens here. Subscribers go straight in; everyone else is asked for an email once.</p>
+</div>
+<div class="sb-path-tools">
+<a href="/the-architecture/read/intro/" class="sb-path-btn">Open the introduction →</a>
 </div>
 </section>
 

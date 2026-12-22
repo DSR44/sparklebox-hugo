@@ -86,3 +86,9 @@ There is a mathematical structure behind every frequency shift you just experien
 - [what 528 Hz actually heals](https://www.sparklebox.blog/posts/2026/04/the-frequency-of-forgetting-what-528-hz-actually-h/)
 - [why frequency work fades](https://www.sparklebox.blog/posts/2026/06/the-reason-most-frequency-work-fades-is-because-it/)
 - [after the frequency upgrade](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-lik/)
+
+## What does the pressure in your throat signify?  
+The pressure in your throat is your nervous system processing the contradiction between what you're being told to feel and what you actually feel, signaling self-abandonment.
+
+## How does frequency shift occur?  
+Frequency shifts when you stop trying to force feelings like gratitude or joy and instead allow your actual feelings to exist without resistance, enabling your nervous system to drop out of survival mode.

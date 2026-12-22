@@ -19,6 +19,11 @@ _build:
   render: never
   list: never
 slug: "when-adaptation-exhausts-its-inputs-the-pattern-behind-the-stuck-baseline"
+faqs:
+  - q: "What is the purpose of the Input Fast?"
+    a: "The Input Fast is a bankruptcy declaration where, for forty-eight hours, you consume nothing new, forcing your system to extract nourishment from depth rather than breadth."
+  - q: "How does sensory recalibration work?"
+    a: "Sensory recalibration involves focusing on the quietest sound in your environment until it disappears, sharpening your attention to hear what lies beneath it, effectively lowering the sensory floor."
 ---
 
 There will come a Tuesday when you reach for the usual input and find it empty. Not broken. Just... finished. The scroll that once numbed you now feels like sand in the fingers. The background noise that drowned your thoughts has become its own kind of silence, heavy and strange.

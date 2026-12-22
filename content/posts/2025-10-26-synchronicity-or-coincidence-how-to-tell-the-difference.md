@@ -71,3 +71,9 @@ faqs:
 - [telling fear from intuition](https://www.sparklebox.blog/posts/2026/03/the-difference-between-fear-and-intuition-how-to-t/)
 - [stimulated versus elevated mind](https://www.sparklebox.blog/posts/2026/04/the-difference-between-a-stimulated-mind-and-an-el/)
 - [your current cognitive frequency](https://www.sparklebox.blog/posts/2026/05/how-to-tell-which-cognitive-frequency-you-are-oper/)
+
+## How can you tell the difference between synchronicity and coincidence?  
+The key lies in the context and the feeling you get from the experience: synchronicity often carries a sense of resonance and deeper connection, while coincidence feels like a pleasant surprise.
+
+## What is synchronicity according to Carl Jung?  
+Synchronicity is the occurrence of two or more events that seem meaningfully connected but lack a causal relationship, suggesting an intentional yet unexplained alignment by the universe.

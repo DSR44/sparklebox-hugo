@@ -67,3 +67,9 @@ faqs:
 - [these visualization rituals](https://www.sparklebox.blog/posts/2025/06/✨-snapspells-3-visualization-rituals-to-instantly-reclaim-your-light/)
 - [the deterministic structure of perception](https://www.sparklebox.blog/posts/2026/06/your-perception-has-a-deterministic-structure--and/)
 - [mathematically recalibrating your perception](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-lik/)
+
+## What causes the anxiety loop described in the article?  
+The anxiety loop occurs when the nervous system is on high alert, constantly scanning for threats, leading to a misalignment between inner perception and outer reality, known as the amygdala hijack.
+
+## How can mindfulness meditation help with anxiety?  
+Mindfulness meditation helps calm the nervous system and quiet the overactive default mode network (DMN) by focusing on the present moment, such as breath or body sensations, rather than anxious thoughts about the future or past.

@@ -93,3 +93,9 @@ It promotes consistency, improves physical and mental health, boosts time manage
 
 **What should I consider before starting?**  
 Personalize your plan, take rest days, and consult professionals if you have specific health or dietary needs.
+
+## What is the 75 Soft Challenge?  
+The 75 Soft Challenge focuses on consistency, achievable goals, and creating sustainable habits through daily exercise, balanced nutrition, hydration, and reading for growth, making it accessible for beginners or those with busy lifestyles.
+
+## How is the 75 Soft Challenge different from 75 Hard?  
+The 75 Soft Challenge prioritizes flexibility by allowing rest days, small indulgences, and focusing on sustainable progress, unlike the stricter 75 Hard Challenge, which demands rigid routines and no cheat days.

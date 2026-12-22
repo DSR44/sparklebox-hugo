@@ -228,6 +228,13 @@ export default async function handler(req) {
     }
 
     if (source === 'architecture') {
+      // Manal, 2026-12-22: the series is over, so this page is now a REGULAR Sparklebox signup.
+      // Membership is read BEFORE the segment add, or firstSignup is always false and the welcome
+      // never sends (the sanctuary branch reads it first for exactly this reason).
+      const membership = await sanctuaryMembership(RESEND_API_KEY, email);
+      const firstSignup = !membership.member;
+      const retryRecentSignup = membership.member && recentlyJoined(membership.joinedAt);
+
       await addContactToSegment(RESEND_API_KEY, email, ARCHITECTURE_SEGMENT_ID);
       await addContactToSegment(RESEND_API_KEY, email, SANCTUARY_SEGMENT_ID);
 
@@ -240,16 +247,28 @@ export default async function handler(req) {
       const readPath = '/the-architecture/read/intro/';
       const readUrl = `https://www.sparklebox.blog/the-architecture/unlock/?next=${encodeURIComponent(readPath)}`;
 
-      await resendFetch(RESEND_API_KEY, '/emails', {
-        method: 'POST',
-        body: JSON.stringify({
-          from: 'Elle Vida <Elle_Vida@sparklebox.blog>',
-          reply_to: 'Elle_Vida@sparklebox.blog',
-          to: email,
-          subject: "You're in · The Layered Tree begins",
-          html: architectureWelcomeHtml(readUrl),
-        }),
-      });
+      // Same welcome and same sb.signup event as the popup, so an architecture signup now lands
+      // in the regular flow. sendSanctuaryWelcome carries Idempotency-Key sb-welcome/{email},
+      // so nobody can receive it twice.
+      if (firstSignup || retryRecentSignup) {
+        const welcomeRes = await sendSanctuaryWelcome(RESEND_API_KEY, email);
+        const welcomeData = await welcomeRes.json();
+        if (!welcomeData.id) {
+          return new Response(
+            JSON.stringify({ error: welcomeData.message || welcomeData.error || 'Could not send the welcome email' }),
+            { status: 502, headers: CORS }
+          );
+        }
+
+        const eventRes = await sendSignupEvent(RESEND_API_KEY, email);
+        const eventData = await eventRes.json();
+        if (eventData.object !== 'event' || eventData.event !== 'sb.signup') {
+          return new Response(
+            JSON.stringify({ error: eventData.message || eventData.error || 'Could not record the signup event' }),
+            { status: 502, headers: CORS }
+          );
+        }
+      }
 
       await rememberAttribution(RESEND_API_KEY, email, page, attribution);
       await addConfirmedSignup(RESEND_API_KEY, email, page);

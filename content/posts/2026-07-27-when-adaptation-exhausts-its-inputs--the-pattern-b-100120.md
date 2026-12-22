@@ -15,6 +15,9 @@ cover:
   image: "/pinterest-images/adapt-05-when-adaptation-exhausts-its-inputs-the-pattern-behind-the-s.png"
   alt: "When adaptation exhausts its inputs — the pattern behind the stuck baseline"
 draft: false
+_build:
+  render: never
+  list: never
 slug: "when-adaptation-exhausts-its-inputs-the-pattern-behind-the-stuck-baseline"
 ---
 

@@ -15,6 +15,9 @@ cover:
   image: "/pinterest-images/adapt-06-how-to-recalibrate-starting-with-yourself.png"
   alt: "How to recalibrate — starting with yourself"
 draft: false
+_build:
+  render: never
+  list: never
 slug: "how-to-recalibrate-starting-with-yourself"
 faqs:
   - q: "How do I start recalibrating my life when I feel stuck?"

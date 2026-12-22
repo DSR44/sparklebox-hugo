@@ -75,7 +75,58 @@ description: "The Reset — your brain adapted to a frequency that was never you
 <li>How to recalibrate — starting with yourself</li>
 </ol>
 </div>
-<a href="/#subscribe" class="sb-path-btn sb-path-btn--primary">Join the Sanctuary →</a>
+<div class="sb-arch-subscribe-wrap">
+<div class="sb-subscribe">
+  <div class="sb-subscribe__neon-bar" aria-hidden="true"></div>
+  <span class="sb-subscribe__eyebrow">The Reset · Subscriber access</span>
+  <h3 class="sb-subscribe__title">Read all six transmissions</h3>
+  <p class="sb-subscribe__text">Enter your email to read all six transmissions. Why your nervous system adapted to a frequency you never chose, and how that reverses. You will also receive the Sparklebox letter, and you can unsubscribe any time.</p>
+  <form id="reset-subscribe-form" class="sb-subscribe__form">
+    <input type="email" id="reset-email" name="email" class="sb-subscribe__input" placeholder="your@email.com" required autocomplete="email">
+    <button type="submit" id="reset-subscribe-btn" class="sb-subscribe__btn">Subscribe</button>
+  </form>
+  <p id="reset-subscribe-message" class="sb-subscribe__message" hidden></p>
+  <p class="sb-subscribe__fine">By subscribing you agree to receive email updates. Unsubscribe any time.</p>
+</div>
+</div>
+
+<script>
+(function () {
+  var form = document.getElementById('reset-subscribe-form');
+  if (!form) return;
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    var email = document.getElementById('reset-email').value;
+    var msg = document.getElementById('reset-subscribe-message');
+    var btn = document.getElementById('reset-subscribe-btn');
+    btn.disabled = true; btn.textContent = '...';
+    try {
+      var res = await fetch('/api/subscribe', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: email, page: location.origin + location.pathname })
+      });
+      var data = await res.json();
+      if (res.ok && data.status === 'subscribed') {
+        msg.textContent = 'You are in. Opening the first transmission...';
+        msg.className = 'sb-subscribe__message sb-subscribe__message--ok';
+        msg.hidden = false; form.reset();
+        setTimeout(function () { window.location.href = '/the-reset/read/01-tolerance-to-reality/'; }, 900);
+      } else {
+        msg.textContent = data.error || 'Something went wrong. Try again.';
+        msg.className = 'sb-subscribe__message sb-subscribe__message--err';
+        msg.hidden = false;
+      }
+    } catch (err) {
+      msg.textContent = 'Something went wrong. Try again.';
+      msg.className = 'sb-subscribe__message sb-subscribe__message--err';
+      msg.hidden = false;
+    }
+    btn.disabled = false; btn.textContent = 'Subscribe';
+  });
+})();
+</script>
+
+<a href="/the-reset/read/01-tolerance-to-reality/" class="sb-path-btn sb-path-btn--primary">Enter The Reset →</a>
 </section>
 
 <section class="sb-path-block sb-path-block--tools">

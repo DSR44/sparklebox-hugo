@@ -15,6 +15,9 @@ cover:
   image: "/pinterest-images/adapt-01-your-brain-has-a-tolerance-to-reality-here-is-what-that-mean.png"
   alt: "Your brain has a tolerance to reality — here is what that means"
 draft: false
+_build:
+  render: never
+  list: never
 faqs:
   - q: "How does the brain develop a tolerance to everyday experiences?"
     a: "Your brain constantly adapts to familiar stimuli by dampening its response, a process called neural adaptation. This is why you stop noticing background sounds or the feeling of your clothes after a while."

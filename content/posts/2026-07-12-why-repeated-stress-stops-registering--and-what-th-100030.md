@@ -15,6 +15,9 @@ cover:
   image: "/pinterest-images/adapt-02-why-repeated-stress-stops-registering-and-what-that-costs-yo.png"
   alt: "Why repeated stress stops registering — and what that costs your baseline"
 draft: false
+_build:
+  render: never
+  list: never
 
 lastmod: 2026-08-20
 faqs:

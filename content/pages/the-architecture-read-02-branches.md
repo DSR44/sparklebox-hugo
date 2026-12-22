@@ -5,7 +5,7 @@ author: "Elle Vida"
 layout: architecture-read
 url: "/the-architecture/read/02-the-branches/"
 description: "Transmission 2 · The character you thought you chose · The Layered Tree by Sparklebox"
-robots: "noindex, nofollow"
+robotsNoIndex: true
 params:
   read_key: "02-the-branches"
 ---

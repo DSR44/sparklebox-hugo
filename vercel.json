@@ -4,6 +4,36 @@
   "framework": null,
   "redirects": [
     {
+      "source": "/posts/2026/08/how-to-recalibrate-starting-with-yourself/",
+      "destination": "/the-reset/read/06-recalibrate/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/07/when-adaptation-exhausts-its-inputs-the-pattern-behind-the-stuck-baseline/",
+      "destination": "/the-reset/read/05-stuck-baseline/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/07/your-nervous-system-is-not-broken-its-recalibrating/",
+      "destination": "/the-reset/read/04-nervous-system/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/07/dopamine-desensitisation-the-real-reason-you-cant-stop-scrolling/",
+      "destination": "/the-reset/read/03-dopamine-desensitisation/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/07/why-repeated-stress-stops-registering-and-what-that-costs-your-baseline/",
+      "destination": "/the-reset/read/02-repeated-stress/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2026/07/your-brain-has-a-tolerance-to-reality-here-is-what-that-means/",
+      "destination": "/the-reset/read/01-tolerance-to-reality/",
+      "permanent": true
+    },
+    {
       "source": "/posts/2026/03/bundance-is-not-a-mindset-it-is-a-mechanism/",
       "destination": "/posts/2026/03/abundance-is-not-a-mindset-it-is-a-mechanism/",
       "permanent": true

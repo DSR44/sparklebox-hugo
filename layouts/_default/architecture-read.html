@@ -15,16 +15,18 @@
   if (typeof readKey !== 'string') readKey = '';
   readKey = readKey.replace(/^["']+|["']+$/g, '').trim();
   var next = encodeURIComponent(window.location.pathname);
+  // Two series share this layout; the unlock page follows the key's prefix.
+  var unlock = readKey.indexOf('reset-') === 0 ? '/the-reset/unlock/' : '/the-architecture/unlock/';
 
   if (!readKey) {
-    window.location.replace('/the-architecture/unlock/?next=' + next);
+    window.location.replace(unlock + '?next=' + next);
     return;
   }
 
   fetch('/api/architecture-read?key=' + encodeURIComponent(readKey), { credentials: 'include' })
     .then(function (r) {
       if (r.status === 401) {
-        window.location.replace('/the-architecture/unlock/?next=' + next);
+        window.location.replace(unlock + '?next=' + next);
         return null;
       }
       if (r.status === 404) {
@@ -42,7 +44,7 @@
       document.getElementById('arch-read-body').hidden = false;
     })
     .catch(function () {
-      window.location.replace('/the-architecture/unlock/?next=' + next);
+      window.location.replace(unlock + '?next=' + next);
     });
 })();
 </script>

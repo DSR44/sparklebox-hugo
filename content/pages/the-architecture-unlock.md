@@ -5,7 +5,7 @@ author: "Elle Vida"
 layout: landing
 url: "/the-architecture/unlock/"
 description: "Verify your subscription to read The Layered Tree transmissions."
-robots: "noindex, nofollow"
+robotsNoIndex: true
 ---
 
 <div class="sb-path-page sb-arch-page sb-arch-unlock">

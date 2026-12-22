@@ -5,7 +5,7 @@ author: "Elle Vida"
 layout: architecture-read
 url: "/the-architecture/read/intro/"
 description: "Introduction · The Layered Tree · The Layered Tree by Sparklebox"
-robots: "noindex, nofollow"
+robotsNoIndex: true
 params:
   read_key: "intro"
 ---

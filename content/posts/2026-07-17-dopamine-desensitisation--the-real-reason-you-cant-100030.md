@@ -15,6 +15,9 @@ cover:
   image: "/pinterest-images/adapt-03-dopamine-desensitisation-the-real-reason-you-can-t-stop-scro.png"
   alt: "Dopamine desensitisation — the real reason you can't stop scrolling"
 draft: false
+_build:
+  render: never
+  list: never
 slug: "dopamine-desensitisation-the-real-reason-you-cant-stop-scrolling"
 lastmod: 2026-12-18
 faqs:

@@ -51,6 +51,10 @@ description: "The Architecture — a six-part subscriber transmission on how per
 </div>
 </section>
 
+<div class="sb-arch-subscribe-wrap">
+{{< subscribe-architecture >}}
+</div>
+
 <section class="sb-path-block">
 <h2 class="sb-path-heading">Enter The Layered Tree</h2>
 <div class="sb-path-prose">

@@ -15,6 +15,9 @@ cover:
   image: "/pinterest-images/adapt-04-your-nervous-system-is-not-broken-it-s-recalibrating.png"
   alt: "Your nervous system is not broken — it's recalibrating"
 draft: false
+_build:
+  render: never
+  list: never
 faqs:
   - q: "Why does my nervous system feel broken after putting my phone down?"
     a: "Your nervous system isn't broken; it's recalibrating after constant stimulation. The discomfort is often withdrawal from dopamine-driven checking loops, not evidence that something is permanently wrong."

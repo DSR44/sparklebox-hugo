@@ -110,7 +110,7 @@ description: "The Reset — your brain adapted to a frequency that was never you
         msg.textContent = 'You are in. Opening the first transmission...';
         msg.className = 'sb-subscribe__message sb-subscribe__message--ok';
         msg.hidden = false; form.reset();
-        setTimeout(function () { window.location.href = '/the-reset/read/01-tolerance-to-reality/'; }, 900);
+        setTimeout(function () { window.location.href = '/adaptation-protocol/'; }, 900);
       } else {
         msg.textContent = data.error || 'Something went wrong. Try again.';
         msg.className = 'sb-subscribe__message sb-subscribe__message--err';
@@ -126,7 +126,7 @@ description: "The Reset — your brain adapted to a frequency that was never you
 })();
 </script>
 
-<a href="/the-reset/read/01-tolerance-to-reality/" class="sb-path-btn sb-path-btn--primary">Enter The Reset →</a>
+<a href="/adaptation-protocol/" class="sb-path-btn sb-path-btn--primary">Enter The Reset →</a>
 </section>
 
 <section class="sb-path-block sb-path-block--tools">

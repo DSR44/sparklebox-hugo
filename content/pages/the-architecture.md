@@ -61,7 +61,7 @@ description: "The Architecture — a six-part subscriber transmission on how per
 <p>The reading opens here. Subscribers go straight in; everyone else is asked for an email once.</p>
 </div>
 <div class="sb-path-tools">
-<a href="/the-architecture/read/intro/" class="sb-path-btn">Open the introduction →</a>
+<a href="/the-architecture/" class="sb-path-btn">Open the introduction →</a>
 </div>
 </section>
 

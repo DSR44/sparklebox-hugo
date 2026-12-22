@@ -6,6 +6,9 @@ layout: landing
 url: "/the-architecture/unlock/"
 description: "Verify your subscription to read The Layered Tree transmissions."
 robotsNoIndex: true
+_build:
+  list: never
+  render: always
 ---
 
 <div class="sb-path-page sb-arch-page sb-arch-unlock">

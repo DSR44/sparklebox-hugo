@@ -6,6 +6,9 @@ layout: landing
 url: "/the-reset/unlock/"
 description: "Verify your subscription to read The Reset transmissions."
 robotsNoIndex: true
+_build:
+  list: never
+  render: always
 ---
 
 <div class="sb-path-page sb-arch-page sb-arch-unlock">

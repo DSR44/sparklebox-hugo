@@ -454,7 +454,7 @@
       const subRes = await fetch('/api/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: email, source: 'seen' }),
+        body: JSON.stringify({ email: email, source: 'seen' , page: location.origin + location.pathname }),
       });
       const subData = await subRes.json();
       if (!subRes.ok) throw new Error(subData.error || 'Subscribe failed');
@@ -490,7 +490,7 @@
       const res = await fetch('/api/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: email, source: 'seen', waitlist: true }),
+        body: JSON.stringify({ email: email, source: 'seen', waitlist: true , page: location.origin + location.pathname }),
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || 'Failed');

@@ -291,9 +291,36 @@ export default async function handler(req) {
     }
 
     if (source === 'seen') {
+      // Manal, 2026-12-22: a Seen signup got the result email and then heard nothing. It now
+      // runs the regular path too — welcome + sb.signup, so Day 3 + Day 7 apply. Membership is
+      // read BEFORE the segment add, or firstSignup is always false and the welcome never sends.
+      const membership = await sanctuaryMembership(RESEND_API_KEY, email);
+      const firstSignup = !membership.member;
+      const retryRecentSignup = membership.member && recentlyJoined(membership.joinedAt);
+
       await addContactToSegment(RESEND_API_KEY, email, SANCTUARY_SEGMENT_ID);
       await rememberAttribution(RESEND_API_KEY, email, page, attribution);
       await addConfirmedSignup(RESEND_API_KEY, email, page);
+
+      if (firstSignup || retryRecentSignup) {
+        const welcomeRes = await sendSanctuaryWelcome(RESEND_API_KEY, email);
+        const welcomeData = await welcomeRes.json();
+        if (!welcomeData.id) {
+          return new Response(
+            JSON.stringify({ error: welcomeData.message || welcomeData.error || 'Could not send the welcome email' }),
+            { status: 502, headers: CORS }
+          );
+        }
+        const eventRes = await sendSignupEvent(RESEND_API_KEY, email);
+        const eventData = await eventRes.json();
+        if (eventData.object !== 'event' || eventData.event !== 'sb.signup') {
+          return new Response(
+            JSON.stringify({ error: eventData.message || eventData.error || 'Could not record the signup event' }),
+            { status: 502, headers: CORS }
+          );
+        }
+      }
+
       return new Response(
         JSON.stringify({ status: 'subscribed', email, series: 'seen' }),
         { status: 200, headers: CORS }

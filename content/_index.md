@@ -66,16 +66,16 @@ title: "Welcome to the Sparklebox Sanctuary"
 <div class="sb-affirmation__scanlines" aria-hidden="true"></div>
 <div class="affirmation-header">
 <span class="sb-affirmation__eyebrow">Daily Nervous System Check-In</span>
-<h2>The Shortest Day, The Longest Exhale</h2>
-<span class="date">December 21, 2026</span>
+<h2>The Weight You Didn&#x27;t Put Down</h2>
+<span class="date">December 22, 2026</span>
 </div>
 <div class="sb-checkin__body">
-<p class="sb-checkin__hook">Your shoulders crept up toward your ears the second the alarm went off, and they haven&#x27;t come down since. It&#x27;s the darkest morning of the year and your body is already braced for a fight it hasn&#x27;t been invited to.</p>
+<p class="sb-checkin__hook">There&#x27;s a knot of tension sitting between your shoulder blades right now—your body&#x27;s been holding something since you got out of bed, and it never got the memo that you&#x27;re safe.</p>
 <p class="sb-checkin__label">What your nervous system is doing</p>
-<p class="sb-checkin__science">Monday mornings trigger what researchers call the cortisol awakening response — your stress hormone spikes 50-75% higher than other days, before anything has even happened. Add a pre-dawn wake-up and your nervous system reads the darkness itself as a threat signal. That&#x27;s not weakness; that&#x27;s ancient wiring doing its job badly in a modern context.</p>
+<p class="sb-checkin__science">Your shoulders don&#x27;t wait for your permission to brace. When your nervous system senses unfinished tasks, it recruits your trapezius muscles into a low-grade clench and keeps them there. This is called muscle guarding—and here&#x27;s the catch: the clench feeds back into your brain as evidence of threat, keeping your nervous system regulation loop stuck in &quot;on.&quot;</p>
 <p class="sb-checkin__label">The reset · 60 seconds</p>
-<div class="sb-checkin__reset">Stay exactly where you&#x27;re sitting. Soften your gaze and let it rest on one neutral spot — the floor works. Press both feet into the ground like you&#x27;re trying to push it away, hold for three counts, then release completely. Do that three times. On the third release, exhale through your mouth for a count of six — twice as long as your inhale. The pressure-into-the-floor gives your proprioceptors something concrete to report, and the extended exhale is the fastest manual override you have for nervous system regulation.</div>
-<p class="sb-checkin__close">Your vagus nerve carries more signals from your body up to your brain than the other way around — change the body&#x27;s input and the brain recalibrates within about 90 seconds. The light&#x27;s coming back from here, physiologically and otherwise.</p>
+<div class="sb-checkin__reset">Soften your gaze and let it rest on something mid-distance. Inhale through your nose, and as you do, deliberately lift your shoulders up toward your ears—yes, tighter. Hold for a 4-count. Then exhale slowly through your mouth for a 6-count and let your shoulders drop like you cut the strings. Feel that drop? Do it three times total. On the last exhale, let your arms hang heavy for five full seconds before you move on.</div>
+<p class="sb-checkin__close">Skeletal muscle release signals your vagus nerve that the threat has passed—which is why your exhale just got deeper without you trying.</p>
 </div>
 </div>
 

@@ -47,13 +47,9 @@ description: "The Architecture — a six-part subscriber transmission on how per
 <section class="sb-path-block">
 <h2 class="sb-path-heading">How It Works</h2>
 <div class="sb-path-prose">
-<p>Subscribe below. You get immediate access to the <strong>introduction</strong> on this site, then one new layer every five days by email — each with a link to read here. Use the email you subscribed with to open each layer.</p>
+<p>All seven readings are on this site. Open the <strong>introduction</strong> to begin, then each layer in turn. Use the email you subscribed with to open them.</p>
 </div>
 </section>
-
-<div class="sb-arch-subscribe-wrap">
-{{< subscribe-architecture >}}
-</div>
 
 <section class="sb-path-block sb-path-block--tools">
 <h2 class="sb-path-heading">After The Tree</h2>

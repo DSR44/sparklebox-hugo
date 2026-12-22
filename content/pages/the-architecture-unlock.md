@@ -26,7 +26,7 @@ robots: "noindex, nofollow"
   <div class="sb-subscribe__neon-bar" aria-hidden="true"></div>
   <span class="sb-subscribe__eyebrow">Verify access</span>
   <h3 class="sb-subscribe__title">Enter your email</h3>
-  <p class="sb-subscribe__text">Same address you used to subscribe at <a href="/the-architecture/">The Layered Tree</a>.</p>
+  <p class="sb-subscribe__text">The same address you subscribed with.</p>
 
   <form id="unlock-form" class="sb-subscribe__form" method="POST" action="/api/verify-subscriber">
     <input type="hidden" id="unlock-next" name="next" value="">

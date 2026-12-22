@@ -302,15 +302,10 @@ export default async function handler(req) {
       await rememberAttribution(RESEND_API_KEY, email, page, attribution);
       await addConfirmedSignup(RESEND_API_KEY, email, page);
 
+      // Manal, 2026-12-22: NO welcome for Seen. They already receive their Perception Mirror result at
+      // the same moment, and two emails at once reads as spam. They still fire sb.signup (Day 3 + Day 7)
+      // and are added to confirmed above, so they receive the Sunday letter.
       if (firstSignup || retryRecentSignup) {
-        const welcomeRes = await sendSanctuaryWelcome(RESEND_API_KEY, email);
-        const welcomeData = await welcomeRes.json();
-        if (!welcomeData.id) {
-          return new Response(
-            JSON.stringify({ error: welcomeData.message || welcomeData.error || 'Could not send the welcome email' }),
-            { status: 502, headers: CORS }
-          );
-        }
         const eventRes = await sendSignupEvent(RESEND_API_KEY, email);
         const eventData = await eventRes.json();
         if (eventData.object !== 'event' || eventData.event !== 'sb.signup') {

@@ -291,9 +291,10 @@ export default async function handler(req) {
     }
 
     if (source === 'seen') {
-      // Manal, 2026-12-22: a Seen signup got the result email and then heard nothing. It now
-      // runs the regular path too — welcome + sb.signup, so Day 3 + Day 7 apply. Membership is
-      // read BEFORE the segment add, or firstSignup is always false and the welcome never sends.
+      // Manal, 2026-12-22: a Seen signup got its result email and then heard nothing. It now fires
+      // sb.signup so the Day 3 + Day 7 sequence applies, and lands in confirmed (Sunday letter).
+      // Membership is read BEFORE the segment add, so firstSignup is meaningful — read it after and
+      // the event never fires, silently.
       const membership = await sanctuaryMembership(RESEND_API_KEY, email);
       const firstSignup = !membership.member;
       const retryRecentSignup = membership.member && recentlyJoined(membership.joinedAt);

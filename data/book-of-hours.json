@@ -1,28 +1,30 @@
 {
-  "series": "The Book of Hours",
-  "cadence": "Wednesday 10:00, after Sunday Quiet Hour",
-  "affiliate_tag": "manalbenjabeu-20",
-  "published": [
-    {
-      "hour": 1,
-      "date": "2026-12-17",
-      "slug": "scripting-explained-how-to-write-your-life-in-the-present-tense",
-      "eyebrow": "THE WRITTEN WORD",
-      "topic": "Scripting, explained: how to write your life in the present tense",
-      "tool": "lined journal",
-      "asin": "B0GTDBXDZT",
-      "cover": "/book-of-hours/scripting-cover.jpg",
-      "pinterest": "/pinterest-images/book-of-hours-01-scripting.jpg",
-      "why": "First Hour, published off-schedule on a Thursday so the series could be read before the Wednesday cadence."
-    }
-  ],
-  "header_rule": "Every Book of Hours post must ship with params.pinterest set to the printed pin. OpenClaw posts that file and does not draw another. If the line is missing, OpenClaw generates a pin.",
-  "next": {
-    "hour": 2,
-    "topic": "The 369 method: what to actually write, and when",
-    "due": "2026-12-23",
-    "slug": "the-369-method-what-to-actually-write-and-when",
-    "cover": "/book-of-hours/369-method-cover.jpg",
-    "pinterest": "/pinterest-images/book-of-hours-02-369-method.jpg"
+ "series": "The Book of Hours",
+ "cadence": "Wednesday 10:00, after Sunday Quiet Hour",
+ "affiliate_tag": "manalbenjabeu-20",
+ "published": [
+  {
+   "hour": 1,
+   "date": "2026-12-17",
+   "slug": "scripting-explained-how-to-write-your-life-in-the-present-tense",
+   "eyebrow": "THE WRITTEN WORD",
+   "topic": "Scripting, explained: how to write your life in the present tense",
+   "tool": "lined journal",
+   "asin": "B0GTDBXDZT",
+   "cover": "/book-of-hours/scripting-cover.jpg",
+   "pinterest": "/pinterest-images/book-of-hours-01-scripting.jpg",
+   "why": "First Hour, published off-schedule on a Thursday so the series could be read before the Wednesday cadence."
+  },
+  {
+   "hour": 2,
+   "date": "2026-12-23",
+   "slug": "the-369-method-what-to-actually-write-and-when"
   }
+ ],
+ "header_rule": "Every Book of Hours post must ship with params.pinterest set to the printed pin. OpenClaw posts that file and does not draw another. If the line is missing, OpenClaw generates a pin.",
+ "next": {
+  "hour": 3,
+  "topic": "The 55\u00d75 method: is it worth five minutes a day?",
+  "block": "I \u2014 The Written"
+ }
 }

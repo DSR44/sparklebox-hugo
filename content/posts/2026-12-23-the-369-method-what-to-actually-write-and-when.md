@@ -59,7 +59,7 @@ And if you are starting from zero, the root practice is the morning page. One se
 - Neville Goddard, whose mid-century lectures on assumption and present-tense imagining underpin much of modern manifestation writing.
 - The Christian Liturgy of the Hours, the fixed-time prayer structure this method quietly echoes.
 
-The only tool you need is a notebook that stays open on your desk. I use a [Leuchtturm1917 dotted hardcover notebook](https://www.amazon.com/dp/B00GKGT9KC?tag=manalbenjabeu-20) for exactly this: one page per day, three rounds, thirty-three days.
+The only tool you need is a notebook that stays open on your desk. I use a [Leuchtturm1917 dotted hardcover notebook](https://www.amazon.com/dp/B0BK9YLM3C?tag=manalbenjabeu-20) for exactly this: one page per day, three rounds, thirty-three days.
 
 ## References
 

@@ -47,11 +47,11 @@ This practice organizes your attention; it does not replace action, and it will 
 
 **Where to go next**
 
-For the deeper reason written intentions work at all, read my essay on [why putting a desire into words changes what you notice](https://sparklebox.blog/written-intentions-attention).
+For the deeper reason written intentions work at all, read my essay on [why putting a desire into words changes what you notice](https://www.sparklebox.blog/posts/2026/12/scripting-explained-how-to-write-your-life-in-the-present-tense/).
 
-For the evening half of this cycle, the next Hour is [the 5-minute bedtime reflection that closes the day](https://sparklebox.blog/bedtime-reflection-hour).
+For the evening half of this cycle, the next Hour is [the hour you stop scrolling and write it down](https://www.sparklebox.blog/posts/2026/12/the-hour-you-stop-scrolling-and-write-it-down/).
 
-And if you are starting from zero, the root practice is [the morning page: one sentence before the phone](https://sparklebox.blog/morning-page-root).
+And if you are starting from zero, the root practice is the morning page. One sentence before the phone..
 
 **References and one tool**
 

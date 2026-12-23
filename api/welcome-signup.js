@@ -53,6 +53,7 @@ export function sanctuaryWelcomeHtml() {
       <p style="margin:0 0 18px 0;">That drop you felt in your chest is the whole subject of this place. Your body predicted the next moment before it arrived, and for one minute you gave it different information.</p>
       <p style="margin:0 0 18px 0;">I am Elle Vida. Nobody taught me this system and I did not take it from a book. I built it by watching my own perception for years — the jaw that clenched before a phone call, the face in the mirror that stopped registering, the answers that only arrived in the shower, when I had stopped gripping the question. I named the states I kept finding, and then I built small tests to check whether the map was true. It held. That map is Sparklebox: the states we move through all day, and body-first ways to find out which one you are in. Two rituals run here:</p>
       <p style="margin:0 0 18px 0;"><strong>The MuseBox</strong> — every morning, a mantra and two dream prompts. A sentence to carry, and pictures to meet in the evening.<br><strong>The Daily Reset</strong> — a one-minute nervous system check-in on the homepage. One observation, one small reset, done.</p>
+      <p style="margin:0 0 18px 0;">Your 30-Day Nervous System Reset arrives tomorrow, in time for bed. Tonight, the First Minute is enough.</p>
       <p style="margin:0 0 18px 0;">A letter arrives from me each Sunday with one practice in it. Nothing here will chase you.</p>
       <p style="margin:14px 0 0 0;font-style:italic;color:#2A2140;">Elle Vida</p>
     </td></tr>

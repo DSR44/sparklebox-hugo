@@ -81,7 +81,7 @@ Johnson relies heavily on health-tracking tech, from wearable fitness devices to
 - **Sleep Tracking**: Use apps like SleepCycle ($20/year) to monitor sleep patterns.  
 - **Heart Health**: Basic fitness bands can track heart rate and activity levels.  
 
-For deeper insights, Nucleus offers whole-genome tests tailored to your health needs. Learn more [here](https://mynucleus.com/blog/bryan-johnson-biohacker).  
+For deeper insights, Nucleus offers whole-genome tests tailored to your health needs. Learn more [here](https://mynucleus.com/).  
 
 ### Thriving in Longevity on Any Budget  
 

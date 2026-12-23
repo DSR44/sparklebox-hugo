@@ -40,7 +40,7 @@ faqs:
 The 75 Soft Challenge has gained traction on TikTok, with millions tuning into the hashtag #75SoftChallenge. Unlike its stricter counterpart, the [75 Hard Challenge](https://andyfrisella.com/pages/75hard-info), this approach appeals to those seeking a gentler, more sustainable path to wellness. If you’re starting out or prefer balance over rigidity, this guide will help you understand the basics, explore its benefits, and decide if it’s right for you.
 
 ### **What is the 75 Soft Challenge?**  
-The [75 Soft Challenge](https://www.healthline.com/health/fitness/75-soft-challenge) focuses on consistency, achievable goals, and creating habits that stick. It’s a balanced approach to wellness, blending fitness, nutrition, and mindfulness. Here’s how it works:  
+The [75 Soft Challenge](https://www.healthline.com/health/75-soft-challenge) focuses on consistency, achievable goals, and creating habits that stick. It’s a balanced approach to wellness, blending fitness, nutrition, and mindfulness. Here’s how it works:  
 
 - **Daily Exercise (45 minutes):** Choose activities you enjoy—whether it’s walking, yoga, or dancing. The emphasis is on movement, not intensity.  
 - **Balanced Diet:** Instead of strict meal plans, prioritize whole, nutrient-dense foods while allowing room for treats. Follow guidelines like those from the [CDC](https://www.cdc.gov/healthyweight/healthy_eating/index.html).  
@@ -64,7 +64,7 @@ The challenge has surged on [TikTok](https://newsroom.tiktok.com/en-us/wellness-
 - **Realistic Goals:** Creators share how it fits into everyday life, celebrating small wins like drinking more water.  
 - **Encouragement Over Perfection:** Missing a workout doesn’t reset progress.  
 
-As [Psychology Today notes](https://www.psychologytoday.com/us/blog/click-here-happiness/202203/set-realistic-goals-mental-health), achievable goals reduce burnout and improve mental well-being.
+As [Psychology Today notes](https://psychologytoday.com/us/blog/click-here-happiness/202104/how-set-and-achieve-your-life-goals), achievable goals reduce burnout and improve mental well-being.
 
 ### **What are the benefits of the 75 Soft Challenge?**  
 Research from [PubMed Central](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3505409/) shows habits take about 66 days to form—making 75 days an ideal timeframe. Other benefits include:  

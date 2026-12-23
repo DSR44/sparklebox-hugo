@@ -36,7 +36,7 @@
 {{- end }}
 
 {{- if .Params.cover.image -}}
-  {{- $coverSrc := .Params.cover.image -}}
+    {{- $coverSrc := or .Params.cover.og_image .Params.cover.image -}}
   {{- if not (hasPrefix $coverSrc "/") -}}
     {{- $coverSrc = printf "/%s" $coverSrc -}}
   {{- end -}}

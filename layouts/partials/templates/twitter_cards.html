@@ -1,6 +1,6 @@
 {{- if .Params.cover.image -}}
 <meta name="twitter:card" content="summary_large_image">
-{{- $coverSrc := .Params.cover.image -}}
+{{- $coverSrc := or .Params.cover.og_image .Params.cover.image -}}
 {{- if not (hasPrefix $coverSrc "/") -}}
   {{- $coverSrc = printf "/%s" $coverSrc -}}
 {{- end -}}

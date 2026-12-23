@@ -1,9 +1,13 @@
-<!-- Sparklebox Email Subscription -->
+<!-- Sparklebox Email Subscription — post pages carry the in-content gift box instead -->
+{{- $isPost := strings.HasPrefix .RelPermalink "/posts/" -}}
+{{- if not $isPost }}
 {{ partial "subscribe_form.html" . }}
+{{- end }}
 
 <!-- Sparklebox Slide-In Popup -->
 {{ partial "subscribe_popup.html" . }}
 
+{{- if not $isPost }}
 <!-- signup-in-post -->
 <script>
 (function () {
@@ -67,3 +71,4 @@
   });
 })();
 </script>
+{{- end }}

@@ -43,6 +43,8 @@ Your nervous system is not a mood. It's a [frequency setting](/posts/2026/04/cla
 
 So let's invite it. Five doorways. Each one under five minutes. Each one real.
 
+{{< gift-box >}}
+
 ## The first: the long exhale
 
 Not deep breathing — that's the mistake everyone makes. Deep inhales can actually rev the system up. What settles a dysregulated nervous system is the exhale. Make it longer than the inhale. In for four, out for eight. Or in for three, out for six. Do it six times.
@@ -110,8 +112,6 @@ It's the first sentence of the next one.
 © 2026 Sparklebox | Written by Elle Vida
 
 ---
-
-{{< gift-box >}}
 
 **✦ Want the systematic version?**
 

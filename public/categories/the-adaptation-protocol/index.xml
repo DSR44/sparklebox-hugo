@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>The Adaptation Protocol on Sparklebox</title>
+    <link>https://www.sparklebox.blog/categories/the-adaptation-protocol/</link>
+    <description>Recent content in The Adaptation Protocol on Sparklebox</description>
+    <generator>Hugo -- 0.151.0</generator>
+    <language>en-us</language>
+    <copyright>Elle Vida · Sparklebox — Perception is Creation</copyright>
+    <atom:link href="https://www.sparklebox.blog/categories/the-adaptation-protocol/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>

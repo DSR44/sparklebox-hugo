@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Blog Categories on Sparklebox</title>
+    <link>https://www.sparklebox.blog/categories/</link>
+    <description>Recent content in Blog Categories on Sparklebox</description>
+    <generator>Hugo -- 0.151.0</generator>
+    <language>en-us</language>
+    <copyright>Elle Vida · Sparklebox — Perception is Creation</copyright>
+    <lastBuildDate>Wed, 23 Dec 2026 00:17:49 +0000</lastBuildDate>
+    <atom:link href="https://www.sparklebox.blog/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sparklebox Realm</title>
+      <link>https://www.sparklebox.blog/categories/sparklebox-realm/</link>
+      <pubDate>Wed, 23 Dec 2026 00:17:49 +0000</pubDate>
+      <guid>https://www.sparklebox.blog/categories/sparklebox-realm/</guid>
+      <description>Core Sparklebox essays on perception, perceptive authorship, mental alchemy, and Elle Vida&amp;#39;s original frameworks — the heart of the blog.</description>
+    </item>
+    <item>
+      <title>The Book of Hours</title>
+      <link>https://www.sparklebox.blog/categories/the-book-of-hours/</link>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 -0500</pubDate>
+      <guid>https://www.sparklebox.blog/categories/the-book-of-hours/</guid>
+      <description>A weekly practice you can finish tonight: scripting in the present tense, the 369 method, a counted breath, the hour before sleep.</description>
+    </item>
+    <item>
+      <title>Tools of the Quiet Hour</title>
+      <link>https://www.sparklebox.blog/categories/tools-of-the-quiet-hour/</link>
+      <pubDate>Sun, 13 Dec 2026 20:54:23 +0000</pubDate>
+      <guid>https://www.sparklebox.blog/categories/tools-of-the-quiet-hour/</guid>
+      <description>The hour you put the phone down. One object at a time — a journal, a light, the page that keeps the thought.</description>
+    </item>
+    <item>
+      <title>The Frequency Upgrade</title>
+      <link>https://www.sparklebox.blog/categories/the-frequency-upgrade/</link>
+      <pubDate>Mon, 22 Jun 2026 12:00:33 +0000</pubDate>
+      <guid>https://www.sparklebox.blog/categories/the-frequency-upgrade/</guid>
+      <description>The Map — cognitive frequency bands from Baseline Beta to Alpha Prime. Elle Vida&amp;#39;s flagship perception architecture series on Sparklebox.</description>
+    </item>
+    <item>
+      <title>Mystical Wisdom Series</title>
+      <link>https://www.sparklebox.blog/categories/mystical-wisdom-series/</link>
+      <pubDate>Sun, 26 Oct 2025 17:40:57 +0000</pubDate>
+      <guid>https://www.sparklebox.blog/categories/mystical-wisdom-series/</guid>
+      <description>Ancient wisdom, sacred geometry, goddess archetypes, and alchemy — reinterpreted through Elle Vida&amp;#39;s perception architecture on Sparklebox.</description>
+    </item>
+    <item>
+      <title>Dream and Muse Tools</title>
+      <link>https://www.sparklebox.blog/categories/dream-and-muse-tools/</link>
+      <pubDate>Mon, 09 Jun 2025 20:19:06 +0000</pubDate>
+      <guid>https://www.sparklebox.blog/categories/dream-and-muse-tools/</guid>
+      <description>Musebox daily prompts and homepage affirmations — interactive Sparklebox tools by Elle Vida.</description>
+    </item>
+    <item>
+      <title>The Adaptation Protocol</title>
+      <link>https://www.sparklebox.blog/categories/the-adaptation-protocol/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://www.sparklebox.blog/categories/the-adaptation-protocol/</guid>
+      <description>The Reset — neurological adaptation, sensory gating, and dopamine baseline recalibration. Elle Vida&amp;#39;s sequel to The Frequency Upgrade on Sparklebox.</description>
+    </item>
+    <item>
+      <title>The Sparklebox Method</title>
+      <link>https://www.sparklebox.blog/categories/the-sparklebox-method/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://www.sparklebox.blog/categories/the-sparklebox-method/</guid>
+      <description>The Sparklebox Method of Mental Alchemy — Elle Vida&amp;#39;s living framework for perceptive authorship, assumption work, and conscious reality-building.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /*.json$
+Disallow: /search/
+Disallow: /tags/
+
+Sitemap: https://www.sparklebox.blog/sitemap.xml

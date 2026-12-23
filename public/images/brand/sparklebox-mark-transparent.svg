@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Sparklebox">
+  <title>Sparklebox mark</title>
+  <path d="M64 28 L100 96 H28 Z" fill="none" stroke="#22d3ee" stroke-width="2.25" stroke-linejoin="miter"/>
+  <path d="M64 42 L88 90 H40 Z" fill="none" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.25" stroke-linejoin="miter"/>
+</svg>

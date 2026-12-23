@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 120" role="img" aria-label="Sparklebox">
+  <title>Sparklebox wordmark</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&amp;display=swap');
+      .wm {
+        font-family: 'Cinzel Decorative', Cinzel, Georgia, serif;
+        font-size: 56px;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        fill: #e2e8f0;
+      }
+      .tri {
+        fill: #22d3ee;
+      }
+    </style>
+  </defs>
+  <rect width="640" height="120" fill="#070b14"/>
+  <!-- Sp -->
+  <text x="36" y="76" class="wm">Sp</text>
+  <!-- Triangle replaces the A -->
+  <g transform="translate(148, 28)">
+    <path class="tri" d="M22 8 L40 48 H4 Z" fill="none" stroke="#22d3ee" stroke-width="2.5" stroke-linejoin="miter"/>
+    <path d="M22 18 L32 42 H12 Z" fill="none" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="1.2"/>
+  </g>
+  <!-- rklebox -->
+  <text x="198" y="76" class="wm">rklebox</text>
+</svg>

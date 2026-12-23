@@ -1,6 +1,7 @@
 <!-- Sparklebox Email Subscription — post pages carry the in-content gift box instead -->
 {{- $isPost := strings.HasPrefix .RelPermalink "/posts/" -}}
-{{- if not $isPost }}
+{{- /* A landing page can set hideSignup: true and place its own box instead. */ -}}
+{{- if and (not $isPost) (not .Params.hideSignup) }}
 {{ partial "subscribe_form.html" . }}
 {{- end }}
 

@@ -123,6 +123,11 @@ copyright = "© Elle Vida · Sparklebox — Perception is Creation"
     name = "Contact"
     url = "/contact/"
     weight = 18
+  [[menu.main]]
+    name = "30-Day Reset"
+    url = "/30-day-nervous-system-reset/"
+    weight = 9
+
 
 # PaperMod Theme Settings
 [params]

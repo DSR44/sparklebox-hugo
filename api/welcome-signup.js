@@ -1,5 +1,5 @@
 // Regular Sparklebox signup welcome. Not used for The Layered Tree.
-export function sanctuaryWelcomeHtml() {
+export function sanctuaryWelcomeHtml(includeGuide = false) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -57,7 +57,9 @@ export function sanctuaryWelcomeHtml() {
       <p style="margin:14px 0 0 0;font-style:italic;color:#2A2140;">Elle Vida</p>
     </td></tr>
 
-    <!-- The guide they signed up for. The box promises it arrives by email — so it must be IN the email. -->
+    ${includeGuide ? `
+    <!-- The one-page guide. ONLY for the pages whose box promises it (Manal, 2026-12-23):
+         the regular welcome is unchanged for every other signup. -->
     <tr><td align="center" class="pad" style="padding:6px 48px 2px 48px;">
       <div style="font-family:Georgia,serif;font-size:11px;letter-spacing:3px;color:#8A7B4F;padding-bottom:12px;">YOUR ONE-PAGE GUIDE</div>
       <div style="font-family:Georgia,serif;font-size:15px;color:#2A2140;line-height:1.7;padding-bottom:14px;">
@@ -66,6 +68,7 @@ export function sanctuaryWelcomeHtml() {
       <a href="https://www.sparklebox.blog/downloads/somatic-resets-by-state.pdf" style="display:inline-block;background-color:#E9C785;color:#2A2140;font-family:Georgia,serif;font-size:15px;letter-spacing:1px;text-decoration:none;padding:13px 30px;border-radius:999px;">Open the guide &rarr;</a>
       <div style="font-family:Georgia,serif;font-size:12.5px;color:#8A7B4F;padding-top:10px;">Yours to keep. Print it or keep it open on your phone.</div>
     </td></tr>
+    ` : ''}
 
     <!-- One quiet door (single CTA) -->
     <tr><td align="center" class="pad" style="padding:30px 48px 6px 48px;">

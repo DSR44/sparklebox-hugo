@@ -79,7 +79,7 @@ function recentlyJoined(joinedAt) {
   return joinedAt > 0 && Date.now() - joinedAt < 2 * 60 * 60 * 1000;
 }
 
-async function sendSanctuaryWelcome(apiKey, email) {
+async function sendSanctuaryWelcome(apiKey, email, includeGuide = false) {
   return resendFetch(apiKey, '/emails', {
     method: 'POST',
     headers: { 'Idempotency-Key': `sb-welcome/${email}` },
@@ -88,7 +88,7 @@ async function sendSanctuaryWelcome(apiKey, email) {
       reply_to: 'Elle_Vida@sparklebox.blog',
       to: email,
       subject: 'Welcome to Sparklebox',
-      html: sanctuaryWelcomeHtml(),
+      html: sanctuaryWelcomeHtml(includeGuide),
     }),
   });
 }
@@ -365,8 +365,16 @@ export default async function handler(req) {
     const firstSignup = !membership.member;
     const retryRecentSignup = membership.member && recentlyJoined(membership.joinedAt);
 
+    // The one-page guide is ONLY for the pages whose box promises it (Manal, 2026-12-23).
+    // Every other signup gets the ordinary welcome, exactly as before.
+    const GUIDE_PAGES = [
+      'how-to-regulate-your-nervous-system-quickly',
+      'somatic-resets-quick-ways-to-settle-your-nervous-system',
+    ];
+    const wantsGuide = GUIDE_PAGES.some((p) => (page || '').includes(p));
+
     if (firstSignup || retryRecentSignup) {
-      const welcomeRes = await sendSanctuaryWelcome(RESEND_API_KEY, email);
+      const welcomeRes = await sendSanctuaryWelcome(RESEND_API_KEY, email, wantsGuide);
       const welcomeData = await welcomeRes.json();
       if (!welcomeData.id) {
         return new Response(
@@ -393,9 +401,9 @@ export default async function handler(req) {
           { status: 502, headers: CORS }
         );
       }
-    } else {
-      // Existing member signing up for the guide. They get no welcome (by design), so before this
-      // they received nothing at all for a guide they asked for. Deliver just the guide, once.
+    } else if (wantsGuide) {
+      // Existing member signing up FROM ONE OF THE GUIDE PAGES. They get no welcome (by design), so
+      // before this they received nothing for a guide they asked for. Deliver just the guide, once.
       await sendGuideEmail(RESEND_API_KEY, email);
     }
 

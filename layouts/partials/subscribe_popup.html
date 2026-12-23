@@ -3,13 +3,13 @@
   <div class="sb-popup__neon-bar" aria-hidden="true"></div>
   <button type="button" id="close-popup" class="sb-popup__close" aria-label="Close">&times;</button>
   <span class="sb-popup__eyebrow">Sparklebox</span>
-  <h3 class="sb-popup__title">Join the Sanctuary</h3>
-  <p class="sb-popup__text">Transmissions on perception & frequency. No noise.</p>
+  <h3 class="sb-popup__title">The 30-Day Nervous System Reset</h3>
+  <p class="sb-popup__text">Subscribe and the Reset is yours, free — one small practice a day for 30 days, under a minute each, doable lying down before sleep.</p>
   <form id="popup-subscribe-form" class="sb-popup__form">
-    <input type="email" id="popup-email" class="sb-popup__input" placeholder="your@email.com" required>
-    <button type="submit" class="sb-popup__btn">Subscribe</button>
+    <input type="email" id="popup-email" class="sb-popup__input" placeholder="Your email" required>
+    <button type="submit" class="sb-popup__btn">Send me the free Reset</button>
   </form>
-  <p class="sb-popup__fine">Unsubscribe anytime.</p>
+  <p class="sb-popup__fine">Free PDF, delivered by email. You’ll also get the Sunday letter. Unsubscribe any time, one click.</p>
 </div>
 
 <script>
@@ -49,7 +49,7 @@
             attribution: (function(){try{var s=new URLSearchParams(location.search).get("utm_source");if(s)return "utm:"+s.replace(/[^A-Za-z0-9._%+-]/g,"").slice(0,64);var r=document.referrer;if(r){var h=new URL(r).hostname.replace(/^www\./,"").toLowerCase();if(h&&h!==location.hostname.replace(/^www\./,""))return "ref:"+h.slice(0,80);}}catch(e){}return "direct";})() })
       });
       if (res.ok) {
-        btn.textContent = 'Welcome!';
+        btn.textContent = 'Check your inbox';
         setTimeout(() => popup.classList.remove('sb-popup--visible'), 2000);
       } else {
         btn.textContent = 'Try again';

@@ -2,16 +2,16 @@
 <div class="sb-subscribe" id="subscribe">
   <div class="sb-subscribe__neon-bar" aria-hidden="true"></div>
   <span class="sb-subscribe__eyebrow">Stay in the signal</span>
-  <h3 class="sb-subscribe__title">Join the Sanctuary</h3>
-  <p class="sb-subscribe__text">Transmissions from Elle Vida — perception, frequency, and the upgrade path. No noise.</p>
+  <h3 class="sb-subscribe__title">The 30-Day Nervous System Reset</h3>
+  <p class="sb-subscribe__text">Subscribe and the Reset is yours, free: one small practice a day for 30 days, each under a minute, every one doable lying down before sleep. Find your state, take its reset, tick the day.</p>
 
   <form id="subscribe-form" class="sb-subscribe__form">
-    <input type="email" id="email" name="email" class="sb-subscribe__input" placeholder="your@email.com" required>
-    <button type="submit" id="subscribe-btn" class="sb-subscribe__btn">Subscribe</button>
+    <input type="email" id="email" name="email" class="sb-subscribe__input" placeholder="Your email" required>
+    <button type="submit" id="subscribe-btn" class="sb-subscribe__btn">Send me the free Reset</button>
   </form>
 
   <p id="subscribe-message" class="sb-subscribe__message" hidden></p>
-  <p class="sb-subscribe__fine">By subscribing, you agree to receive email updates. Unsubscribe anytime.</p>
+  <p class="sb-subscribe__fine">Free PDF, delivered by email. You’ll also get the Sunday letter. Unsubscribe any time, one click.</p>
 </div>
 
 <script>
@@ -31,7 +31,7 @@ document.getElementById('subscribe-form').addEventListener('submit', async funct
     });
     const data = await response.json();
     if (data.status === 'subscribed' || data.id) {
-      msg.textContent = 'Welcome to the sanctuary. Check your inbox.';
+      msg.textContent = 'The Reset is on its way. Check your inbox.';
       msg.className = 'sb-subscribe__message sb-subscribe__message--ok';
       msg.hidden = false;
       this.reset();
@@ -46,6 +46,6 @@ document.getElementById('subscribe-form').addEventListener('submit', async funct
     msg.hidden = false;
   }
   btn.disabled = false;
-  btn.textContent = 'Subscribe';
+  btn.textContent = 'Send me the free Reset';
 });
 </script>

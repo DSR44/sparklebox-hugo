@@ -66,16 +66,16 @@ title: "Welcome to the Sparklebox Sanctuary"
 <div class="sb-affirmation__scanlines" aria-hidden="true"></div>
 <div class="affirmation-header">
 <span class="sb-affirmation__eyebrow">Daily Nervous System Check-In</span>
-<h2>The Weight You Didn&#x27;t Put Down</h2>
-<span class="date">December 22, 2026</span>
+<h2>The Long Way Out</h2>
+<span class="date">December 23, 2026</span>
 </div>
 <div class="sb-checkin__body">
-<p class="sb-checkin__hook">There&#x27;s a knot of tension sitting between your shoulder blades right now—your body&#x27;s been holding something since you got out of bed, and it never got the memo that you&#x27;re safe.</p>
+<p class="sb-checkin__hook">Your exhale is shorter than your inhale right now—you can feel it in the way your chest never quite empties before the next breath comes in. Wednesday, two days out from the holidays, and your body is bracing through the finish line.</p>
 <p class="sb-checkin__label">What your nervous system is doing</p>
-<p class="sb-checkin__science">Your shoulders don&#x27;t wait for your permission to brace. When your nervous system senses unfinished tasks, it recruits your trapezius muscles into a low-grade clench and keeps them there. This is called muscle guarding—and here&#x27;s the catch: the clench feeds back into your brain as evidence of threat, keeping your nervous system regulation loop stuck in &quot;on.&quot;</p>
+<p class="sb-checkin__science">Here&#x27;s the trick your nervous system plays when it&#x27;s bracing: it shortens the exhale because a long exhale signals &quot;safe&quot; and your body isn&#x27;t convinced yet. The vagus nerve reads exhale length like a thermostat. Stretch it, and your heart rate literally slows before you&#x27;ve changed a single thought.</p>
 <p class="sb-checkin__label">The reset · 60 seconds</p>
-<div class="sb-checkin__reset">Soften your gaze and let it rest on something mid-distance. Inhale through your nose, and as you do, deliberately lift your shoulders up toward your ears—yes, tighter. Hold for a 4-count. Then exhale slowly through your mouth for a 6-count and let your shoulders drop like you cut the strings. Feel that drop? Do it three times total. On the last exhale, let your arms hang heavy for five full seconds before you move on.</div>
-<p class="sb-checkin__close">Skeletal muscle release signals your vagus nerve that the threat has passed—which is why your exhale just got deeper without you trying.</p>
+<div class="sb-checkin__reset">Soften your gaze down toward the floor. Inhale through your nose for a count of 4. Then exhale slow through pursed lips—like cooling soup—for a count of 8. If 8 feels impossible, aim for 6, just make it longer than the inhale. Do four rounds, roughly 45 seconds. On the last exhale, let your shoulders drop mid-breath instead of after it.</div>
+<p class="sb-checkin__close">Your heart rate begins dropping within the first ten seconds of an extended exhale—that&#x27;s not belief, that&#x27;s baroreflex physiology doing its job.</p>
 </div>
 </div>
 

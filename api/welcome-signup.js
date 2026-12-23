@@ -57,6 +57,16 @@ export function sanctuaryWelcomeHtml() {
       <p style="margin:14px 0 0 0;font-style:italic;color:#2A2140;">Elle Vida</p>
     </td></tr>
 
+    <!-- The guide they signed up for. The box promises it arrives by email — so it must be IN the email. -->
+    <tr><td align="center" class="pad" style="padding:6px 48px 2px 48px;">
+      <div style="font-family:Georgia,serif;font-size:11px;letter-spacing:3px;color:#8A7B4F;padding-bottom:12px;">YOUR ONE-PAGE GUIDE</div>
+      <div style="font-family:Georgia,serif;font-size:15px;color:#2A2140;line-height:1.7;padding-bottom:14px;">
+        <strong>Somatic Resets by State</strong> &mdash; eleven practices on one page, sorted by how your body feels right now: anxious, overwhelmed, numb, wired, grieving. Find your state, do its reset. Each one takes under a minute to start.
+      </div>
+      <a href="https://www.sparklebox.blog/downloads/somatic-resets-by-state.pdf" style="display:inline-block;background-color:#E9C785;color:#2A2140;font-family:Georgia,serif;font-size:15px;letter-spacing:1px;text-decoration:none;padding:13px 30px;border-radius:999px;">Open the guide &rarr;</a>
+      <div style="font-family:Georgia,serif;font-size:12.5px;color:#8A7B4F;padding-top:10px;">Yours to keep. Print it or keep it open on your phone.</div>
+    </td></tr>
+
     <!-- One quiet door (single CTA) -->
     <tr><td align="center" class="pad" style="padding:30px 48px 6px 48px;">
       <div style="font-family:Georgia,serif;font-size:11px;letter-spacing:3px;color:#8A7B4F;padding-bottom:12px;">IF YOU WANT IT</div>

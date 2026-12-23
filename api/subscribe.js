@@ -93,7 +93,43 @@ async function sendSanctuaryWelcome(apiKey, email) {
   });
 }
 
-async function sendSignupEvent(apiKey, email) {
+async function sendGuideEmail(apiKey, email) {
+    // The gift box promises the guide by email. A NEW subscriber gets it inside the welcome, but an
+    // EXISTING member never sees a welcome again (firstSignup is false) — so they signed up for a
+    // guide and received nothing. This delivers just the guide, once, keyed per address.
+    return resendFetch(apiKey, '/emails', {
+      method: 'POST',
+      headers: { 'Idempotency-Key': `sb-guide/${email}` },
+      body: JSON.stringify({
+        from: 'Elle Vida <Elle_Vida@sparklebox.blog>',
+        reply_to: 'Elle_Vida@sparklebox.blog',
+        to: email,
+        subject: 'Your one-page guide — Somatic Resets by State',
+        html: `<div style="font-family:Georgia,serif;max-width:600px;margin:0 auto;background:#FBF7EC;color:#33302E;">
+  <div style="background:#07162C;padding:22px 30px;text-align:center;">
+    <div style="font-size:20px;letter-spacing:5px;color:#F8F1DC;">SPARKLEBOX</div>
+    <div style="font-style:italic;font-size:13px;color:#A8CEE0;padding-top:6px;">Somatic Resets by State</div>
+  </div>
+  <div style="padding:28px 34px;font-size:16px;line-height:1.75;">
+    <p style="margin:0 0 16px 0;">Here is the guide you asked for &mdash; eleven practices on one page, sorted by how your body feels right now.</p>
+    <p style="margin:0 0 16px 0;">Find your state, take that reset. Each one starts in under a minute, and none of them need a mat, a class or a good mood.</p>
+    <p style="margin:0 0 22px 0;">You are already on the list, so nothing else is required from you. The Sunday letter keeps coming.</p>
+    <p style="margin:0 0 4px 0;text-align:center;">
+      <a href="https://www.sparklebox.blog/downloads/somatic-resets-by-state.pdf" style="display:inline-block;background:#07162C;color:#F8F1DC;font-size:15px;letter-spacing:1px;text-decoration:none;padding:13px 30px;border-radius:999px;border:1px solid #E9C785;">Open the guide &rarr;</a>
+    </p>
+    <p style="margin:18px 0 0 0;font-style:italic;color:#2A2140;">Elle Vida</p>
+  </div>
+  <div style="padding:0 34px 26px 34px;font-size:12px;line-height:1.7;color:#8A7B4F;text-align:center;">
+    Perception is creation. Light waits for an open eye.<br>
+    <a href="https://www.sparklebox.blog" style="color:#8A7B4F;">sparklebox.blog</a> &middot;
+    <a href="mailto:Elle_Vida@sparklebox.blog?subject=Unsubscribe" style="color:#8A7B4F;">Unsubscribe</a>
+  </div>
+</div>`,
+      }),
+    });
+  }
+
+  async function sendSignupEvent(apiKey, email) {
   return resendFetch(apiKey, '/events/send', {
     method: 'POST',
     headers: { 'Idempotency-Key': `sb.signup/${email}` },
@@ -357,6 +393,10 @@ export default async function handler(req) {
           { status: 502, headers: CORS }
         );
       }
+    } else {
+      // Existing member signing up for the guide. They get no welcome (by design), so before this
+      // they received nothing at all for a guide they asked for. Deliver just the guide, once.
+      await sendGuideEmail(RESEND_API_KEY, email);
     }
 
     await rememberAttribution(RESEND_API_KEY, email, page, attribution);

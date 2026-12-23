@@ -20,6 +20,7 @@ keywords:
   - "whimsical affirmations"
 cover:
   image: "/generic-post-images/foggy-forest-1.jpg"
+  og_image: "/og/20-whimsical-affirmations-to-enchant-your-inner-world-og.jpg"
   alt: "🎠 20 Whimsical Affirmations to Enchant Your Inner World"
   caption: "Elle Vida | Sparklebox"
 faqs:

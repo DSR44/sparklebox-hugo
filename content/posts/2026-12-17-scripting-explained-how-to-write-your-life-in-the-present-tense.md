@@ -7,6 +7,7 @@ categories:
 description: "Learn how scripting in the present tense transforms your mindset with one page, ten minutes before sleep—craft a life you can step into today."
 cover:
   image: "/book-of-hours/scripting-cover.jpg"
+  og_image: "/og/scripting-explained-how-to-write-your-life-in-the-present-tense-og.jpg"
   alt: "An open illuminated book on a stone altar in a violet night garden"
 draft: false
 params:

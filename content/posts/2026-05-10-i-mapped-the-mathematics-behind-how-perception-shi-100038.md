@@ -13,6 +13,7 @@ description: "I mapped the mathematics behind how perception shifts — here is 
 keywords: ["perception mathematics", "constellation compiler", "frequency upgrade", "perception architecture", "consciousness"]
 cover:
   image: "/pinterest-images/8224400380_frequency-shift-quantum-geometry.png"
+  og_image: "/og/mapping-the-math-behind-perception-shifts-first-findings-og.jpg"
   alt: "I mapped the mathematics behind how perception shifts — here is the first thing I found"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

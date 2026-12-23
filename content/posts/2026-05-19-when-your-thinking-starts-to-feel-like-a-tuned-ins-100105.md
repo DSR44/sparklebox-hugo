@@ -12,6 +12,7 @@ tags:
 description: "When your thinking starts to feel like a tuned instrument — that is not a metaphor and it is not random. Part of The Frequency Upgrade — Elle Vida on…"
 cover:
   image: "/pinterest-images/8224400879_sacred-geometry-perception-shift.png"
+  og_image: "/og/when-your-thinking-feels-like-a-tuned-instrument-og.jpg"
   alt: "When your thinking starts to feel like a tuned instrument — that is not a metaphor and it is not random"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

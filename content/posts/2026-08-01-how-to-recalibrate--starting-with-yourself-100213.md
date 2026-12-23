@@ -13,6 +13,7 @@ tags:
 description: "Discover evidence-based strategies to recalibrate your mindset and habits, starting with yourself, for lasting personal growth and transformation."
 cover:
   image: "/pinterest-images/adapt-06-how-to-recalibrate-starting-with-yourself.png"
+  og_image: "/og/how-to-recalibrate-starting-with-yourself-og.jpg"
   alt: "How to recalibrate — starting with yourself"
 draft: false
 _build:

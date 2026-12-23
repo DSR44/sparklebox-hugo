@@ -12,6 +12,7 @@ tags:
 description: "Discover how to transform fleeting frequency upgrades into lasting recalibration with a proven system that reshapes perception permanently."
 cover:
   image: "/pinterest-images/8224400168_frequency-elevation-frequency-design.png"
+  og_image: "/og/system-turns-frequency-upgrade-into-permanent-recalibration-og.jpg"
   alt: "I built a system that turns the frequency upgrade from a feeling into a permanent recalibration"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

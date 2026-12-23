@@ -12,6 +12,7 @@ tags:
 description: "Something is shifting in how high performers process reality — and it is not meditation. Part of The Frequency Upgrade — Elle Vida on cognitive frequency…"
 cover:
   image: "/pinterest-images/8224399855_torus-field-consciousness-map.png"
+  og_image: "/og/high-performers-shift-reality-processing-beyond-meditation-og.jpg"
   alt: "Something is shifting in how high performers process reality — and it is not meditation"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

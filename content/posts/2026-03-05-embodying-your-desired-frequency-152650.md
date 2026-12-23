@@ -11,6 +11,7 @@ tags:
 description: "Embodying your desired frequency. Part of The Frequency Upgrade — Elle Vida on cognitive frequency bands and the $19 Frequency Field Test workbook."
 cover:
   image: "/generic-post-images/leonardo-15.jpg"
+  og_image: "/og/embodying-your-desired-frequency-og.jpg"
   alt: "Embodying your desired frequency"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

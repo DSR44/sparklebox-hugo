@@ -12,6 +12,7 @@ tags:
 description: "How to tell which cognitive frequency you are operating at right now — without any technology. Part of The Frequency Upgrade — Elle Vida on cognitive…"
 cover:
   image: "/pinterest-images/8224401250_vesica-piscis-cognitive-clarity.png"
+  og_image: "/og/how-to-identify-your-current-cognitive-frequency-without-tech-og.jpg"
   alt: "How to tell which cognitive frequency you are operating at right now — without any technology"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

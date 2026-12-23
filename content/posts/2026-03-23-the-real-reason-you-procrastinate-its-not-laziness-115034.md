@@ -11,6 +11,7 @@ tags:
 description: "Discover the evidence-backed reasons behind procrastination and learn practical strategies to overcome it—it’s not about laziness."
 cover:
   image: "/generic-post-images/mystical-mystical_alchemist_standing_in_a_warm_g_2_04cc1f02_1013.jpg"
+  og_image: "/og/the-real-reason-you-procrastinate-it-s-not-laziness-og.jpg"
   alt: "The real reason you procrastinate (it's not laziness)"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

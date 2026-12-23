@@ -20,6 +20,7 @@ keywords:
   - "wellness"
 cover:
   image: "/generic-post-images/leonardo-15.jpg"
+  og_image: "/og/beginner-s-guide-to-the-75-soft-challenge-og.jpg"
   alt: "Beginner’s Guide to the 75 Soft Challenge"
   caption: "Elle Vida | Sparklebox"
 lastmod: 2026-12-18

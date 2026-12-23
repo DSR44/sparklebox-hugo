@@ -12,6 +12,7 @@ tags:
 description: "There is a structure behind every frequency shift — and it is the opposite of what the self-help industry sells. Part of The Frequency Upgrade — Elle Vida…"
 cover:
   image: "/pinterest-images/8224422564_sacred-geometry-geometric-blueprint.png"
+  og_image: "/og/frequency-shifts-defy-self-help-industry-claims-og.jpg"
   alt: "There is a structure behind every frequency shift — and it is the opposite of what the self-help industry sells"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

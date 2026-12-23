@@ -12,6 +12,7 @@ tags:
 description: "The difference between a stimulated mind and an elevated one is not effort — it is frequency. Part of The Frequency Upgrade — Elle Vida on cognitive…"
 cover:
   image: "/pinterest-images/8224400017_cognitive-upgrade-frequency-design.png"
+  og_image: "/og/stimulated-vs-elevated-mind-it-s-about-frequency-not-effort-og.jpg"
   alt: "The difference between a stimulated mind and an elevated one is not effort — it is frequency"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

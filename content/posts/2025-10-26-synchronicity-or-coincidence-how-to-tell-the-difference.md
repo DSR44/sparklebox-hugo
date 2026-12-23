@@ -12,6 +12,7 @@ tags:
 description: "Synchronicity or Coincidence: How to Tell the Difference — mental alchemy and perception architecture by Elle Vida. Perception precedes reality."
 cover:
   image: "/generic-post-images/goddess-5.jpg"
+  og_image: "/og/synchronicity-or-coincidence-how-to-tell-the-difference-og.jpg"
   alt: "Synchronicity or Coincidence: How to Tell the Difference"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

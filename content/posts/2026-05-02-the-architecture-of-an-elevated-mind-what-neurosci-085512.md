@@ -12,6 +12,7 @@ tags:
 description: "The architecture of an elevated mind: what neuroscience calls it vs what you actually feel when it happens. Part of The Frequency Upgrade — Elle Vida on…"
 cover:
   image: "/pinterest-images/8224400292_platonic-solids-cognitive-clarity.png"
+  og_image: "/og/neuroscience-vs-feelings-the-architecture-of-an-elevated-mind-og.jpg"
   alt: "The architecture of an elevated mind: what neuroscience calls it vs what you actually feel when it happens"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

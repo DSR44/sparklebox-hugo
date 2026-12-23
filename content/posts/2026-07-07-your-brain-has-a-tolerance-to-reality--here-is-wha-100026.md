@@ -13,6 +13,7 @@ tags:
 description: "There is a tightness in your chest that arrives when the room gets too quiet. Not anxiety exactly. Something more mechanical. Your hand reaches for..."
 cover:
   image: "/pinterest-images/adapt-01-your-brain-has-a-tolerance-to-reality-here-is-what-that-mean.png"
+  og_image: "/og/your-brain-has-a-tolerance-to-reality-here-is-what-that-means-og.jpg"
   alt: "Your brain has a tolerance to reality — here is what that means"
 draft: false
 _build:

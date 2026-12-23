@@ -13,6 +13,7 @@ description: "Your brain is operating at Baseline Beta frequency — and you pro
 keywords: ["beta frequency", "brain frequency bands", "frequency upgrade", "cognitive upgrade", "theta state"]
 cover:
   image: "/pinterest-images/8224424196_vesica-piscis-geometric-blueprint.png"
+  og_image: "/og/your-brain-stays-at-baseline-beta-frequency-without-upgrade-og.jpg"
   alt: "Your brain is operating at Baseline Beta frequency — and you probably never chose the upgrade"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

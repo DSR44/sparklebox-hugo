@@ -11,6 +11,7 @@ tags:
 description: "Unlock Neville's core teaching that your imagination is God, and learn evidence-based techniques to manifest your deepest desires effortlessly."
 cover:
   image: "/generic-post-images/cosmic-1.jpg"
+  og_image: "/og/your-imagination-is-god-neville-s-core-teaching-og.jpg"
   alt: "Your imagination is God: Neville's core teaching"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

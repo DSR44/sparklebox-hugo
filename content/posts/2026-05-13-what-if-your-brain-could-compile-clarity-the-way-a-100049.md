@@ -12,6 +12,7 @@ tags:
 description: "What if your brain could compile clarity the way a program compiles code. Part of The Frequency Upgrade — Elle Vida on cognitive frequency bands and the…"
 cover:
   image: "/pinterest-images/8224401322_fractal-mind-neural-architecture.png"
+  og_image: "/og/can-your-brain-compile-clarity-like-code-og.jpg"
   alt: "What if your brain could compile clarity the way a program compiles code"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

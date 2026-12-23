@@ -11,6 +11,7 @@ tags:
 description: "The Frequency of Forgetting: What 528 Hz Actually Heals. Part of The Frequency Upgrade — Elle Vida on cognitive frequency bands and the $19 Frequency…"
 cover:
   image: "/pinterest-images/8224707070_cosmic-energy-meditation.png"
+  og_image: "/og/the-frequency-of-forgetting-what-528-hz-actually-heals-og.jpg"
   alt: "The Frequency of Forgetting: What 528 Hz Actually Heals"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

@@ -12,6 +12,7 @@ tags:
 description: "Most people will never leave Baseline Beta. Most people will never know they were in it. These two statements are both true. The first sounds..."
 cover:
   image: "/pinterest-images/8224401125_sri-yantra-calibration-art.png"
+  og_image: "/og/most-people-stay-at-baseline-beta-they-never-discover-more-og.jpg"
   alt: "Most people will stay at Baseline Beta — not because they cannot shift but because they never discover there is somewhere to shift to"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

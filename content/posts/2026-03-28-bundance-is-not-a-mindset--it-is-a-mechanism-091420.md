@@ -12,6 +12,7 @@ tags:
 description: "Abundance is not a mindset — it is a mechanism — mental alchemy and perception architecture by Elle Vida. Perception precedes reality."
 cover:
   image: "/generic-post-images/leonardo-37.jpg"
+  og_image: "/og/abundance-is-not-a-mindset-it-is-a-mechanism-og.jpg"
   alt: "Abundance is not a mindset — it is a mechanism"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

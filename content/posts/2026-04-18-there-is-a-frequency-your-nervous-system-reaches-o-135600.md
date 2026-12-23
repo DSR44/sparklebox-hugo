@@ -12,6 +12,7 @@ tags:
 description: "There is a frequency your nervous system reaches only when it stops optimising — most people have felt it once. Part of The Frequency Upgrade — Elle Vida…"
 cover:
   image: "/pinterest-images/8224399919_merkaba-frequency-design.png"
+  og_image: "/og/the-frequency-your-nervous-system-reaches-when-it-stops-optimising-og.jpg"
   alt: "There is a frequency your nervous system reaches only when it stops optimising — most people have felt it once"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

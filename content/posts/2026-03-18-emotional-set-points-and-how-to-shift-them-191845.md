@@ -11,6 +11,7 @@ tags:
 description: "Emotional set points and how to shift them. Perception is Creation — Elle Vida on perceptive authorship, not manifestation. Sparklebox philosophy essay."
 cover:
   image: "/generic-post-images/leonardo-40.jpg"
+  og_image: "/og/emotional-set-points-and-how-to-shift-them-og.jpg"
   alt: "Emotional set points and how to shift them"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

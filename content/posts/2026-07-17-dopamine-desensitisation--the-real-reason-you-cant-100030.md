@@ -13,6 +13,7 @@ tags:
 description: "You opened this instead of the thing you were supposed to do. Not a judgment. Just a fact. The tab was already there. Your thumb..."
 cover:
   image: "/pinterest-images/adapt-03-dopamine-desensitisation-the-real-reason-you-can-t-stop-scro.png"
+  og_image: "/og/dopamine-desensitisation-why-you-can-t-stop-scrolling-og.jpg"
   alt: "Dopamine desensitisation — the real reason you can't stop scrolling"
 draft: false
 _build:

@@ -11,6 +11,7 @@ tags:
 description: "The difference between fear and intuition: how to tell them apart — mental alchemy and perception architecture by Elle Vida. Perception precedes reality."
 cover:
   image: "/generic-post-images/goddess-5.jpg"
+  og_image: "/og/the-difference-between-fear-and-intuition-how-to-tell-them-apart-og.jpg"
   alt: "The difference between fear and intuition: how to tell them apart"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

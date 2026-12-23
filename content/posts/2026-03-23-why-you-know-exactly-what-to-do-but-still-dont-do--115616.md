@@ -11,6 +11,7 @@ tags:
 description: "Discover the evidence-based reasons behind why you know exactly what to do but still don’t take action—and learn how to overcome it effectively."
 cover:
   image: "/generic-post-images/leonardo-41.jpg"
+  og_image: "/og/why-you-know-exactly-what-to-do-but-still-don-t-do-it-og.jpg"
   alt: "Why you know exactly what to do but still don't do it"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

@@ -13,6 +13,7 @@ tags:
 description: "The phone is face-down. Matte black against the wood grain. You placed it there like a flag on conquered ground. And now your thumb keeps..."
 cover:
   image: "/pinterest-images/adapt-04-your-nervous-system-is-not-broken-it-s-recalibrating.png"
+  og_image: "/og/your-nervous-system-is-not-broken-it-s-recalibrating-og.jpg"
   alt: "Your nervous system is not broken — it's recalibrating"
 draft: false
 _build:

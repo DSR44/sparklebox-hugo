@@ -11,6 +11,7 @@ tags:
 description: "The dark feminine and reclaiming power. Perception is Creation — Elle Vida on perceptive authorship, not manifestation. Sparklebox philosophy essay."
 cover:
   image: "/generic-post-images/alchemy-4.png"
+  og_image: "/og/the-dark-feminine-and-reclaiming-power-og.jpg"
   alt: "The dark feminine and reclaiming power"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

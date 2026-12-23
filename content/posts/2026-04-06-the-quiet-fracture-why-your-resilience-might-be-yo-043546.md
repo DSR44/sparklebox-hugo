@@ -11,6 +11,7 @@ tags:
 description: "The Quiet Fracture: Why Your Resilience Might Be Your Final Warning — mental alchemy and perception architecture by Elle Vida. Perception precedes reality."
 cover:
   image: "/pinterest-images/8224694061_light-within-mindset.png"
+  og_image: "/og/the-quiet-fracture-why-resilience-could-signal-warning-og.jpg"
   alt: "The Quiet Fracture: Why Your Resilience Might Be Your Final Warning"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

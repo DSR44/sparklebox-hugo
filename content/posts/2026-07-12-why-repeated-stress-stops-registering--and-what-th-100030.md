@@ -13,6 +13,7 @@ tags:
 description: "Why repeated stress stops registering — and what that costs your baseline. Sensory gating, neurological accommodation, and the quiet cost of adaptation."
 cover:
   image: "/pinterest-images/adapt-02-why-repeated-stress-stops-registering-and-what-that-costs-yo.png"
+  og_image: "/og/why-chronic-stress-fades-and-its-impact-on-your-baseline-og.jpg"
   alt: "Why repeated stress stops registering — and what that costs your baseline"
 draft: false
 _build:

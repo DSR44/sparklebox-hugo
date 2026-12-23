@@ -12,6 +12,7 @@ tags:
 description: "Your nervous system already knows how to make this shift — the problem is everything around you that prevents it. Part of The Frequency Upgrade — Elle…"
 cover:
   image: "/pinterest-images/8224401471_theta-state-frequency-design.png"
+  og_image: "/og/your-nervous-system-knows-how-to-shift-obstacles-stop-it-og.jpg"
   alt: "Your nervous system already knows how to make this shift — the problem is everything around you that prevents it"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

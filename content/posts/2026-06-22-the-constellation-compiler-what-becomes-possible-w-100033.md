@@ -12,6 +12,7 @@ tags:
 description: "Discover how the Constellation Compiler merges novelty, consciousness, and deterministic mathematics to unlock groundbreaking possibilities in computational"
 cover:
   image: "/pinterest-images/8224400955_fractal-mind-calibration-art.png"
+  og_image: "/og/the-constellation-compiler-novelty-meets-deterministic-mathematics-og.jpg"
   alt: "The Constellation Compiler: what becomes possible when novelty and consciousness meet deterministic mathematics"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

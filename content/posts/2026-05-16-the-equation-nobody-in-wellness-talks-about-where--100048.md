@@ -12,6 +12,7 @@ tags:
 description: "The equation nobody in wellness talks about: where deterministic math meets consciousness. Part of The Frequency Upgrade — Elle Vida on cognitive…"
 cover:
   image: "/pinterest-images/8224401602_flower-of-life-consciousness-map.png"
+  og_image: "/og/where-deterministic-math-meets-consciousness-og.jpg"
   alt: "The equation nobody in wellness talks about: where deterministic math meets consciousness"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

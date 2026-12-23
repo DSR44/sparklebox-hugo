@@ -11,6 +11,7 @@ tags:
 description: "How a possibility becomes a reality without force — mental alchemy and perception architecture by Elle Vida. Perception precedes reality."
 cover:
   image: "/generic-post-images/leonardo-39.jpg"
+  og_image: "/og/how-a-possibility-becomes-a-reality-without-force-og.jpg"
   alt: "How a possibility becomes a reality without force"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

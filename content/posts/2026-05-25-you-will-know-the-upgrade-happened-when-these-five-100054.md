@@ -12,6 +12,7 @@ tags:
 description: "You will know the upgrade happened when these five things quietly change. Part of The Frequency Upgrade — Elle Vida on cognitive frequency bands and the…"
 cover:
   image: "/pinterest-images/8224402060_geometric-consciousness-sacred-pattern.png"
+  og_image: "/og/five-signs-the-upgrade-quietly-happened-og.jpg"
   alt: "You will know the upgrade happened when these five things quietly change"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

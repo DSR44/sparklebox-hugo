@@ -11,6 +11,7 @@ tags:
 description: "The Quiet Collapse: When Your Body Stops Waiting for You — mental alchemy and perception architecture by Elle Vida. Perception precedes reality."
 cover:
   image: "/generic-post-images/mystical-mystical_alchemist_standing_in_a_warm_g_1_4b5868cc_1013.jpg"
+  og_image: "/og/the-quiet-collapse-when-your-body-stops-waiting-for-you-og.jpg"
   alt: "The Quiet Collapse: When Your Body Stops Waiting for You"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

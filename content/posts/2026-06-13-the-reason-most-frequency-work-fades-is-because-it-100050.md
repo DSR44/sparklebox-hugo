@@ -12,6 +12,7 @@ tags:
 description: "The reason most frequency work fades is because it has no mathematical anchor — here is what an anchor looks like. Part of The Frequency Upgrade by Elle Vida."
 cover:
   image: "/pinterest-images/8224401018_flower-of-life-brain-upgrade.png"
+  og_image: "/og/why-frequency-work-fades-without-a-mathematical-anchor-og.jpg"
   alt: "The reason most frequency work fades is because it has no mathematical anchor — here is what an anchor looks like"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

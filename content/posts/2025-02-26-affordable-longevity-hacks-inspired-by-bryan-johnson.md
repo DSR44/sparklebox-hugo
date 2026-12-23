@@ -20,6 +20,7 @@ keywords:
   - "wellness"
 cover:
   image: "/generic-post-images/alchemy-4.png"
+  og_image: "/og/affordable-longevity-hacks-inspired-by-bryan-johnson-og.jpg"
   alt: "Affordable Longevity Hacks Inspired by Bryan Johnson"
   caption: "Elle Vida | Sparklebox"
 lastmod: 2026-12-22

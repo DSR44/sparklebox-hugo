@@ -12,6 +12,7 @@ tags:
 description: "You can feel when your thinking is running on the wrong channel — you just never had the word for it. Part of The Frequency Upgrade — Elle Vida on…"
 cover:
   image: "/pinterest-images/8224399717_frequency-shift-brain-upgrade.png"
+  og_image: "/og/when-your-thinking-runs-on-the-wrong-channel-og.jpg"
   alt: "You can feel when your thinking is running on the wrong channel — you just never had the word for it"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

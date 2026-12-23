@@ -11,6 +11,7 @@ tags:
 description: "The Tao and the art of effortless creation. Perception is Creation — Elle Vida on perceptive authorship, not manifestation. Sparklebox philosophy essay."
 cover:
   image: "/generic-post-images/leonardo-24.jpg"
+  og_image: "/og/the-tao-and-the-art-of-effortless-creation-og.jpg"
   alt: "The Tao and the art of effortless creation"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

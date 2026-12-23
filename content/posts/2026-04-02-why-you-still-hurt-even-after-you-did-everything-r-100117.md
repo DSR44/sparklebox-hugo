@@ -11,6 +11,7 @@ tags:
 description: "Why You Still Hurt Even After You Did Everything Right — mental alchemy and perception architecture by Elle Vida. Perception precedes reality."
 cover:
   image: "/pinterest-images/8224960133_consciousness-expansion-inspiration.png"
+  og_image: "/og/why-you-still-hurt-even-after-you-did-everything-right-og.jpg"
   alt: "Why You Still Hurt Even After You Did Everything Right"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

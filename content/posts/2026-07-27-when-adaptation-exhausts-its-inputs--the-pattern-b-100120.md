@@ -13,6 +13,7 @@ tags:
 description: "There will come a Tuesday when you reach for the usual input and find it empty. Not broken. Just... finished. The scroll that once numbed..."
 cover:
   image: "/pinterest-images/adapt-05-when-adaptation-exhausts-its-inputs-the-pattern-behind-the-s.png"
+  og_image: "/og/when-adaptation-hits-its-limits-the-stuck-baseline-pattern-og.jpg"
   alt: "When adaptation exhausts its inputs — the pattern behind the stuck baseline"
 draft: false
 _build:

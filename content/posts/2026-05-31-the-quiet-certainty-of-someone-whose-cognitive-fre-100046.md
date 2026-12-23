@@ -12,6 +12,7 @@ tags:
 description: "Discover how cognitive frequency calibration fosters unwavering certainty and enhances mental clarity in this insightful, evidence-based exploration."
 cover:
   image: "/pinterest-images/8224403074_frequency-elevation-consciousness-map.png"
+  og_image: "/og/the-calm-confidence-of-a-calibrated-cognitive-frequency-og.jpg"
   alt: "The quiet certainty of someone whose cognitive frequency has been calibrated"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

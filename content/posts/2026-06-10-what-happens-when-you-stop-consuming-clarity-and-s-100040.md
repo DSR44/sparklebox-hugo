@@ -12,6 +12,7 @@ tags:
 description: "Discover why compiling clarity, not just consuming it, transforms your decision-making and boosts productivity with actionable, evidence-based strategies."
 cover:
   image: "/pinterest-images/8224400452_vesica-piscis-frequency-art.png"
+  og_image: "/og/stop-consuming-clarity-and-start-compiling-it-og.jpg"
   alt: "What happens when you stop consuming clarity and start compiling it"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

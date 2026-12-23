@@ -11,6 +11,7 @@ tags:
 description: "Discover why writing down your thoughts instead of endlessly scrolling can boost productivity and mental clarity, backed by science."
 cover:
   image: "/quiet-hour/qh-01-journal.png"
+  og_image: "/og/the-hour-you-stop-scrolling-and-write-it-down-og.jpg"
   alt: "The hour you stop scrolling and write it down"
 draft: false
 params:

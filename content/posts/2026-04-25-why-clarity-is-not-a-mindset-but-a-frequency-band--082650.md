@@ -12,6 +12,7 @@ tags:
 description: "Why clarity is not a mindset but a frequency band — and why most people are tuned to the wrong one. Part of The Frequency Upgrade — Elle Vida on cognitive…"
 cover:
   image: "/pinterest-images/8224400607_vesica-piscis-neural-architecture.png"
+  og_image: "/og/clarity-is-a-frequency-band-most-are-tuned-wrongly-to-og.jpg"
   alt: "Why clarity is not a mindset but a frequency band — and why most people are tuned to the wrong one"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

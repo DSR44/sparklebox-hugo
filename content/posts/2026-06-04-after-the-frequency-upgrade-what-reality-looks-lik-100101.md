@@ -12,6 +12,7 @@ tags:
 description: "After the frequency upgrade: what reality looks like when your perception has been mathematically recalibrated. Part of The Frequency Upgrade by Elle Vida."
 cover:
   image: "/pinterest-images/8224401718_theta-state-elevation-visual.png"
+  og_image: "/og/reality-after-your-perception-is-mathematically-recalibrated-og.jpg"
   alt: "After the frequency upgrade: what reality looks like when your perception has been mathematically recalibrated"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

@@ -22,6 +22,7 @@ keywords:
   - "the mirror hall collection"
 cover:
   image: "/generic-post-images/cosmic-1.jpg"
+  og_image: "/og/mirrored-minds-attracting-abundance-through-divine-alignment-og.jpg"
   alt: "🪞Mirrored Minds ✨ Attracting Abundance Through Divine Alignment"
   caption: "Elle Vida | Sparklebox"
 lastmod: 2026-12-18

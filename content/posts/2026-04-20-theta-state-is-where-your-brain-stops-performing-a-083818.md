@@ -12,6 +12,7 @@ tags:
 description: "Theta state is where your brain stops performing and starts generating — here is what that actually means. Part of The Frequency Upgrade — Elle Vida on…"
 cover:
   image: "/pinterest-images/8224400801_seed-of-life-neural-architecture.png"
+  og_image: "/og/theta-state-is-where-your-brain-stops-performing-and-starts-generating-og.jpg"
   alt: "Theta state is where your brain stops performing and starts generating — here is what that actually means"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

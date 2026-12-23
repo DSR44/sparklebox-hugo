@@ -11,6 +11,7 @@ tags:
 description: "Discover how you're already attracting wealth effortlessly and learn to stop ignoring the financial opportunities right in front of you."
 cover:
   image: "/pinterest-images/8224960020_perception-creates-reality-daily-practice.png"
+  og_image: "/og/the-money-you-re-magnetizing-but-ignoring-og.jpg"
   alt: "The Money You're Already Magneticizing (But Pretending Not to Notice)"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

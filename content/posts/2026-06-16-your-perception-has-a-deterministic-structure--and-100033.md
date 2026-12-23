@@ -12,6 +12,7 @@ tags:
 description: "The coffee was still hot when I noticed I was holding my breath. Not from anxiety — just the unconscious habit of someone who has..."
 cover:
   image: "/pinterest-images/8224422712_theta-state-brain-upgrade.png"
+  og_image: "/og/your-perception-has-a-deterministic-structure-see-the-equation-og.jpg"
   alt: "Your perception has a deterministic structure — and once you see the equation you cannot go back to guessing"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

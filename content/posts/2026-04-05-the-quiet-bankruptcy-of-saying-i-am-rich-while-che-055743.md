@@ -11,6 +11,7 @@ tags:
 description: "Discover why saying 'I am rich' while broke is a dangerous mindset trap. Learn evidence-based strategies to build real wealth and financial security."
 cover:
   image: "/pinterest-images/8224693822_perception-creates-reality-mindset.png"
+  og_image: "/og/saying-i-am-rich-while-checking-your-overdraft-og.jpg"
   alt: "The Quiet Bankruptcy of Saying 'I Am Rich' While Checking Your Overdraft"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

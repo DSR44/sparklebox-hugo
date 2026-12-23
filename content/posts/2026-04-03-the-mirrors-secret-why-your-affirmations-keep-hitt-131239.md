@@ -11,6 +11,7 @@ tags:
 description: "Discover why your affirmations fail and the science-backed mirror technique that finally breaks the cycle of self-sabotage for good."
 cover:
   image: "/pinterest-images/8224887671_feminine-power-lifestyle.png"
+  og_image: "/og/mirror-secret-why-your-affirmations-hit-a-wall-og.jpg"
   alt: "The Mirror's Secret: Why Your Affirmations Keep Hitting the Same Wall"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

@@ -11,6 +11,7 @@ tags:
 description: "Kabbalistic tree of life as consciousness map. Perception is Creation — Elle Vida on perceptive authorship, not manifestation. Sparklebox philosophy essay."
 cover:
   image: "/generic-post-images/mystical-mystical_velvety_black_chamber_where_th_0_92392523_1013.jpg"
+  og_image: "/og/kabbalistic-tree-of-life-as-consciousness-map-og.jpg"
   alt: "Kabbalistic tree of life as consciousness map"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

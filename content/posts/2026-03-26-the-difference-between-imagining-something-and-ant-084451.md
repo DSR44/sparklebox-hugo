@@ -12,6 +12,7 @@ description: "The difference between imagining something and anticipating it (an
 keywords: ["anticipation theory", "imagination vs anticipation", "manifestation", "perception", "consciousness"]
 cover:
   image: "/generic-post-images/foggy-forest-1.jpg"
+  og_image: "/og/imagining-vs-anticipating-why-it-matters-og.jpg"
   alt: "The difference between imagining something and anticipating it (and why it matters)"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

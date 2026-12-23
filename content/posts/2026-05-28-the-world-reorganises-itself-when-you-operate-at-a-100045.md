@@ -12,6 +12,7 @@ tags:
 description: "The world remains the same and everything changes at once. The street you walk is still the same street, but once you are tuned to..."
 cover:
   image: "/pinterest-images/8224401534_theta-state-geometric-blueprint.png"
+  og_image: "/og/operate-at-alpha-prime-and-see-the-world-reorganize-itself-og.jpg"
   alt: "The world reorganises itself when you operate at Alpha Prime — and once you see it you cannot unsee it"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

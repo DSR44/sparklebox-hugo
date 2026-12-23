@@ -11,6 +11,7 @@ tags:
 description: "The Anxiety Loop: How to Reclaim Authority Over Your Own Perception — mental alchemy and perception architecture by Elle Vida. Perception precedes reality."
 cover:
   image: "/generic-post-images/leonardo-43.jpg"
+  og_image: "/og/break-the-anxiety-loop-regain-control-over-your-perception-og.jpg"
   alt: "The Anxiety Loop: How to Reclaim Authority Over Your Own Perception"
   caption: "✨ Elle Vida | Sparklebox"
 draft: false

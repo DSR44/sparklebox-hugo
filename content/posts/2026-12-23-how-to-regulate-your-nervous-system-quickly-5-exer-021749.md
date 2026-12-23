@@ -111,6 +111,8 @@ It's the first sentence of the next one.
 
 ---
 
+{{< gift-box >}}
+
 **✦ Want the systematic version?**
 
 The Frequency Field Test turns a one-off practice into something you can read and track — three body-based tests, each under five minutes, a checklist for the band you are running, and a seven-day log.

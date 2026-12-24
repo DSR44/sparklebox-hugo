@@ -19,8 +19,9 @@ home
 {{- print " dark" }}
 {{- end -}}
 " id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
     {{- partialCached "header.html" . .Page -}}
-    <main class="main">
+    <main class="main" id="main" tabindex="-1">
         {{- block "main" . }}{{ end }}
     </main>
     {{ partialCached "footer.html" . .Page .Layout .Kind (.Param "hideFooter") (.Param "ShowCodeCopyButtons") -}}

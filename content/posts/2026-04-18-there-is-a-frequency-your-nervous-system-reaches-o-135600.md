@@ -1,5 +1,5 @@
 ---
-title: "The Frequency Your Nervous System Reaches When It Stops Optimising"
+title: "The Frequency Your Nervous System Hits Without Optimizing"
 date: 2026-04-18T15:56:00+00:00
 categories:
   - "The Frequency Upgrade"
@@ -34,6 +34,7 @@ faqs:
     a: "\"What if I do this wrong?\" The question itself is Baseline Beta trying to colonise Alpha Prime. There is no wrong way to stop optimising. There is only the moment when you notice you're trying to optimise stopping optimising — and even that is something. The noticing is the shift."
   - q: "What's really keeping people stuck in Baseline Beta?"
     a: "That statistic said ninety-two percent. But here's what it couldn't measure: how many of those people were quietly terrified of the quiet that follows. How many have been running their whole lives because stillness feels like death before it feels like birth. How many are addicted to the very optimisation that keeps them from what they're optimising for."
+slug: "the-frequency-your-nervous-system-reaches-when-it-stops-optimising"
 ---
 
 Ninety-two percent of people report their best ideas arrive while doing something completely unrelated to problem-solving — in the shower, during a walk, while folding laundry. The brain appears idle, yet this is when clarity lands. Your nervous system isn't idle at all; it's operating at a frequency only available when you stop trying to optimise every moment. Baseline Beta — the frequency of effort and making it happen — cannot access what lives at Alpha Prime.

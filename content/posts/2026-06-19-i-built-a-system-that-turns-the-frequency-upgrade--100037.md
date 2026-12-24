@@ -80,9 +80,9 @@ Powered by the Constellation Compiler — deterministic mathematics that generat
 
 ## Related reading
 
-- [how high performers process reality](https://www.sparklebox.blog/posts/2026/04/something-is-shifting-in-how-high-performers-proce/)
-- [when your nervous system stops optimizing](https://www.sparklebox.blog/posts/2026/04/there-is-a-frequency-your-nervous-system-reaches-o/)
-- [what recalibrated perception looks like](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-lik/)
+- how high performers process reality
+- when your nervous system stops optimizing
+- [what recalibrated perception looks like](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-like-when-your-perception-has-been-mathematically-recalibrated/)
 
 ## How does the system reverse neural adaptation?  
 The system reverses neural adaptation by generating cognitive artifacts—deterministic outputs based on frequency signatures derived from what you're feeling in your body, designed to interrupt your current baseline without habituation.

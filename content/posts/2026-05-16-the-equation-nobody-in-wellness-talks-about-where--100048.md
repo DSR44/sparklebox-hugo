@@ -94,6 +94,6 @@ There is a mathematical structure behind every frequency shift you just experien
 
 ## Related reading
 
-- [deterministic structure of perception](https://www.sparklebox.blog/posts/2026/06/your-perception-has-a-deterministic-structure--and/)
-- [novelty meets deterministic mathematics](https://www.sparklebox.blog/posts/2026/06/the-constellation-compiler-what-becomes-possible-w/)
+- [deterministic structure of perception](https://www.sparklebox.blog/posts/2026/06/your-perception-has-a-deterministic-structure-and-once-you-see-the-equation-you-cannot-go-back-to-guessing/)
+- [novelty meets deterministic mathematics](https://www.sparklebox.blog/posts/2026/06/the-constellation-compiler-what-becomes-possible-when-novelty-and-consciousness-meet-deterministic-mathematics/)
 - [kabbalistic consciousness map](https://www.sparklebox.blog/posts/2026/03/kabbalistic-tree-of-life-as-consciousness-map/)

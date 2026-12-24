@@ -91,6 +91,6 @@ Something just changed in the way you process this sentence — and that shift h
 
 ## Related reading
 
-- [when thinking feels like a tuned instrument](https://www.sparklebox.blog/posts/2026/05/when-your-thinking-starts-to-feel-like-a-tuned-ins/)
-- [when your body stops waiting](https://www.sparklebox.blog/posts/2026/04/the-quiet-collapse-when-your-body-stops-waiting-fo/)
-- [what neuroscience calls an elevated mind](https://www.sparklebox.blog/posts/2026/05/the-architecture-of-an-elevated-mind-what-neurosci/)
+- when thinking feels like a tuned instrument
+- [when your body stops waiting](https://www.sparklebox.blog/posts/2026/04/the-quiet-collapse-when-your-body-stops-waiting-for-you/)
+- what neuroscience calls an elevated mind

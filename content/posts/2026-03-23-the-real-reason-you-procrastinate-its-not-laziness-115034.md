@@ -68,7 +68,7 @@ Perception isn’t a mirror of the world—it’s the doorway through which the 
 • [Musebox](/musebox-dreams/) — Affirmations & Visual Rituals  
 
 **Related reading:**  
-- [what a mathematical anchor looks like](https://www.sparklebox.blog/posts/2026/06/the-reason-most-frequency-work-fades-is-because-it/)  
+- what a mathematical anchor looks like  
 
 **FAQs:**  
 - **Why do I procrastinate even on tasks I want to do?**  

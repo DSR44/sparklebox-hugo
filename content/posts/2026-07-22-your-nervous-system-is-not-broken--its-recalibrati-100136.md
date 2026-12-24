@@ -98,5 +98,5 @@ You can recalibrate your nervous system by sitting in unfiltered quiet, allowing
 ## Related reading
 
 - [Your Nervous System Knows How to Shift — Obstacles Stop It](https://www.sparklebox.blog/posts/2026/05/your-nervous-system-already-knows-how-to-make-this-shift-the-problem-is-everything-around-you-that-prevents-it/)
-- [The Frequency Your Nervous System Reaches When It Stops Opti](https://www.sparklebox.blog/posts/2026/04/there-is-a-frequency-your-nervous-system-reaches-o/)
+- The Frequency Your Nervous System Reaches When It Stops Opti
 - [Embodying your desired frequency](https://www.sparklebox.blog/posts/2026/03/embodying-your-desired-frequency/)

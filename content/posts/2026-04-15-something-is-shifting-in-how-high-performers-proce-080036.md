@@ -76,5 +76,5 @@ The neural pathways that make Alpha Prime accessible just got a little wider. Th
 ## Related reading
 
 - [how possibilities become reality](https://www.sparklebox.blog/posts/2026/03/how-a-possibility-becomes-a-reality-without-force/)
-- [Bohm's hidden reality](https://www.sparklebox.blog/posts/2025/11/the-implicate-order-bohms-hidden-reality/)
-- [how beliefs shape reality](https://www.sparklebox.blog/posts/2025/12/the-reality-architecture-how-our-beliefs-shape-the/)
+- Bohm's hidden reality
+- how beliefs shape reality

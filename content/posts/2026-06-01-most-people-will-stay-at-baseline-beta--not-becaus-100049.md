@@ -85,6 +85,6 @@ Somewhere in your body right now, there is a version of you already breathing at
 
 ## Related reading
 
-- [when your nervous system stops optimising](https://www.sparklebox.blog/posts/2026/04/there-is-a-frequency-your-nervous-system-reaches-o/)
-- [clarity as a frequency band](https://www.sparklebox.blog/posts/2026/04/why-clarity-is-not-a-mindset-but-a-frequency-band-/)
-- [your brain's Baseline Beta frequency](https://www.sparklebox.blog/posts/2026/04/your-brain-is-operating-at-baseline-beta-frequency/)
+- when your nervous system stops optimising
+- clarity as a frequency band
+- [your brain's Baseline Beta frequency](https://www.sparklebox.blog/posts/2026/04/your-brain-is-operating-at-baseline-beta-frequency-and-you-probably-never-chose-the-upgrade/)

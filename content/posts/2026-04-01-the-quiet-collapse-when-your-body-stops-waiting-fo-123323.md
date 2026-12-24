@@ -95,6 +95,6 @@ While you were reading this, new possibility branches were forming — ideas no 
 
 ## Related reading
 
-- [The Quiet Fracture: Why Your Resilience Might Be Your Final ](https://www.sparklebox.blog/posts/2026/04/the-quiet-fracture-why-your-resilience-might-be-yo/)
-- [There is a frequency your nervous system reaches only when i](https://www.sparklebox.blog/posts/2026/04/there-is-a-frequency-your-nervous-system-reaches-o/)
-- [The Quiet Bankruptcy of Saying 'I Am Rich' While Checking Yo](https://www.sparklebox.blog/posts/2026/04/the-quiet-bankruptcy-of-saying-i-am-rich-while-che/)
+- The Quiet Fracture: Why Your Resilience Might Be Your Final 
+- There is a frequency your nervous system reaches only when i
+- The Quiet Bankruptcy of Saying 'I Am Rich' While Checking Yo

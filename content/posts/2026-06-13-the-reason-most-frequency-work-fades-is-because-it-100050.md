@@ -124,6 +124,6 @@ Powered by the Constellation Compiler — deterministic mathematics that generat
 
 ## Related reading
 
-- [what reality looks like after](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-lik/)
-- [what 528 Hz actually heals](https://www.sparklebox.blog/posts/2026/04/the-frequency-of-forgetting-what-528-hz-actually-h/)
-- [why clarity is a frequency band](https://www.sparklebox.blog/posts/2026/04/why-clarity-is-not-a-mindset-but-a-frequency-band-/)
+- [what reality looks like after](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-like-when-your-perception-has-been-mathematically-recalibrated/)
+- [what 528 Hz actually heals](https://www.sparklebox.blog/posts/2026/04/the-frequency-of-forgetting-what-528-hz-actually-heals/)
+- why clarity is a frequency band

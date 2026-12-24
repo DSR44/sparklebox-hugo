@@ -89,4 +89,4 @@ While you were reading this, new possibility branches were forming — ideas no 
 
 ## Related reading
 
-- [Your nervous system already knows how to make this shift — t](https://www.sparklebox.blog/posts/2026/05/your-nervous-system-already-knows-how-to-make-this/)
+- [Your nervous system already knows how to make this shift — t](https://www.sparklebox.blog/posts/2026/05/your-nervous-system-already-knows-how-to-make-this-shift-the-problem-is-everything-around-you-that-prevents-it/)

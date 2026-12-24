@@ -75,5 +75,5 @@ Perception is not a mirror of the world. It is the doorway through which the wor
 ## Related reading
 
 - [crystalline affirmations and quantum consciousness](https://www.sparklebox.blog/posts/2025/07/bioluminescent-dreamcodes-crystalline-affirmations-for-quantum-consciousness/)
-- [deterministic math and consciousness](https://www.sparklebox.blog/posts/2026/05/the-equation-nobody-in-wellness-talks-about-where-/)
-- [when novelty meets deterministic mathematics](https://www.sparklebox.blog/posts/2026/06/the-constellation-compiler-what-becomes-possible-w/)
+- deterministic math and consciousness
+- [when novelty meets deterministic mathematics](https://www.sparklebox.blog/posts/2026/06/the-constellation-compiler-what-becomes-possible-when-novelty-and-consciousness-meet-deterministic-mathematics/)

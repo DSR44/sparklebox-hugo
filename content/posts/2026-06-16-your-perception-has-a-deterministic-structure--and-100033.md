@@ -86,9 +86,9 @@ Powered by the Constellation Compiler — deterministic mathematics that generat
 
 ## Related reading
 
-- [breaking the anxiety loop](https://www.sparklebox.blog/posts/2026/03/the-anxiety-loop-how-to-reclaim-authority-over-you/)
-- [the equation nobody talks about](https://www.sparklebox.blog/posts/2026/05/the-equation-nobody-in-wellness-talks-about-where-/)
-- [operating at Alpha Prime](https://www.sparklebox.blog/posts/2026/05/the-world-reorganises-itself-when-you-operate-at-a/)
+- [breaking the anxiety loop](https://www.sparklebox.blog/posts/2026/03/the-anxiety-loop-how-to-reclaim-authority-over-your-own-perception/)
+- the equation nobody talks about
+- operating at Alpha Prime
 
 ---
 

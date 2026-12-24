@@ -64,9 +64,9 @@ What you felt while reading—the numbness, the threshold, the adapted frequency
 *The Map showed you the territory. The Reset shows you why the lock engaged.*  
 
 ## Related reading  
-- [your brain's theta state](https://www.sparklebox.blog/posts/2026/04/theta-state-is-where-your-brain-stops-performing-a/)  
+- [your brain's theta state](https://www.sparklebox.blog/posts/2026/04/theta-state-is-where-your-brain-stops-performing-and-starts-generating-here-is-what-that-actually-means/)  
 - [when repeated stress stops registering](/adaptation-protocol/)  
-- [compile clarity like code](https://www.sparklebox.blog/posts/2026/05/what-if-your-brain-could-compile-clarity-the-way-a/)
+- [compile clarity like code](https://www.sparklebox.blog/posts/2026/05/what-if-your-brain-could-compile-clarity-the-way-a-program-compiles-code/)
 
 ## How does sensory gating help the brain conserve energy?  
 Sensory gating helps the brain conserve energy by reducing awareness of unchanging inputs, such as background noise or persistent stress, allowing it to focus on more important stimuli.

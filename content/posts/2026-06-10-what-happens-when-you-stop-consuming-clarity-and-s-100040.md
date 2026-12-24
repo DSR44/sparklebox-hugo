@@ -81,9 +81,9 @@ Powered by the Constellation Compiler — deterministic mathematics that generat
 
 ## Related reading
 
-- [how your brain compiles clarity](https://www.sparklebox.blog/posts/2026/05/what-if-your-brain-could-compile-clarity-the-way-a/)
-- [when novelty meets deterministic mathematics](https://www.sparklebox.blog/posts/2026/06/the-constellation-compiler-what-becomes-possible-w/)
-- [perception after a frequency upgrade](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-lik/)
+- [how your brain compiles clarity](https://www.sparklebox.blog/posts/2026/05/what-if-your-brain-could-compile-clarity-the-way-a-program-compiles-code/)
+- [when novelty meets deterministic mathematics](https://www.sparklebox.blog/posts/2026/06/the-constellation-compiler-what-becomes-possible-when-novelty-and-consciousness-meet-deterministic-mathematics/)
+- [perception after a frequency upgrade](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-like-when-your-perception-has-been-mathematically-recalibrated/)
 
 ## Why does consuming more information lead to less clarity?  
 The more you consume clarity, the less clear you become because every external voice drowns out your own signal, leaving you fluent in others' knowing but mute in your own thoughts.

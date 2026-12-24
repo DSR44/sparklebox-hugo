@@ -106,6 +106,6 @@ faqs:
 
 ## Related reading
 
-- [what reality looks like after](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-lik/)
-- [why you know but don't](https://www.sparklebox.blog/posts/2026/03/why-you-know-exactly-what-to-do-but-still-dont-do-/)
-- [when your thinking runs wrong](https://www.sparklebox.blog/posts/2026/04/you-can-feel-when-your-thinking-is-running-on-the-/)
+- [what reality looks like after](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-like-when-your-perception-has-been-mathematically-recalibrated/)
+- [why you know but don't](https://www.sparklebox.blog/posts/2026/03/why-you-know-exactly-what-to-do-but-still-dont-do-it/)
+- when your thinking runs wrong

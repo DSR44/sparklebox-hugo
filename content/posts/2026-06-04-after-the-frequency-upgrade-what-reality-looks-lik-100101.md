@@ -98,6 +98,6 @@ The lights just changed outside my window. Perfect timing.
 
 ## Related reading
 
-- [mathematical anchor for frequency work](https://www.sparklebox.blog/posts/2026/06/the-reason-most-frequency-work-fades-is-because-it/)
+- mathematical anchor for frequency work
 - [brain's reality tolerance explained](/adaptation-protocol/)
-- [thinking as a tuned instrument](https://www.sparklebox.blog/posts/2026/05/when-your-thinking-starts-to-feel-like-a-tuned-ins/)
+- thinking as a tuned instrument

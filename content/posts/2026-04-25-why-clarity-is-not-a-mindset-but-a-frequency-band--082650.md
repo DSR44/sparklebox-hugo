@@ -120,6 +120,6 @@ The neural pathways that make Alpha Prime accessible just got a little wider. Th
 
 ## Related reading
 
-- [when your nervous system stops optimizing](https://www.sparklebox.blog/posts/2026/04/there-is-a-frequency-your-nervous-system-reaches-o/)
-- [mathematical anchor for frequency work](https://www.sparklebox.blog/posts/2026/06/the-reason-most-frequency-work-fades-is-because-it/)
-- [why most people stay at baseline beta](https://www.sparklebox.blog/posts/2026/06/most-people-will-stay-at-baseline-beta--not-becaus/)
+- when your nervous system stops optimizing
+- mathematical anchor for frequency work
+- why most people stay at baseline beta

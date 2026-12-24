@@ -94,6 +94,6 @@ While you were reading this, new possibility branches were forming — ideas no 
 
 ## Related reading
 
-- [what neuroscience calls elevation](https://www.sparklebox.blog/posts/2026/05/the-architecture-of-an-elevated-mind-what-neurosci/)
-- [mathematical anchor for frequency work](https://www.sparklebox.blog/posts/2026/06/the-reason-most-frequency-work-fades-is-because-it/)
-- [structure behind frequency shifts](https://www.sparklebox.blog/posts/2026/05/there-is-a-structure-behind-every-frequency-shift-/)
+- what neuroscience calls elevation
+- mathematical anchor for frequency work
+- [structure behind frequency shifts](https://www.sparklebox.blog/posts/2026/05/there-is-a-structure-behind-every-frequency-shift-and-it-is-the-opposite-of-what-the-self-help-industry-sells/)

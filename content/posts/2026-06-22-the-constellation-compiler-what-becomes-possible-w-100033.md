@@ -78,5 +78,5 @@ When encountering novelty, the brain's Alpha frequency spikes, signaling meaning
 
 ## Related reading
 
-- [Where Deterministic Math Meets Consciousness](https://www.sparklebox.blog/posts/2026/05/the-equation-nobody-in-wellness-talks-about-where-/)
+- Where Deterministic Math Meets Consciousness
 - [Your Perception Has a Deterministic Structure—See the Equati](https://www.sparklebox.blog/posts/2026/06/your-perception-has-a-deterministic-structure-and-once-you-see-the-equation-you-cannot-go-back-to-guessing/)

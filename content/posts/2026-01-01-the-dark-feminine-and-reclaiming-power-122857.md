@@ -68,9 +68,9 @@ faqs:
 
 ## Related reading
 
-- [The Dark Feminine: Reclaiming Your Power Through Shadow, Rag](https://www.sparklebox.blog/posts/2025/11/the-dark-feminine-reclaiming-your-power-through-sh/)
-- [Dark night of the soul navigation](https://www.sparklebox.blog/posts/2025/11/dark-night-of-the-soul-navigation/)
-- [The nigredo: embracing the dark night of transformation](https://www.sparklebox.blog/posts/2025/12/the-nigredo-embracing-the-dark-night-of-transforma/)
+- [The Dark Feminine: Reclaiming Your Power Through Shadow, Rag](https://www.sparklebox.blog/posts/2026/01/the-dark-feminine-and-reclaiming-power/)
+- Dark night of the soul navigation
+- The nigredo: embracing the dark night of transformation
 
 ## What is the dark feminine?  
 The dark feminine is the embodiment of the goddess, representing the feminine principle that nurtures life and symbolizes the underworld, where the secrets of the universe reside.  

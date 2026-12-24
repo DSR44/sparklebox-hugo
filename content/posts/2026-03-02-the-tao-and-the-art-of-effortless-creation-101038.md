@@ -62,4 +62,4 @@ faqs:
 
 ## Related reading
 
-- [sparklebox philosophy of perceptive creation](https://www.sparklebox.blog/posts/2025/12/i-am-before-the-world-the-sparklebox-philosophy-of/)
+- sparklebox philosophy of perceptive creation

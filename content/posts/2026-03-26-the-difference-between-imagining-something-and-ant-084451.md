@@ -126,6 +126,6 @@ Step through.
 
 ## Related reading
 
-- [telling fear from intuition](https://www.sparklebox.blog/posts/2026/03/the-difference-between-fear-and-intuition-how-to-t/)
-- [stimulated versus elevated minds](https://www.sparklebox.blog/posts/2026/04/the-difference-between-a-stimulated-mind-and-an-el/)
+- [telling fear from intuition](https://www.sparklebox.blog/posts/2026/03/the-difference-between-fear-and-intuition-how-to-tell-them-apart/)
+- [stimulated versus elevated minds](https://www.sparklebox.blog/posts/2026/04/the-difference-between-a-stimulated-mind-and-an-elevated-one-is-not-effort-it-is-frequency/)
 - [evolution of Sparklebox's approach](https://www.sparklebox.blog/posts/2025/10/from-assumptions-to-alchemy-the-evolution-of-sparklebox/)

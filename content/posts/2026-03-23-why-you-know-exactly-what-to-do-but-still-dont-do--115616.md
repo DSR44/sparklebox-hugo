@@ -93,9 +93,9 @@ faqs:
 
 ## Related reading
 
-- [528 Hz and emotional healing](https://www.sparklebox.blog/posts/2026/04/the-frequency-of-forgetting-what-528-hz-actually-h/)
+- [528 Hz and emotional healing](https://www.sparklebox.blog/posts/2026/04/the-frequency-of-forgetting-what-528-hz-actually-heals/)
 - [outgrowing the script you follow](https://www.sparklebox.blog/posts/2025/09/what-if-youre-not-lost-just-outgrowing-the-script/)
-- [hurting even after doing everything right](https://www.sparklebox.blog/posts/2026/04/why-you-still-hurt-even-after-you-did-everything-r/)
+- [hurting even after doing everything right](https://www.sparklebox.blog/posts/2026/04/why-you-still-hurt-even-after-you-did-everything-right/)
 
 ## Why do we struggle to act on what we know intellectually?
 

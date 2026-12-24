@@ -88,6 +88,6 @@ While you were reading this, new possibility branches were forming — ideas no 
 
 ## Related reading
 
-- [why resilience might be a warning](https://www.sparklebox.blog/posts/2026/04/the-quiet-fracture-why-your-resilience-might-be-yo/)
-- [when your body stops waiting](https://www.sparklebox.blog/posts/2026/04/the-quiet-collapse-when-your-body-stops-waiting-fo/)
+- why resilience might be a warning
+- [when your body stops waiting](https://www.sparklebox.blog/posts/2026/04/the-quiet-collapse-when-your-body-stops-waiting-for-you/)
 - [awaken your radiance](https://www.sparklebox.blog/posts/2025/03/awaken-your-radiance/)

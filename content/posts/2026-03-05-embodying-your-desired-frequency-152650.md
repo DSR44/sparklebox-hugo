@@ -99,6 +99,6 @@ faqs:
 
 ## Related reading
 
-- [calibrating your cognitive frequency](https://www.sparklebox.blog/posts/2026/05/the-quiet-certainty-of-someone-whose-cognitive-fre/)
-- [tell your cognitive frequency](https://www.sparklebox.blog/posts/2026/05/how-to-tell-which-cognitive-frequency-you-are-oper/)
+- [calibrating your cognitive frequency](https://www.sparklebox.blog/posts/2026/05/the-quiet-certainty-of-someone-whose-cognitive-frequency-has-been-calibrated/)
+- tell your cognitive frequency
 - [awaken your radiance](https://www.sparklebox.blog/posts/2025/03/awaken-your-radiance/)

@@ -66,8 +66,8 @@ faqs:
 ## Related reading
 
 - [these visualization rituals](https://www.sparklebox.blog/posts/2025/06/✨-snapspells-3-visualization-rituals-to-instantly-reclaim-your-light/)
-- [the deterministic structure of perception](https://www.sparklebox.blog/posts/2026/06/your-perception-has-a-deterministic-structure--and/)
-- [mathematically recalibrating your perception](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-lik/)
+- [the deterministic structure of perception](https://www.sparklebox.blog/posts/2026/06/your-perception-has-a-deterministic-structure-and-once-you-see-the-equation-you-cannot-go-back-to-guessing/)
+- [mathematically recalibrating your perception](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-like-when-your-perception-has-been-mathematically-recalibrated/)
 
 ## What causes the anxiety loop described in the article?  
 The anxiety loop occurs when the nervous system is on high alert, constantly scanning for threats, leading to a misalignment between inner perception and outer reality, known as the amygdala hijack.

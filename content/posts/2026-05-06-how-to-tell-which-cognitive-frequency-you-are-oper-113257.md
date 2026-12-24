@@ -103,6 +103,6 @@ The neural pathways that make Alpha Prime accessible just got a little wider. Th
 
 ## Related reading
 
-- [calibrating your cognitive frequency](https://www.sparklebox.blog/posts/2026/05/the-quiet-certainty-of-someone-whose-cognitive-fre/)
-- [embodying your desired frequency](https://www.sparklebox.blog/posts/2025/11/embodying-your-desired-frequency/)
+- [calibrating your cognitive frequency](https://www.sparklebox.blog/posts/2026/05/the-quiet-certainty-of-someone-whose-cognitive-frequency-has-been-calibrated/)
+- [embodying your desired frequency](https://www.sparklebox.blog/posts/2026/03/embodying-your-desired-frequency/)
 - [embodying your desired frequency](https://www.sparklebox.blog/posts/2026/03/embodying-your-desired-frequency/)

@@ -101,8 +101,8 @@ What you felt while reading — the numbness, the threshold, the adapted frequen
 ## Related reading
 
 - [brain's tolerance to reality](/adaptation-protocol/)
-- [theta state explained](https://www.sparklebox.blog/posts/2026/04/theta-state-is-where-your-brain-stops-performing-a/)
-- [when your body stops waiting](https://www.sparklebox.blog/posts/2026/04/the-quiet-collapse-when-your-body-stops-waiting-fo/)
+- [theta state explained](https://www.sparklebox.blog/posts/2026/04/theta-state-is-where-your-brain-stops-performing-and-starts-generating-here-is-what-that-actually-means/)
+- [when your body stops waiting](https://www.sparklebox.blog/posts/2026/04/the-quiet-collapse-when-your-body-stops-waiting-for-you/)
 
 ---
 

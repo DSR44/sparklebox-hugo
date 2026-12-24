@@ -103,6 +103,6 @@ While you were reading this, new possibility branches were forming — ideas no 
 
 ## Related reading
 
-- [when your body stops waiting](https://www.sparklebox.blog/posts/2026/04/the-quiet-collapse-when-your-body-stops-waiting-fo/)
-- [the bankruptcy of saying 'I am rich'](https://www.sparklebox.blog/posts/2026/04/the-quiet-bankruptcy-of-saying-i-am-rich-while-che/)
+- [when your body stops waiting](https://www.sparklebox.blog/posts/2026/04/the-quiet-collapse-when-your-body-stops-waiting-for-you/)
+- the bankruptcy of saying 'I am rich'
 - [awaken your radiance](https://www.sparklebox.blog/posts/2025/03/awaken-your-radiance/)

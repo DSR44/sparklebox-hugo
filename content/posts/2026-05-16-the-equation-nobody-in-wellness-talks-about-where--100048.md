@@ -97,3 +97,11 @@ There is a mathematical structure behind every frequency shift you just experien
 - [deterministic structure of perception](https://www.sparklebox.blog/posts/2026/06/your-perception-has-a-deterministic-structure-and-once-you-see-the-equation-you-cannot-go-back-to-guessing/)
 - [novelty meets deterministic mathematics](https://www.sparklebox.blog/posts/2026/06/the-constellation-compiler-what-becomes-possible-when-novelty-and-consciousness-meet-deterministic-mathematics/)
 - [kabbalistic consciousness map](https://www.sparklebox.blog/posts/2026/03/kabbalistic-tree-of-life-as-consciousness-map/)
+
+## What is the difference between Baseline Beta and Alpha frequencies?
+
+Baseline Beta frequency ranges from 14-30 Hz, where the brain conserves energy by recycling old patterns, while Alpha frequency ranges from 8-14 Hz, a state where creation and new experiences occur.
+
+## What is the equation that relates frequency and creation?
+
+The equation is Frequency (f) × Anticipation (a) = Reality Coordinates (rc), where Alpha frequency leads to creation and Beta frequency leads to confirmation of existing patterns.

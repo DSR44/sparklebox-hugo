@@ -66,16 +66,16 @@ title: "Welcome to the Sparklebox Sanctuary"
 <div class="sb-affirmation__scanlines" aria-hidden="true"></div>
 <div class="affirmation-header">
 <span class="sb-affirmation__eyebrow">Daily Nervous System Check-In</span>
-<h2>The Long Way Out</h2>
-<span class="date">December 23, 2026</span>
+<h2>The Long Way Down</h2>
+<span class="date">December 24, 2026</span>
 </div>
 <div class="sb-checkin__body">
-<p class="sb-checkin__hook">Your exhale is shorter than your inhale right now—you can feel it in the way your chest never quite empties before the next breath comes in. Wednesday, two days out from the holidays, and your body is bracing through the finish line.</p>
+<p class="sb-checkin__hook">There&#x27;s a faint hum of tension behind your ears this morning—the kind that shows up when your body&#x27;s been running quiet alarms for days. Christmas Eve energy does that, even when nothing&#x27;s actually wrong.</p>
 <p class="sb-checkin__label">What your nervous system is doing</p>
-<p class="sb-checkin__science">Here&#x27;s the trick your nervous system plays when it&#x27;s bracing: it shortens the exhale because a long exhale signals &quot;safe&quot; and your body isn&#x27;t convinced yet. The vagus nerve reads exhale length like a thermostat. Stretch it, and your heart rate literally slows before you&#x27;ve changed a single thought.</p>
+<p class="sb-checkin__science">Your vagus nerve is the main brake line between your brain and your heart. When it&#x27;s toned and responsive, your heart rate drops smoothly after stress instead of staying stuck at cruising altitude. The catch: you can&#x27;t talk yourself into braking. You have to go through the body—specifically the branches of the vagus that pass through your throat and ears.</p>
 <p class="sb-checkin__label">The reset · 60 seconds</p>
-<div class="sb-checkin__reset">Soften your gaze down toward the floor. Inhale through your nose for a count of 4. Then exhale slow through pursed lips—like cooling soup—for a count of 8. If 8 feels impossible, aim for 6, just make it longer than the inhale. Do four rounds, roughly 45 seconds. On the last exhale, let your shoulders drop mid-breath instead of after it.</div>
-<p class="sb-checkin__close">Your heart rate begins dropping within the first ten seconds of an extended exhale—that&#x27;s not belief, that&#x27;s baroreflex physiology doing its job.</p>
+<div class="sb-checkin__reset">Soften your gaze and let your eyes rest on something about six feet away. Now hum—low, lazy, like you can&#x27;t be bothered to finish the note—for one full exhale, about six seconds. Feel the vibration in your throat and behind your jaw. Do that four times. Between each hum, exhale through your mouth like you&#x27;re fogging a window. Total time: about 45 seconds. The vibration mechanically stimulates the vagal branches in your larynx—that&#x27;s not metaphor, that&#x27;s plumbing.</div>
+<p class="sb-checkin__close">Humming raises vagal tone measurably within minutes, which is why your body already does it when something feels good.</p>
 </div>
 </div>
 

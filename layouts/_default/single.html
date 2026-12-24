@@ -36,11 +36,17 @@
 
   {{- if .Content }}
   <div class="post-content">
-    {{- if not (.Param "disableAnchoredHeadings") }}
-    {{- partial "anchored_headings.html" .Content -}}
-    {{- else }}{{ .Content }}{{ end }}
+    {{- $c := .Content }}
+    {{- if not (.Param "disableAnchoredHeadings") }}{{ $c = partial "anchored_headings.html" .Content }}{{ end }}
+    {{- if eq .Section "posts" }}
+      {{- $ad := partial "ad_unit.html" "3734069012" }}
+      {{- if in $c "<h2" }}{{ $c = replace $c "<h2" (printf "%s<h2" $ad) 1 }}{{ else }}{{ $c = printf "%s%s" $c $ad }}{{ end }}
+    {{- end }}
+    {{- $c | safeHTML }}
   </div>
   {{- end }}
+
+  {{- if eq .Section "posts" }}{{ partial "ad_unit.html" "5369750165" }}{{ end }}
 
   <footer class="post-footer">
     {{- $tags := .Language.Params.Taxonomies.tag | default "tags" }}

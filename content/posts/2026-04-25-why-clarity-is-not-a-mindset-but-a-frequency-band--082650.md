@@ -123,3 +123,9 @@ The neural pathways that make Alpha Prime accessible just got a little wider. Th
 - when your nervous system stops optimizing
 - mathematical anchor for frequency work
 - why most people stay at baseline beta
+
+## Why does trying harder keep you mentally foggy?  
+Trying harder keeps you mentally foggy because effort reinforces the brain’s Beta frequency, which rewards rapid task-switching over depth, rather than allowing it to shift into the slower Alpha-Theta corridor where clarity emerges.
+
+## How can a 90-second exhale help reduce mental fog?  
+A 90-second exhale helps reduce mental fog by slowing your breathing to 6.5 breaths per minute, which activates the vagus nerve and shifts the brain’s oscillation from Beta toward Alpha, promoting relaxation and clarity.

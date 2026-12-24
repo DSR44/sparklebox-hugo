@@ -4,6 +4,21 @@
   "framework": null,
   "redirects": [
     {
+      "source": "/posts/2025/10/transmutational-alchemy-a-spiritual-transformation-journey/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/11/crystal-grids-for-intention-amplification/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/12/i-am-before-the-world-the-sparklebox-philosophy-of-perceptive-creation/",
+      "destination": "/posts/",
+      "permanent": true
+    },
+    {
       "source": "/posts/2026/08/how-to-recalibrate-starting-with-yourself/",
       "destination": "/the-reset/read/06-recalibrate/",
       "permanent": true

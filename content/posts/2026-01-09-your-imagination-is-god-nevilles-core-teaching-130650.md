@@ -8,7 +8,7 @@ tags:
   - "alchemy"
   - "consciousness"
   - "transformation"
-description: "Unlock Neville's core teaching that your imagination is God and learn how to harness its power to transform your reality effortlessly."
+description: "Neville's core teaching: imagination is God, and assuming the wish fulfilled is how it shapes your reality. What that actually means for daily life."
 cover:
   image: "/generic-post-images/cosmic-1.jpg"
   og_image: "/og/your-imagination-is-god-neville-s-core-teaching-og.jpg"

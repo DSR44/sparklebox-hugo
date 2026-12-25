@@ -66,16 +66,16 @@ title: "Welcome to the Sparklebox Sanctuary"
 <div class="sb-affirmation__scanlines" aria-hidden="true"></div>
 <div class="affirmation-header">
 <span class="sb-affirmation__eyebrow">Daily Nervous System Check-In</span>
-<h2>The Long Way Down</h2>
+<h2>The Floor Is Still There</h2>
 <span class="date">December 25, 2026</span>
 </div>
 <div class="sb-checkin__body">
-<p class="sb-checkin__hook">There&#x27;s a faint hum of tension behind your ears this morning—the kind that shows up when your body&#x27;s been running quiet alarms for days. Christmas Eve energy does that, even when nothing&#x27;s actually wrong.</p>
+<p class="sb-checkin__hook">Your feet haven&#x27;t touched the floor with any real pressure since you got out of bed—you&#x27;ve been floating through the morning on autopilot, half in your body, half in the to-do list.</p>
 <p class="sb-checkin__label">What your nervous system is doing</p>
-<p class="sb-checkin__science">Your vagus nerve is the main brake line between your brain and your heart. When it&#x27;s toned and responsive, your heart rate drops smoothly after stress instead of staying stuck at cruising altitude. The catch: you can&#x27;t talk yourself into braking. You have to go through the body—specifically the branches of the vagus that pass through your throat and ears.</p>
+<p class="sb-checkin__science">Your nervous system tracks safety through contact and pressure. Firm input on the soles of your feet activates mechanoreceptors that signal your brain you&#x27;re supported, which nudges you out of that low-grade alert state holiday mornings love to trigger.</p>
 <p class="sb-checkin__label">The reset · 60 seconds</p>
-<div class="sb-checkin__reset">Soften your gaze and let your eyes rest on something about six feet away. Now hum—low, lazy, like you can&#x27;t be bothered to finish the note—for one full exhale, about six seconds. Feel the vibration in your throat and behind your jaw. Do that four times. Between each hum, exhale through your mouth like you&#x27;re fogging a window. Total time: about 45 seconds. The vibration mechanically stimulates the vagal branches in your larynx—that&#x27;s not metaphor, that&#x27;s plumbing.</div>
-<p class="sb-checkin__close">Humming raises vagal tone measurably within minutes, which is why your body already does it when something feels good.</p>
+<div class="sb-checkin__reset">Soften your gaze and look down at your feet. Lift your right heel an inch, then set it down—slowly, letting the whole sole make contact. Left heel. Alternate for 30 seconds, about one heel per breath. Then press all ten toes into the floor for a slow five-count, release for five. Do two rounds. If you&#x27;re standing in a kitchen full of chaos, even better—the floor doesn&#x27;t care.</div>
+<p class="sb-checkin__close">Pressure through the feet measurably increases vagal tone within minutes, which is why this counts as a genuine nervous system reset, not just standing around.</p>
 </div>
 </div>
 

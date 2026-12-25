@@ -67,7 +67,7 @@ title: "Welcome to the Sparklebox Sanctuary"
 <div class="affirmation-header">
 <span class="sb-affirmation__eyebrow">Daily Nervous System Check-In</span>
 <h2>The Long Way Down</h2>
-<span class="date">December 24, 2026</span>
+<span class="date">December 25, 2026</span>
 </div>
 <div class="sb-checkin__body">
 <p class="sb-checkin__hook">There&#x27;s a faint hum of tension behind your ears this morning—the kind that shows up when your body&#x27;s been running quiet alarms for days. Christmas Eve energy does that, even when nothing&#x27;s actually wrong.</p>

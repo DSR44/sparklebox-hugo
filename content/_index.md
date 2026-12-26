@@ -66,16 +66,16 @@ title: "Welcome to the Sparklebox Sanctuary"
 <div class="sb-affirmation__scanlines" aria-hidden="true"></div>
 <div class="affirmation-header">
 <span class="sb-affirmation__eyebrow">Daily Nervous System Check-In</span>
-<h2>The Floor Is Still There</h2>
-<span class="date">December 25, 2026</span>
+<h2>Un-Dent Yourself</h2>
+<span class="date">December 26, 2026</span>
 </div>
 <div class="sb-checkin__body">
-<p class="sb-checkin__hook">Your feet haven&#x27;t touched the floor with any real pressure since you got out of bed—you&#x27;ve been floating through the morning on autopilot, half in your body, half in the to-do list.</p>
+<p class="sb-checkin__hook">Your ribs haven&#x27;t fully expanded since Tuesday—you&#x27;ve been breathing like someone bracing for a doorbell. Notice how shallow the top of your chest feels right now.</p>
 <p class="sb-checkin__label">What your nervous system is doing</p>
-<p class="sb-checkin__science">Your nervous system tracks safety through contact and pressure. Firm input on the soles of your feet activates mechanoreceptors that signal your brain you&#x27;re supported, which nudges you out of that low-grade alert state holiday mornings love to trigger.</p>
+<p class="sb-checkin__science">Your diaphragm and your stress response are wired together. When the diaphragm gets stiff and lazy from shallow breathing, your vagus nerve reads that as &quot;something&#x27;s still wrong&quot; and keeps you in low-grade alert mode. Moving the ribcage physically tells the nervous system regulation can happen again.</p>
 <p class="sb-checkin__label">The reset · 60 seconds</p>
-<div class="sb-checkin__reset">Soften your gaze and look down at your feet. Lift your right heel an inch, then set it down—slowly, letting the whole sole make contact. Left heel. Alternate for 30 seconds, about one heel per breath. Then press all ten toes into the floor for a slow five-count, release for five. Do two rounds. If you&#x27;re standing in a kitchen full of chaos, even better—the floor doesn&#x27;t care.</div>
-<p class="sb-checkin__close">Pressure through the feet measurably increases vagal tone within minutes, which is why this counts as a genuine nervous system reset, not just standing around.</p>
+<div class="sb-checkin__reset">Stand up. Soften your gaze. Reach your arms overhead and inhale through your nose for 4 counts, letting your ribs push wide—not your shoulders up. Exhale through your mouth for 6, arms floating down. Do this 4 times. On the last exhale, let your arms drop and hang heavy for a beat, letting your shoulders fall wherever they want.</div>
+<p class="sb-checkin__close">A full exhale triggers your vagus nerve to slow your heart rate within seconds—your body&#x27;s built-in brake pedal works even when everything else feels rushed.</p>
 </div>
 </div>
 

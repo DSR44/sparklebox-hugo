@@ -78,3 +78,9 @@ The neural pathways that make Alpha Prime accessible just got a little wider. Th
 - [how possibilities become reality](https://www.sparklebox.blog/posts/2026/03/how-a-possibility-becomes-a-reality-without-force/)
 - Bohm's hidden reality
 - how beliefs shape reality
+
+## What is Baseline Beta and how does it affect productivity?  
+Baseline Beta is a reactive scan-state inherited from modern environments like open-plan offices and algorithmic feeds, treating every input as a threat or opportunity. While it’s useful for avoiding danger, it’s ineffective for generating new ideas.
+
+## How does clarity create stillness?  
+Clarity creates stillness when the brain locks onto a novel problem it can solve, causing the limbic system to downshift naturally. This leads to physical relaxation and time dilation without forcing calm.

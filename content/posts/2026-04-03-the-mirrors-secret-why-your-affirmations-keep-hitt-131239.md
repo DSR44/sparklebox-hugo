@@ -32,7 +32,7 @@ faqs:
 ---
 The mirror never questions your worth. It simply reflects whatever you place before it, including those words you're supposed to say with conviction. But here's what nobody mentions about morning affirmations: they work best when nobody's watching, which should tell us everything about what's actually broken.
 
-## The Solitude Paradox
+## What is the Solitude Paradox?
 
 We whisper our worthiness in empty rooms because confidence has become a private performance. The modern self-help industry sells affirmations as a personal practice, something you do alone with your journal or reflection, as if believing in yourself were a secret shame. This isolation isn't accidental—it's the only context where these statements feel safe enough to attempt.
 
@@ -40,7 +40,7 @@ Your brain knows the difference between an affirmation and a conversation. When 
 
 The tragedy isn't that we doubt ourselves. It's that we've transformed self-belief into a solitary ritual, something practiced in the shadows of our actual lives. We've made confidence into a meditation instead of a relationship, a mantra instead of a response to being witnessed.
 
-## The Wrong Audience
+## What happens when you target the wrong audience?
 
 Here's what feels backwards but isn't: affirmations fail because you're saying them to yourself. The person who needs convincing isn't the one speaking—it's the one listening, and you've been both speaker and audience in an empty room. Real transformation happens when someone else holds up the mirror, not when you manufacture reflections in isolation.
 

@@ -127,3 +127,9 @@ Powered by the Constellation Compiler — deterministic mathematics that generat
 - [what reality looks like after](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-like-when-your-perception-has-been-mathematically-recalibrated/)
 - [what 528 Hz actually heals](https://www.sparklebox.blog/posts/2026/04/the-frequency-of-forgetting-what-528-hz-actually-heals/)
 - why clarity is a frequency band
+
+## What is high-beta brain activity and why does it make you tired?  
+High-beta brain activity, ranging between 18 and 30 Hz, is the hum of hypervigilance—scanning, comparing, and anticipating threat. It consumes roughly 25% more glucose than Alpha brain activity, which is why by 3 p.m., you feel not just tired but hollow.
+
+## How does the Pulse-Drop Protocol help calm the nervous system?  
+The Pulse-Drop Protocol involves counting seven heartbeats, then lengthening the exhale until the next beat arrives late, creating a 0.15 Hz downshift in the vagus nerve. This precise ratio of heart-rate variability to exhale length triggers Alpha brain activity, providing a fixed anchor for the nervous system.

@@ -83,3 +83,9 @@ The neural pathways that make Alpha Prime accessible just got a little wider. Th
 - [when you stop consuming clarity](https://www.sparklebox.blog/posts/2026/06/what-happens-when-you-stop-consuming-clarity-and-start-compiling-it/)
 - [what 528 Hz actually heals](https://www.sparklebox.blog/posts/2026/04/the-frequency-of-forgetting-what-528-hz-actually-heals/)
 - [stimulated vs elevated mind frequency](https://www.sparklebox.blog/posts/2026/04/the-difference-between-a-stimulated-mind-and-an-elevated-one-is-not-effort-it-is-frequency/)
+
+## What is hypofrontality?  
+Hypofrontality is a state where the prefrontal cortex, responsible for executive function, reduces its activity, leaving the limbic system unchecked and causing heightened emotional responses.
+
+## What is inhibitory control?  
+Inhibitory control is the act of naming a disturbance and releasing it, which creates a sense of space and is the first sign of Alpha Prime.

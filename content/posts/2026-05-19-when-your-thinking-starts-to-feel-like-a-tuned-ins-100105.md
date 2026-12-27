@@ -119,3 +119,9 @@ There is a mathematical structure behind every frequency shift you just experien
 - when thinking feels off-channel
 - [perception after frequency upgrade](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-like-when-your-perception-has-been-mathematically-recalibrated/)
 - [what theta state actually means](https://www.sparklebox.blog/posts/2026/04/theta-state-is-where-your-brain-stops-performing-and-starts-generating-here-is-what-that-actually-means/)
+
+## What happens when your brain drops below 10Hz?  
+When your brain drops below 10Hz, it stops optimizing and starts receiving. Your prefrontal cortex quiets, your default mode network activates, and the part of you that perceives comes online.
+
+## What is the difference between Baseline Beta and Alpha/Theta brain frequencies?  
+Baseline Beta is a reactive frequency characterized by rapid-fire, associative thoughts designed for scanning threats. Alpha and Theta are quieter frequencies where the brain synchronizes and starts to compose, making pattern recognition effortless.

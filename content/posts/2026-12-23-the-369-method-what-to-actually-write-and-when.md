@@ -61,9 +61,13 @@ And if you are starting from zero, the root practice is the morning page. One se
 
 The only tool you need is a notebook that stays open on your desk. I use a [Leuchtturm1917 dotted hardcover notebook](https://www.amazon.com/dp/B0BK9YLM3C?tag=manalbenjabeu-20) for exactly this: one page per day, three rounds, thirty-three days.
 
-## References
+## What are the references for this blog?
 
 - James W. Pennebaker and Sandra K. Beall's 1986 University of Texas study, which found that brief structured writing over consecutive days measurably affected wellbeing: [Confronting a traumatic event: toward an understanding of inhibition and disease](https://pubmed.ncbi.nlm.nih.gov/3742051/)
 - Neville Goddard, the mid-century lecturer whose teachings on assumption and present-tense imagining underpin much of modern manifestation writing: [Neville Goddard](https://en.wikipedia.org/wiki/Neville_Goddard)
 - The Liturgy of the Hours, the documented Christian tradition of prayer at fixed hours that this method quietly echoes: [Liturgy of the Hours](https://en.wikipedia.org/wiki/Liturgy_of_the_Hours)
 - Charles Duhigg's The Power of Habit, which popularized the cue-routine-reward habit loop that repeating an intention at fixed times builds on: [The Power of Habit](https://en.wikipedia.org/wiki/The_Power_of_Habit)
+
+## How does the 3-6-9 method work?
+
+The 3-6-9 method involves writing a chosen intention three times in the morning, six times in the afternoon, and nine times in the evening, repeating this cycle for 33 days to build a habit loop and focus attention on the intention.

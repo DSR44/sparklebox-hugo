@@ -1,5 +1,5 @@
 ---
-title: "How to Regulate Your Nervous System Quickly (5 Exercises Under 5 Minutes)"
+title: "Quick Nervous System Regulation: 5 Exercises Under 5 Minutes"
 date: 2026-12-23T00:17:49+00:00
 categories:
   - "Sparklebox Realm"
@@ -32,6 +32,7 @@ faqs:
   - q: "How long do these nervous system regulation exercises take to work?"
     a: "They work on the spot, not over weeks. Each one shifts the system within a minute or two, and the effect of the first one alone is usually enough to notice."
 draft: false
+slug: "how-to-regulate-your-nervous-system-quickly-5-exercises-under-5-minutes"
 ---
 
 
@@ -45,7 +46,7 @@ So let's invite it. Five doorways. Each one under five minutes. Each one real.
 
 {{< gift-box >}}
 
-## The first: the long exhale
+## What is the first technique involving a long exhale?
 
 Not deep breathing — that's the mistake everyone makes. Deep inhales can actually rev the system up. What settles a dysregulated nervous system is the exhale. Make it longer than the inhale. In for four, out for eight. Or in for three, out for six. Do it six times.
 
@@ -53,7 +54,7 @@ Here's why it works, in human language: your vagus nerve — the great wandering
 
 You don't have to believe in it. The nerve doesn't need your belief. It only needs the breath.
 
-## The second: cold water on the wrists
+## What is the second technique involving cold water on the wrists?
 
 Run the tap. Let it run cold. Hold your inner wrists under it for thirty seconds to a minute.
 

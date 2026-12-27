@@ -88,3 +88,9 @@ Somewhere in your body right now, there is a version of you already breathing at
 - when your nervous system stops optimising
 - clarity as a frequency band
 - [your brain's Baseline Beta frequency](https://www.sparklebox.blog/posts/2026/04/your-brain-is-operating-at-baseline-beta-frequency-and-you-probably-never-chose-the-upgrade/)
+
+## What is Baseline Beta?  
+Baseline Beta is the reactive, scanning, and performing frequency that feels like the default state of consciousness but is actually survival programming running the show.
+
+## How does Alpha Prime feel compared to Beta?  
+Alpha Prime feels like stepping off a plane into a climate that suits you perfectly, where your cells exhale before your mind catches up, whereas Beta manifests as tightness behind the eyes and shallow breathing.

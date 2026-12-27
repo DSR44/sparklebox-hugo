@@ -94,3 +94,9 @@ Something just changed in the way you process this sentence — and that shift h
 - when thinking feels like a tuned instrument
 - [when your body stops waiting](https://www.sparklebox.blog/posts/2026/04/the-quiet-collapse-when-your-body-stops-waiting-for-you/)
 - what neuroscience calls an elevated mind
+
+## What is Baseline Beta?  
+Baseline Beta is the default mental frequency where most people operate, characterized by reactive thinking, scanning for threats, and rehearsing the past or fearing the future.
+
+## How can you shift from Baseline Beta?  
+You can shift from Baseline Beta by noticing the frequency you're on and choosing to switch, such as through practices like a 3-second body scan to identify unnecessary tension.

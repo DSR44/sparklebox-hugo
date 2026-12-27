@@ -85,3 +85,9 @@ faqs:
     a: "Use a two-column method: list every catastrophic fear narrative on one side, and objective facts and past evidence on the other. This externalizes the anxious story and often reveals the intuitive pattern your mind already quietly recognizes."
   - q: "How do I practice trusting my intuition daily?"
     a: "Start with low-stakes choices: which shirt to wear, which route to walk. Keep a log of quiet gut feelings and their outcomes. This builds evidence and strengthens your ability to recognize intuition's signal when decisions matter more."
+
+## How can I tell if what I'm feeling is fear or intuition?  
+Fear pulls you into a hypothetical future or replays a painful past, often repeating dramatic scenarios, while intuition is present-tense and offers a single, calm nudge without a dramatic story attached.  
+
+## Why does my body react so strongly to fear?  
+Your amygdala, the brain's alarm center, floods your system with cortisol and adrenaline when it perceives a threat—real or imagined—causing physical reactions like increased heart rate and muscle tension.

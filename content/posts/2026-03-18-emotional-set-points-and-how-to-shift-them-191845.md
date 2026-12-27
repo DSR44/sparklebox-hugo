@@ -75,3 +75,9 @@ Emotional set points are like default settings on our emotional thermostat, dete
 
 ## How can we shift our emotional set points?  
 We can shift our emotional set points by practicing self-inquiry, changing our perceptions, reframing our beliefs, and acknowledging underlying patterns tied to specific memories or experiences.
+
+## Related reading
+
+- [The difference between fear and intuition: how to tell them ](https://www.sparklebox.blog/posts/2026/03/the-difference-between-fear-and-intuition-how-to-t/)
+- [Your Nervous System Knows How to Shift — Obstacles Stop It](https://www.sparklebox.blog/posts/2026/05/your-nervous-system-already-knows-how-to-make-this-shift-the-problem-is-everything-around-you-that-prevents-it/)
+- [High Performers Shift Reality Processing Beyond Meditation](https://www.sparklebox.blog/posts/2026/04/the-frequency-upgrade-how-high-performers-process-reality/)

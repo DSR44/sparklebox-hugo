@@ -115,3 +115,9 @@ The nervous system is designed to return to coherence through mechanisms like he
 
 ## What interrupts the body's natural cycle of coherence?  
 Modern culture, including scroll-speed, notification algorithms, 24-hour news cycles, and caffeine consumption, interrupts the body's cycle by resetting it every few seconds with external stimuli.
+
+## Related reading
+
+- [Your nervous system is not broken — it's recalibrating](https://www.sparklebox.blog/posts/2026/07/your-nervous-system-is-not-broken--its-recalibrati/)
+- [The Frequency Your Nervous System Hits Without Optimizing](https://www.sparklebox.blog/posts/2026/04/the-frequency-your-nervous-system-reaches-when-it-stops-optimising/)
+- [Somatic Resets: Quick Ways to Settle Your Nervous System, by](https://www.sparklebox.blog/posts/2026/12/somatic-resets-quick-ways-to-settle-your-nervous-system/)

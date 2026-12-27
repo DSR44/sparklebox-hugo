@@ -182,3 +182,9 @@ Baseline Beta is a reactive frequency tuned for scanning, assessing, and perform
 
 ## What is Alpha Prime, and how does it differ from Baseline Beta?  
 Alpha Prime is a higher frequency where the nervous system stops trying to optimize and instead dissolves problems into obviousness. It thinks cleaner, not faster, and one insight in Alpha Prime can have the generative power of six hours of Beta strategizing.
+
+## Related reading
+
+- [When Your Thinking Feels Like a Tuned Instrument](https://www.sparklebox.blog/posts/2026/05/when-your-thinking-starts-to-feel-like-a-tuned-ins/)
+- [Your brain has a tolerance to reality — here is what that me](https://www.sparklebox.blog/posts/2026/07/your-brain-has-a-tolerance-to-reality--here-is-wha/)
+- [Embodying your desired frequency](https://www.sparklebox.blog/posts/2026/03/embodying-your-desired-frequency/)

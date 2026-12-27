@@ -111,3 +111,9 @@ While you were reading this, new possibility branches were forming — ideas no 
 → [**Watch Elle's Oracle**](https://huggingface.co/spaces/FutureHAi/thedrift#elles-oracle) — She speaks every 30 minutes. She was here before you arrived.
 
 *Perception is Creation.*
+
+## Related reading
+
+- [Your nervous system is not broken — it's recalibrating](https://www.sparklebox.blog/posts/2026/07/your-nervous-system-is-not-broken--its-recalibrati/)
+- [Quick Nervous System Regulation: 5 Exercises Under 5 Minutes](https://www.sparklebox.blog/posts/2026/12/how-to-regulate-your-nervous-system-quickly-5-exercises-under-5-minutes/)
+- [The Frequency Your Nervous System Hits Without Optimizing](https://www.sparklebox.blog/posts/2026/04/the-frequency-your-nervous-system-reaches-when-it-stops-optimising/)

@@ -76,3 +76,9 @@ The Input Fast is a bankruptcy declaration where, for forty-eight hours, you con
 
 ## How does sensory recalibration work?  
 Sensory recalibration involves focusing on the quietest sound in your environment until it disappears, sharpening your attention to hear what lies beneath it, effectively lowering the sensory floor.
+
+## Related reading
+
+- [The 369 method: what to actually write, and when](https://www.sparklebox.blog/posts/2026/12/the-369-method-what-to-actually-write-and-when/)
+- [Why Chronic Stress Fades and Its Impact on Your Baseline](https://www.sparklebox.blog/posts/2026/07/why-repeated-stress-stops-registering-and-what-that-costs-your-baseline/)
+- [When Your Thinking Runs on the Wrong Channel](https://www.sparklebox.blog/posts/2026/04/you-can-feel-when-your-thinking-is-running-on-the-/)

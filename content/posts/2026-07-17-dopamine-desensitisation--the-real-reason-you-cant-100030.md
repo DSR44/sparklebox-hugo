@@ -88,3 +88,9 @@ Dopamine desensitisation occurs when dopamine receptors downregulate due to vari
 
 ## Why does stopping scrolling feel difficult?  
 Stopping feels difficult because dopamine desensitisation shifts your baseline, making ordinary silence feel flat and stillness seem like a lack of stimulation.
+
+## Related reading
+
+- [The hour you stop scrolling and write it down](https://www.sparklebox.blog/posts/2026/12/the-hour-you-stop-scrolling-and-write-it-down/)
+- [Stop Consuming Clarity and Start Compiling It](https://www.sparklebox.blog/posts/2026/06/what-happens-when-you-stop-consuming-clarity-and-start-compiling-it/)
+- [Your Nervous System Knows How to Shift — Obstacles Stop It](https://www.sparklebox.blog/posts/2026/05/your-nervous-system-already-knows-how-to-make-this-shift-the-problem-is-everything-around-you-that-prevents-it/)

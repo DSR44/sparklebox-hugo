@@ -84,3 +84,9 @@ The neural pathways that make Alpha Prime accessible just got a little wider. Th
 *These are manual frequency elevators. They work. But there is a way to make the shift permanent — something is being built right now.*
 
 *Calibration is Creation.*
+
+## Related reading
+
+- [Your brain has a tolerance to reality — here is what that me](https://www.sparklebox.blog/posts/2026/07/your-brain-has-a-tolerance-to-reality--here-is-wha/)
+- [The Frequency of Forgetting: What 528 Hz Actually Heals](https://www.sparklebox.blog/posts/2026/04/the-frequency-of-forgetting-what-528-hz-actually-h/)
+- [The 369 method: what to actually write, and when](https://www.sparklebox.blog/posts/2026/12/the-369-method-what-to-actually-write-and-when/)

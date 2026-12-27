@@ -101,3 +101,9 @@ The shortest route to the right frequency is to stop straining and instead antic
 ## Why Does Clarity Arrive Differently Than Expected?
 
 Clarity arrives when you stop treating your nervous system like a vending machine and stop forcing affirmations, allowing your brain to conserve energy and shift to a more natural state.
+
+## Related reading
+
+- [Your Brain Stays at Baseline Beta Frequency Without Upgrade](https://www.sparklebox.blog/posts/2026/04/your-brain-is-operating-at-baseline-beta-frequency-and-you-probably-never-chose-the-upgrade/)
+- [Where Deterministic Math Meets Consciousness](https://www.sparklebox.blog/posts/2026/05/the-equation-nobody-in-wellness-talks-about-where-/)
+- [Your Perception Has a Deterministic Structure—See the Equati](https://www.sparklebox.blog/posts/2026/06/your-perception-has-a-deterministic-structure-and-once-you-see-the-equation-you-cannot-go-back-to-guessing/)

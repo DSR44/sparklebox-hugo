@@ -65,3 +65,9 @@ The main problem with constant scrolling is that it dulls your perception, makin
 
 ## How can writing help improve self-perception?  
 Writing helps improve self-perception by allowing you to externalize your thoughts, making them visible and easier to examine, which shifts your lens of understanding and helps you question your assumptions.
+
+## Related reading
+
+- [Dopamine Desensitisation: Why You Can’t Stop Scrolling](https://www.sparklebox.blog/posts/2026/07/dopamine-desensitisation-the-real-reason-you-cant-stop-scrolling/)
+- [Stop Consuming Clarity and Start Compiling It](https://www.sparklebox.blog/posts/2026/06/what-happens-when-you-stop-consuming-clarity-and-start-compiling-it/)
+- [The 369 method: what to actually write, and when](https://www.sparklebox.blog/posts/2026/12/the-369-method-what-to-actually-write-and-when/)

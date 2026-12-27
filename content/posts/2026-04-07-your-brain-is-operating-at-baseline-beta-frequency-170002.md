@@ -66,3 +66,9 @@ Beta frequency is the brain’s factory setting, shaped by external pressures li
 
 ## How can I shift from Beta to Alpha?  
 Start by setting a timer for ninety seconds, closing your eyes, and counting your thoughts without trying to stop them; this practice helps Alpha creep in by quieting the Beta hum.
+
+## Related reading
+
+- [The Frequency Your Nervous System Hits Without Optimizing](https://www.sparklebox.blog/posts/2026/04/the-frequency-your-nervous-system-reaches-when-it-stops-optimising/)
+- [How to Identify Your Current Cognitive Frequency Without Tec](https://www.sparklebox.blog/posts/2026/05/how-to-tell-your-cognitive-frequency-without-tech/)
+- [Embodying your desired frequency](https://www.sparklebox.blog/posts/2026/03/embodying-your-desired-frequency/)

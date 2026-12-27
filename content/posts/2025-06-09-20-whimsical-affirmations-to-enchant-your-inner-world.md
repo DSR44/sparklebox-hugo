@@ -124,3 +124,8 @@ Let Sparklebox deliver it to your soul — with daily affirmations, gentle heali
 
 🎩💌 **Subscribe now and step into your morning with magic.**
 *It only takes a moment — but the joy lingers all day.*
+## Related reading
+
+- [Mirror Secret: Why Your Affirmations Hit a Wall](https://www.sparklebox.blog/posts/2026/04/the-mirrors-secret-why-your-affirmations-keep-hitt/)
+- [Embodying your desired frequency](https://www.sparklebox.blog/posts/2026/03/embodying-your-desired-frequency/)
+- [Your imagination is God: Neville's core teaching](https://www.sparklebox.blog/posts/2026/01/your-imagination-is-god-nevilles-core-teaching/)

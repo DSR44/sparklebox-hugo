@@ -4,6 +4,11 @@
   "framework": null,
   "redirects": [
     {
+      "source": "/posts/2026/12/one-tone.-one-strike.-the-room-changes./",
+      "destination": "/posts/2026/12/one-tone-one-strike-the-room-changes/",
+      "permanent": true
+    },
+    {
       "source": "/posts/2025/10/transmutational-alchemy-a-spiritual-transformation-journey/",
       "destination": "/posts/",
       "permanent": true

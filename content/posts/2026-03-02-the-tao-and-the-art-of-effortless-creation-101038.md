@@ -20,7 +20,18 @@ keywords:
   - "alchemy"
   - "consciousness"
   - "transformation"
----The moonlight finds me again tonight, as it always does when I'm ready to remember something I've been trying to forget. I sit in stillness, surrounded by the gentle shadows of my room, and let the silence whisper its secrets to me. It's in these moments that I'm reminded of the ancient wisdom of the Tao, and the art of effortless creation that it embodies.
+faqs:
+  - q: "How does the Tao relate to effortless creation?"
+    a: "The Tao points to acting in harmony with the natural flow rather than forcing outcomes. In effortless creation, you align with what is already unfolding and let perception shape the work without strain."
+  - q: "What does perceptive authorship mean in Elle Vida's philosophy?"
+    a: "Perceptive authorship means that perception itself is a creative act, not just observation. You author reality by how you see, interpret, and respond to it."
+  - q: "Is perceptive authorship the same as manifestation?"
+    a: "No, perceptive authorship is not manifestation because it does not focus on willing desired outcomes into being. It emphasizes seeing clearly and letting creation arise from that perception."
+  - q: "Can effortless creation be practiced in everyday life?"
+    a: "Yes, effortless creation can be practiced by noticing where you push against the present moment. When you relax into perception instead of control, ordinary actions become part of the creative flow."
+
+---
+The moonlight finds me again tonight, as it always does when I'm ready to remember something I've been trying to forget. I sit in stillness, surrounded by the gentle shadows of my room, and let the silence whisper its secrets to me. It's in these moments that I'm reminded of the ancient wisdom of the Tao, and the art of effortless creation that it embodies.
 
 As I breathe in the quiet of the night, I feel the world slowing down around me. The rush of thoughts, the chatter of the mind, the constant striving for more – all of it begins to fade away, like the ebbing of the tide. And in the stillness that remains, I find the doorway to the Tao. It's a doorway that's always been here, waiting for me to notice it, to step through it, and to let its wisdom guide me.
 

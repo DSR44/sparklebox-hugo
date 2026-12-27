@@ -66,16 +66,16 @@ title: "Welcome to the Sparklebox Sanctuary"
 <div class="sb-affirmation__scanlines" aria-hidden="true"></div>
 <div class="affirmation-header">
 <span class="sb-affirmation__eyebrow">Daily Nervous System Check-In</span>
-<h2>Un-Dent Yourself</h2>
-<span class="date">December 26, 2026</span>
+<h2>The Sunday Preload</h2>
+<span class="date">December 27, 2026</span>
 </div>
 <div class="sb-checkin__body">
-<p class="sb-checkin__hook">Your ribs haven&#x27;t fully expanded since Tuesday—you&#x27;ve been breathing like someone bracing for a doorbell. Notice how shallow the top of your chest feels right now.</p>
+<p class="sb-checkin__hook">Your jaw is already set for the week before it started—notice how your teeth aren&#x27;t quite touching, but they&#x27;re ready to.</p>
 <p class="sb-checkin__label">What your nervous system is doing</p>
-<p class="sb-checkin__science">Your diaphragm and your stress response are wired together. When the diaphragm gets stiff and lazy from shallow breathing, your vagus nerve reads that as &quot;something&#x27;s still wrong&quot; and keeps you in low-grade alert mode. Moving the ribcage physically tells the nervous system regulation can happen again.</p>
+<p class="sb-checkin__science">Your nervous system doesn&#x27;t wait for Monday to start bracing. It runs something called anticipatory stress—cortisol rises hours before the event you&#x27;re dreading, which is why Sunday morning can feel heavier than an actual workday. Your body is solving a problem that hasn&#x27;t happened yet, and paying full price for it.</p>
 <p class="sb-checkin__label">The reset · 60 seconds</p>
-<div class="sb-checkin__reset">Stand up. Soften your gaze. Reach your arms overhead and inhale through your nose for 4 counts, letting your ribs push wide—not your shoulders up. Exhale through your mouth for 6, arms floating down. Do this 4 times. On the last exhale, let your arms drop and hang heavy for a beat, letting your shoulders fall wherever they want.</div>
-<p class="sb-checkin__close">A full exhale triggers your vagus nerve to slow your heart rate within seconds—your body&#x27;s built-in brake pedal works even when everything else feels rushed.</p>
+<div class="sb-checkin__reset">Sit however you&#x27;re sitting. Soften your gaze toward the middle distance. Place one hand flat on your chest, one on your belly. Inhale through your nose for a count of 4, letting the bottom hand move before the top one. Exhale through pursed lips—like cooling soup—for a count of 8. Do six rounds. On the last exhale, let your shoulders drop one inch further than they think they can. This extended exhale shifts you into parasympathetic mode by signaling safety through the vagus nerve—a fast, reliable nervous system reset.</div>
+<p class="sb-checkin__close">Exhales longer than inhales slow your heart rate within about 30 seconds—that&#x27;s not mindset, that&#x27;s plumbing.</p>
 </div>
 </div>
 

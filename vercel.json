@@ -4,6 +4,16 @@
   "framework": null,
   "redirects": [
     {
+      "source": "/reset",
+      "destination": "/posts/2026/12/how-to-regulate-your-nervous-system-quickly-5-exercises-under-5-minutes/",
+      "statusCode": 301
+    },
+    {
+      "source": "/reset/",
+      "destination": "/posts/2026/12/how-to-regulate-your-nervous-system-quickly-5-exercises-under-5-minutes/",
+      "statusCode": 301
+    },
+    {
       "source": "/posts/2026/12/one-tone.-one-strike.-the-room-changes./",
       "destination": "/posts/2026/12/one-tone-one-strike-the-room-changes/",
       "permanent": true

@@ -4569,3 +4569,6 @@ a.freq-post-card:hover .freq-post-arrow {
 /* ad boxes (2026-12-24): contained, on-brand, labelled */
 .ad-box{margin:2rem 0;padding:.9rem;border:1px solid rgba(99,102,241,.2);border-radius:14px;background:rgba(15,23,42,.4)}
 .ad-box__label{display:block;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:#8b9cb3;margin-bottom:.6rem;text-align:center}
+
+/* ad box: stays hidden until the ad actually fills (no bare "Advertisement" label) */
+.ad-box[hidden]{display:none !important}

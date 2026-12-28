@@ -23,6 +23,8 @@ She didn't win anything. She built it. And the thing she built isn't a personali
 
 That's the part nobody tells you. "Calm" isn't a trait you're issued at birth. It's a state your body returns to when it has learned the way back. Which means it's trainable, and it means the woman who feels like a live wire tonight can be the calm one by spring.
 
+{{< gift-box >}}
+
 ## What actually makes someone the calm one?
 
 Not the absence of feeling. The calm one is not numb — she feels everything you do, and she still has a body that doesn't treat every surprise as a threat. That's the whole difference. Her nervous system predicts, checks, and moves on. Yours predicts, panics, and rehearses the disaster for three hours.

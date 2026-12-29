@@ -31,9 +31,9 @@ faqs:
 
 You know her. She's the one the room settles around. When the plan falls apart, she's the person everyone turns to, and she doesn't even look like she's doing anything. You've probably called her "naturally calm," the way you'd say someone was simply born lucky.
 
-She wasn't born lucky. She built it. And the thing she built isn't a personality — it's a nervous system that has been taught, slowly, that it is safe.
+She wasn't born lucky. She built it. And what she built isn't a personality — it's a nervous system that has been taught, slowly, that it is safe.
 
-That's the part nobody tells you. "Calm" isn't a trait you're issued at birth. It's a state your body returns to when it has learned the way back. Which means it's trainable, and it means the woman who feels like a live wire tonight can be the calm one by spring.
+Nobody tells you this: "Calm" isn't a trait you're issued at birth. It's a state your body returns to when it has learned the way back. Which means it's trainable, and it means the woman who feels like a live wire tonight can be the calm one by spring.
 
 If you're reading this, you probably know the other side of her. The reply you write at eleven at night that you'd never say out loud. The Thursday you snap at someone who didn't earn it. The hour you lose rehearsing a conversation that already happened. That's what a nervous system that never comes back down costs you. The lost sleep is the smaller part. The bigger part is the belief that any of this can change.
 
@@ -59,7 +59,7 @@ I spent years trying to feel calm, and the harder I tried, the more I sat there 
 
 This is the one I do, and it's the one I'd hand you first because it fits inside a day that has no room in it.
 
-Sit down. Let your hands rest where they are. Breathe in for four, out for eight — and make the exhale the whole point, because the long exhale is the part that flips the switch. The inhale is not the medicine. The exhale is.
+Sit down. Let your hands rest where they are. Breathe in for four, out for eight — and make the exhale the whole point, because the long exhale is what flips the switch. The inhale is not the medicine. The exhale is.
 
 Six rounds. That's it. It takes about a minute, and you can do it in a parked car, in a bathroom at work, or on the edge of a bed before you sleep. By the fourth exhale most women notice their shoulders have dropped without being asked to.
 

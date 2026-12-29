@@ -29,9 +29,9 @@ faqs:
     a: "Longer than a weekend, shorter than you fear. The first minute works tonight — you'll feel the exhale land. But becoming the calm one is the minute, repeated, until it stops being a practice and starts being a default. Most women feel the shift in how they handle one hard moment within a few weeks. The identity follows the repetition."
 ---
 
-You know her. She's the one the room settles around. When the plan falls apart, she's the person everyone turns to, and she doesn't even look like she's doing anything. You've probably called her "naturally calm," the way people say it about someone who won the lottery.
+You know her. She's the one the room settles around. When the plan falls apart, she's the person everyone turns to, and she doesn't even look like she's doing anything. You've probably called her "naturally calm," the way you'd say someone was simply born lucky.
 
-She didn't win anything. She built it. And the thing she built isn't a personality — it's a nervous system that has been taught, slowly, that it is safe.
+She wasn't born lucky. She built it. And the thing she built isn't a personality — it's a nervous system that has been taught, slowly, that it is safe.
 
 That's the part nobody tells you. "Calm" isn't a trait you're issued at birth. It's a state your body returns to when it has learned the way back. Which means it's trainable, and it means the woman who feels like a live wire tonight can be the calm one by spring.
 

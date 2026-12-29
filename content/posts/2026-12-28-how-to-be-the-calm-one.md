@@ -35,6 +35,8 @@ She didn't win anything. She built it. And the thing she built isn't a personali
 
 That's the part nobody tells you. "Calm" isn't a trait you're issued at birth. It's a state your body returns to when it has learned the way back. Which means it's trainable, and it means the woman who feels like a live wire tonight can be the calm one by spring.
 
+If you're reading this, you probably know the other side of her. The reply you write at eleven at night that you'd never say out loud. The Thursday you snap at someone who didn't earn it. The hour you lose rehearsing a conversation that already happened. That's what a nervous system that never comes back down costs you. The lost sleep is the smaller part. The bigger part is the belief that any of this can change.
+
 {{< gift-box >}}
 
 ## What actually makes someone the calm one?
@@ -50,6 +52,8 @@ Here's what I've watched in the women I know who carry that steadiness: they all
 One of them breathes out longer than she breathes in, on the walk to her car. One puts a hand flat on her chest in the lift. One strikes a bowl and listens until the sound disappears. None of it looks impressive. All of it is doing the same work: telling a nervous system, in its own language, that the danger has passed.
 
 That's what regulation is. Not a feeling you chase. A signal you give the body, over and over, until it believes you.
+
+I spent years trying to feel calm, and the harder I tried, the more I sat there watching myself for signs of it. What changed was the order. I stopped reaching for the feeling and started giving my body the signal first. One exhale, then another, until the body caught up to the idea.
 
 ## The 60-second reset
 

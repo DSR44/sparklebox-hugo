@@ -90,6 +90,11 @@ copyright = "© Elle Vida · Sparklebox — Perception is Creation"
     weight = 10
 
   [[menu.main]]
+    name = "From the Maker"
+    url = "/from-the-maker/"
+    weight = 11
+
+  [[menu.main]]
     name = "The Drift & Oracle"
     url = "https://huggingface.co/spaces/FutureHAi/thedrift"
     weight = 11

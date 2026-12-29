@@ -1,5 +1,6 @@
 ---
-title: "How to Be the Calm One: Tips and Practices for Daily Regulation"
+title: "How to Be the Calm One"
+title_locked: true
 slug: "how-to-be-the-calm-one"
 date: 2026-12-28
 draft: false

@@ -61,38 +61,38 @@ copyright = "© Elle Vida · Sparklebox — Perception is Creation"
   [[menu.main]]
     name = "The Path"
     url = "/the-path/"
-    weight = 7
+    weight = 8
 
   [[menu.main]]
     name = "The Map"
     url = "/frequency-upgrade/"
-    weight = 8
+    weight = 9
 
   [[menu.main]]
     name = "Bazaar"
     url = "/the-sparkle-bazaar/"
-    weight = 9
+    weight = 10
 
   # Tools & more (dropdown)
   [[menu.main]]
     name = "Book of Hours"
     url = "/categories/the-book-of-hours/"
-    weight = 9
+    weight = 10
 
   [[menu.main]]
     name = "Quiet Hour"
     url = "/categories/tools-of-the-quiet-hour/"
-    weight = 9
+    weight = 10
 
   [[menu.main]]
     name = "The Reset"
     url = "/adaptation-protocol/"
-    weight = 10
+    weight = 11
 
   [[menu.main]]
     name = "From the Maker"
     url = "/from-the-maker/"
-    weight = 11
+    weight = 7
 
   [[menu.main]]
     name = "The Drift & Oracle"

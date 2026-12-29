@@ -36,6 +36,8 @@ We blend neuroscience, sacred geometry, anticipation theory, and AI automation i
 
 Elle Vida is a writer, perception architect, and creator of Sparklebox — building the bridge between ancient inner work and futuristic automation.
 
+For the story behind it, in her own words: **[From the Maker →](/from-the-maker/)**.
+
 **Mission:** Help seekers shift cognitive frequency and reclaim authorship over perception.
 
 **Voice:** Precise, mystical, exclusive — never generic wellness.

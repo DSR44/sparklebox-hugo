@@ -44,6 +44,8 @@ Your nervous system is not a mood. It's a [frequency setting](/posts/2026/04/cla
 
 So let's invite it. Five doorways. Each one under five minutes. Each one real.
 
+In short: a dysregulated nervous system can be settled in under five minutes, through the body, with no equipment. The five exercises below are a long exhale, cold water on the inner wrists, orienting your eyes around the room, humming, and five minutes of attention on one physical sensation.
+
 {{< gift-box >}}
 
 ## What is the first technique involving a long exhale?

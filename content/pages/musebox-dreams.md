@@ -11,6 +11,8 @@ aliases:
 
 *Open the portal. Receive the whisper. Let creativity bloom in dreamlight.*
 
+The MuseBox is a free daily ritual from Sparklebox: one mantra, one short visualization, and two image prompts, refreshed every morning — for journaling, AI art, and two quiet minutes before the day starts.
+
 ## Today's MuseBox Drop
 **December 28, 2026**
 

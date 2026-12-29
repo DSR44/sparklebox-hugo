@@ -80,3 +80,9 @@ faqs:
 - [Embodying your desired frequency](https://www.sparklebox.blog/posts/2026/03/embodying-your-desired-frequency/)
 - [Mirror Secret: Why Your Affirmations Hit a Wall](https://www.sparklebox.blog/posts/2026/04/the-mirrors-secret-why-your-affirmations-keep-hitt/)
 - [Your nervous system is not broken — it's recalibrating](https://www.sparklebox.blog/posts/2026/07/your-nervous-system-is-not-broken--its-recalibrati/)
+
+## How does imagination shape reality?  
+Neville teaches that imagination is the bridge between inner thoughts and outer experiences, planting seeds in your consciousness that grow into your lived reality.
+
+## What is the role of assumption in Neville’s philosophy?  
+Assumption is the cornerstone of Neville’s teachings, requiring you to embody the feeling of your desire being true, which aligns you with its reality.

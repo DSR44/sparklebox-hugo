@@ -93,3 +93,9 @@ A: Yes, because anxiety is often fueled by your perception of a situation, not t
 • [Mathematically recalibrating your perception](https://www.sparklebox.blog/posts/2026/06/after-the-frequency-upgrade-what-reality-looks-like-when-your-perception-has-been-mathematically-recalibrated/)  
 
 © 2026 Sparklebox | Written by Elle Vida
+
+## How Does the Anxiety Loop Work, and How Can We Break It?  
+A 2005 study by Proksch et al. found that mindfulness practices can significantly reduce activity in the brain’s default mode network (DMN), which is responsible for rumination and self-referential thinking. When the DMN quiets down, the nervous system shifts from high alert to calm, breaking the cycle of anxiety.  
+
+## What Practices Can Help Break the Anxiety Loop?  
+Mindfulness meditation and journaling are effective practices. Mindfulness involves observing thoughts with curiosity and kindness, calming the nervous system, while journaling helps process and release anxious thoughts through cognitive reframing.

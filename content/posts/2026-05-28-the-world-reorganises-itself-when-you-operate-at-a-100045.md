@@ -95,3 +95,9 @@ Let the body listen for the cue it has been waiting for.
 - [when the world feels heavy](https://www.sparklebox.blog/posts/2025/07/when-the-world-feels-heavy-let-the-whimsy-clouds-hold-you/)
 - [perception's deterministic structure](https://www.sparklebox.blog/posts/2026/06/your-perception-has-a-deterministic-structure-and-once-you-see-the-equation-you-cannot-go-back-to-guessing/)
 - the frequency beyond optimizing
+
+## What is Alpha Prime?  
+Alpha Prime is when the Alpha state becomes the resting state, allowing patterns previously unseen to emerge as the brain shifts out of habitual threat and scarcity scanning.  
+
+## How can I begin calibrating Alpha Prime?  
+You can start by practicing the 3-Breath Drop, Sensory Triangulation, or Forward-Looking Curiosity exercises, which help nudge the brain toward Alpha and introduce deliberate novelty.

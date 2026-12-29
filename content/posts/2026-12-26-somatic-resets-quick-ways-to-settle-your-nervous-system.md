@@ -1,5 +1,5 @@
 ---
-title: "Somatic Resets: Quick Ways to Settle Your Nervous System, by State"
+title: "Somatic Resets: Quick Ways to Calm Your Nervous System by State"
 date: 2026-12-26T15:00:00+00:00
 categories:
   - "Sparklebox Realm"
@@ -32,6 +32,7 @@ faqs:
   - q: "Can I do a somatic reset anywhere?"
     a: "Yes. The three practices here need nothing you do not already have — your own breath, cold water, and something heavy to wrap yourself in."
 draft: false
+slug: "somatic-resets-quick-ways-to-settle-your-nervous-system-by-state"
 ---
 
 The kettle clicks off. Steam curls toward the window and the light in the room has gone that late-afternoon grey — the kind that makes everything look slightly unfinished, including you. Your tea is going cold on the counter. You've picked up your phone twice and put it down without reading anything. Your shoulders are somewhere near your ears and you didn't decide that. Nobody decided that.
@@ -54,7 +55,7 @@ So here are the ones I actually use. Not rituals for a perfect morning. Resets f
 
 {{< gift-box >}}
 
-## The first reset: the long exhale
+## What is the significance of the first reset as a long exhale?
 
 It deserves more respect than it gets. Inhale through the nose for a count of four. Exhale for a count of eight. The magic is not in the numbers — it's in the ratio. When the exhale is longer than the inhale, the vagus nerve reads it as safety and slows the heart within a few cycles. Do this five or six times. Not as a performance. As a message. You are not trying to feel calm; you are telling the body what time it is. The calm is downstream. It arrives on its own.
 

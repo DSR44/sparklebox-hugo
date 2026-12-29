@@ -1,5 +1,5 @@
 ---
-title: "How to Be the Calm One"
+title: "How to Be the Calm One: Tips and Practices for Daily Regulation"
 slug: "how-to-be-the-calm-one"
 date: 2026-12-28
 draft: false
@@ -15,6 +15,17 @@ cover:
   image: "/generic-post-images/alchemy-4.webp"
   og_image: "/og/how-to-be-the-calm-one-og.jpg"
   alt: "How to Be the Calm One"
+faqs:
+  - q: "What actually makes someone the calm one?"
+    a: "Not the absence of feeling. The calm one is not numb — she feels everything you do, and she still has a body that doesn't treat every surprise as a threat. That's the whole difference. Her nervous system predicts, checks, and moves on. Yours predicts, panics, and rehearses the disaster for three hours."
+  - q: "Why the calm one usually does this one thing"
+    a: "Here's what I've watched in the women I know who carry that steadiness: they all have some small, boring, repeated practice that returns them to their body. Not a wellness routine with seventeen steps. One thing."
+  - q: "What the calm one does in the moment it matters"
+    a: "Picture the text that would normally take your whole evening. The one that lands mid-afternoon and starts the spiral before you've even finished reading it."
+  - q: "What the calm one stops doing"
+    a: "She stops trying to feel calm. That's the first thing, and it's the one that trips everyone up. Chasing calm is a stress response wearing a nice outfit — you're scanning yourself for a problem, and the scanning is the problem."
+  - q: "How long does it take to become her?"
+    a: "Longer than a weekend, shorter than you fear. The first minute works tonight — you'll feel the exhale land. But becoming the calm one is the minute, repeated, until it stops being a practice and starts being a default. Most women feel the shift in how they handle one hard moment within a few weeks. The identity follows the repetition."
 ---
 
 You know her. She's the one the room settles around. When the plan falls apart, she's the person everyone turns to, and she doesn't even look like she's doing anything. You've probably called her "naturally calm," the way people say it about someone who won the lottery.

@@ -66,3 +66,9 @@ As an Amazon Associate I earn from qualifying purchases.
 → [Browse the category](/categories/tools-of-the-quiet-hour/)
 
 *Perception is Creation.*
+
+## What does the frosted quartz singing bowl sound like?  
+The frosted quartz singing bowl has a slightly grainier, softer voice than polished crystal, described as less bell-like and more breath-like, inviting presence rather than startling it.
+
+## How does the singing bowl affect the room's atmosphere?  
+When struck, the bowl's tone fills the room like warm water filling a bath, creating a center of gravity where other noises either harmonize or fall away, allowing the listener to become the room's center too.

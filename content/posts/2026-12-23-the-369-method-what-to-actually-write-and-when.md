@@ -14,6 +14,11 @@ params:
   hour: 2
   eyebrow: "THE WRITTEN WORD"
   pinterest: "/pinterest-images/book-of-hours-02-369-method.jpg"
+faqs:
+  - q: "What are the references for this blog?"
+    a: "- James W. Pennebaker and Sandra K. Beall's 1986 University of Texas study, which found that brief structured writing over consecutive days measurably affected wellbeing: Confronting a traumatic event: toward an understanding of inhibition and disease - Neville Goddard, the mid-century lecturer whose teachings on assumption and present-tense imagining underpin much of modern manifestation writing:"
+  - q: "How does the 3-6-9 method work?"
+    a: "The 3-6-9 method involves writing a chosen intention three times in the morning, six times in the afternoon, and nine times in the evening, repeating this cycle for 33 days to build a habit loop and focus attention on the intention."
 ---
 *THE WRITTEN WORD*
 

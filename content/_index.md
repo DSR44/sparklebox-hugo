@@ -66,16 +66,16 @@ title: "Welcome to the Sparklebox Sanctuary"
 <div class="sb-affirmation__scanlines" aria-hidden="true"></div>
 <div class="affirmation-header">
 <span class="sb-affirmation__eyebrow">Daily Nervous System Check-In</span>
-<h2>The Monday Spike Is Chemistry, Not Character</h2>
-<span class="date">December 28, 2026</span>
+<h2>Tuesday Neck Drop</h2>
+<span class="date">December 29, 2026</span>
 </div>
 <div class="sb-checkin__body">
-<p class="sb-checkin__hook">Your shoulders have been creeping toward your ears since before you even opened your eyes—you&#x27;re bracing for a week that hasn&#x27;t started yet.</p>
+<p class="sb-checkin__hook">There&#x27;s a spot at the base of your skull where your head has been quietly gripping all morning. Notice how it resists when you let your head tip forward even slightly.</p>
 <p class="sb-checkin__label">What your nervous system is doing</p>
-<p class="sb-checkin__science">Cortisol follows a natural curve: it surges within the first hour of waking to get you moving, and Mondays amplify that spike because your brain anticipates demand. The problem isn&#x27;t the spike—it&#x27;s that stress keeps you breathing high and shallow, which tells your vagus nerve the threat is real and keeps the cortisol flowing.</p>
+<p class="sb-checkin__science">Your vagus nerve runs right through that area—it&#x27;s the main branch of your parasympathetic system, the one that slows your heart rate and tells your body the threat has passed. When it&#x27;s compressed or tense, your body keeps a low-grade alarm running even when nothing&#x27;s wrong. Gentle pressure there is one of the fastest forms of nervous system regulation available.</p>
 <p class="sb-checkin__label">The reset · 60 seconds</p>
-<div class="sb-checkin__reset">Soften your gaze down toward the floor. Inhale through your nose for a count of 4. Exhale slowly through pursed lips—like you&#x27;re cooling soup—for a count of 8. Do this five rounds. On the last exhale, let your shoulders drop an inch on purpose. Don&#x27;t rush the exhale; the length is the whole point.</div>
-<p class="sb-checkin__close">Your heart rate begins dropping within the first 30 seconds of an extended exhale—that&#x27;s not mindset, that&#x27;s the vagus nerve doing its job.</p>
+<div class="sb-checkin__reset">Keep your eyes open and soften your gaze. Let your chin drop toward your chest, then let your head get heavy—no pushing, just gravity. Interlace your fingers and rest them behind your head so the weight hangs into your hands. Breathe out slowly through a hummed &quot;hmm&quot; for a 5-second exhale, then breathe in for 4. Do this for 6 rounds. You&#x27;ll feel the base of the skull widen a little. That&#x27;s the signal.</div>
+<p class="sb-checkin__close">Your vagus nerve carries more information from your body to your brain than the other way around—give it a better message and your brain recalculates.</p>
 </div>
 </div>
 

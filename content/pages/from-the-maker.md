@@ -16,7 +16,7 @@ description: "Manal, the person behind Sparklebox — why this space exists, and
 
 <div class="sb-prose">
 
-If you've been deep in the manifestation space, or the spiritual space, and you've tried all of it — some of it worked, and most of the time you still can't hold an affirmation or bring into your life the thing you actually want — then this space is for you.
+If you've been deep in the manifestation space, or the spiritual space, and you've tried all of it — some of it worked, and most of the time you still can't hold an affirmation or bring into your life the thing you actually want — you're the reason I built this.
 
 Hi, my name is Manal.
 
@@ -26,7 +26,7 @@ Instead of making my body, my looks, my outer expression the centre of everythin
 
 What started as an idea grew into a system. I began to build my own foundations, theories of how our world actually functions. They go deeper than the usual advice. Deep enough to explain **why** everything that exists already exists within you, and **why** you are the creator of your reality.
 
-That why matters more than the how. Once you understand the why, you can practise the how with confidence and alignment, instead of hoping a technique works.
+The why is the part that holds. The how is only the part you can see. Once you understand the why, you stop hoping a technique works. You calibrate.
 
 Here's what I mean by perception. Something only becomes real to you when you can perceive it. The perception is what makes it real, and it was already real the moment you perceived it.
 
@@ -36,7 +36,7 @@ And notice this: the person who perceived sitting didn't have to go and build th
 
 Now take something closer to you. Your health. Your wealth. The version of you who already has it — that perception is already real too. The only thing between you and it is a **perceived time lapse**. And here's the part worth sitting with: that lapse gets **longer** the more you make your outer world the proof. The more you wait for the evidence before you believe it, the further you push it away. So perceive it as real first. That's where everything starts.
 
-That's the mechanism Sparklebox is built on. An idea that grew foundations. Because once you see it, it gets much easier to put practice to work and to treat your mind and your body as tools. Or as a frequency. Call it whatever fits.
+That's the mechanism Sparklebox is built on. An idea that grew foundations. Because once you see it, it gets much easier to put practice to work and to treat your mind and your body as tools. Or, in the language of this place, a frequency.
 
 For a long time my own life ran on a different setting. My soul craves novelty, and so does yours, whether you've noticed it or not. For years I created possibilities that led me to learn and to generate something new, so I could understand myself. Some of what I pulled in was beautiful. Some of it hurt. Both arrived through the same door. Then I understood something: I didn't have to keep generating novelty the hard way. I could direct it.
 

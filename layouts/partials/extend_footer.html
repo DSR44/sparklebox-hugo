@@ -5,8 +5,10 @@
 {{ partial "subscribe_form.html" . }}
 {{- end }}
 
-<!-- Sparklebox Slide-In Popup -->
+<!-- Sparklebox Slide-In Popup — suppressed on the homepage (one signup box only, per the redesign brief) -->
+{{- if not .IsHome }}
 {{ partial "subscribe_popup.html" . }}
+{{- end }}
 
 {{- if not $isPost }}
 <!-- signup-in-post -->

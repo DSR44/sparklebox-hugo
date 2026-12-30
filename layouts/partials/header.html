@@ -146,10 +146,12 @@
             {{- end }}
             {{- end }}
 
+            {{- $moreItems := where site.Menus.main "Weight" "gt" 7 }}
+            {{- if $moreItems }}
             <li class="menu-more-item">
                 <button class="menu-more-btn" id="moreMenuBtn" aria-expanded="false">☰</button>
                 <ul class="menu-more-dropdown" id="moreMenuDropdown">
-                    {{- range site.Menus.main }}
+                    {{- range $moreItems }}
                     {{- $menu_item_url := (cond (strings.HasSuffix .URL "/") .URL (printf "%s/" .URL) ) | absLangURL }}
                     {{- $page_url:= $currentPage.Permalink | absLangURL }}
                     {{- if gt .Weight 7 }}
@@ -166,6 +168,7 @@
                     {{- end }}
                 </ul>
             </li>
+            {{- end }}
         </ul>
     </nav>
 </header>

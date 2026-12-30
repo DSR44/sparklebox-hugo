@@ -1,0 +1,28 @@
+{{/* Keep reading — three latest posts as simple rows, then the two series. */}}
+<section class="sbv2-keep" aria-labelledby="sbv2-keep-title">
+  <h2 class="sbv2-h2" id="sbv2-keep-title">Keep reading</h2>
+  <ul class="sbv2-keep__posts">
+    {{- range first 3 (where site.RegularPages "Type" "posts") }}
+    <li class="sbv2-keep__row">
+      <a class="sbv2-keep__link" href="{{ .RelPermalink }}">
+        <span class="sbv2-keep__title">{{ .Title }}</span>
+        <span class="sbv2-keep__line">{{ .Summary | plainify | htmlUnescape | replaceRE `\s+` " " | truncate 110 }}</span>
+      </a>
+    </li>
+    {{- end }}
+  </ul>
+  <ul class="sbv2-keep__series">
+    <li class="sbv2-keep__row">
+      <a class="sbv2-keep__link" href="/categories/tools-of-the-quiet-hour/">
+        <span class="sbv2-keep__title">Tools of the Quiet Hour</span>
+        <span class="sbv2-keep__line">The hour you put the phone down. One object, and how to use it before the night runs out.</span>
+      </a>
+    </li>
+    <li class="sbv2-keep__row">
+      <a class="sbv2-keep__link" href="/categories/the-book-of-hours/">
+        <span class="sbv2-keep__title">The Book of Hours</span>
+        <span class="sbv2-keep__line">Scripting, the 369 method, the hour before sleep. A practice you can finish the night you read it.</span>
+      </a>
+    </li>
+  </ul>
+</section>

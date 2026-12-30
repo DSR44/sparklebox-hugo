@@ -26,73 +26,38 @@ copyright = "© Elle Vida · Sparklebox — Perception is Creation"
 [taxonomies]
   category = "categories"
 
-# Menu — Main bar (1–6) + dropdown (7+)
+# Menu — six items only, this order (homepage redesign, 2026-12-30).
+# All weights 1-6 => all render in the top bar; the dropdown stays empty.
 [menu]
   [[menu.main]]
-    name = "Home"
-    url = "/"
+    name = "MuseBox"
+    url = "/musebox-dreams/"
     weight = 1
 
   [[menu.main]]
-    name = "Start Here"
-    url = "/start-here/"
+    name = "Daily Reset"
+    url = "/#today"
     weight = 2
 
   [[menu.main]]
-    name = "Musebox"
-    url = "/musebox-dreams/"
+    name = "SEEN"
+    url = "/seen/"
     weight = 3
 
   [[menu.main]]
-    name = "Posts"
-    url = "/posts/"
+    name = "The Workbook"
+    url = "https://sparkleboxblog.gumroad.com/l/frequency-field-test"
     weight = 4
 
   [[menu.main]]
-    name = "Seen"
-    url = "/seen/"
+    name = "Sunday Letter"
+    url = "/#sunday-letter"
     weight = 5
-
-  [[menu.main]]
-    name = "The Layered Tree"
-    url = "/the-architecture/"
-    weight = 6
-
-  [[menu.main]]
-    name = "The Path"
-    url = "/the-path/"
-    weight = 8
-
-  [[menu.main]]
-    name = "The Map"
-    url = "/frequency-upgrade/"
-    weight = 9
-
-  [[menu.main]]
-    name = "Bazaar"
-    url = "/the-sparkle-bazaar/"
-    weight = 10
-
-  # Tools & more (dropdown)
-  [[menu.main]]
-    name = "Book of Hours"
-    url = "/categories/the-book-of-hours/"
-    weight = 10
-
-  [[menu.main]]
-    name = "Quiet Hour"
-    url = "/categories/tools-of-the-quiet-hour/"
-    weight = 10
-
-  [[menu.main]]
-    name = "The Reset"
-    url = "/adaptation-protocol/"
-    weight = 11
 
   [[menu.main]]
     name = "From the Maker"
     url = "/from-the-maker/"
-    weight = 7
+    weight = 6
 
   [[menu.main]]
     name = "The Drift & Oracle"

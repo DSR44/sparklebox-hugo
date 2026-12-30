@@ -1,39 +1,5 @@
 {{- define "main" }}
-<div class="sb-home-wrap">
+<div class="sb-home-wrap sbv2-wrap">
     {{ .Content }}
 </div>
-
-<section class="sb-home-latest" aria-label="Latest transmissions">
-  <div class="sb-home-latest__header">
-    <span class="sb-home-latest__eyebrow">From the archives</span>
-    <h2>Latest</h2>
-    <p>The newest posts, newest first.</p>
-    <a class="sb-btn" href="/posts/">View all posts →</a>
-  </div>
-  <div class="homepage-posts-grid">
-    <div class="sb-posts-grid sb-posts-grid--home">
-        {{- range first 3 (where site.RegularPages "Type" "posts") }}
-        <article class="sb-post-card">
-          <a href="{{ .RelPermalink }}" class="sb-post-card__link">
-            {{- if .Params.cover.image }}
-            <div class="sb-post-card__media">
-              {{ partial "sb_responsive_image.html" (dict "src" .Params.cover.image "alt" .Title "loading" "lazy") }}
-            </div>
-            {{- else }}
-            <div class="sb-post-card__media sb-post-card__media--placeholder"></div>
-            {{- end }}
-            <div class="sb-post-card__body">
-              <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
-              <h2>{{ .Title }}</h2>
-              <p>{{ .Summary | plainify | truncate 120 }}</p>
-              <span class="sb-post-card__cta">Read →</span>
-            </div>
-          </a>
-        </article>
-        {{- end }}
-    </div>
-  </div>
-</section>
-
-{{ partial "sb_explore_hub.html" . }}
 {{- end }}

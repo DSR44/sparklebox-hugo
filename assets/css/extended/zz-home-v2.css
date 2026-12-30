@@ -511,3 +511,87 @@ body.home main {
   color: var(--sbv2-ivory-dim) !important;
   opacity: 0.85;
 }
+
+/* ============ MUSEBOX ARCHIVE (specificity beats .post-content rules) ============ */
+.post-content .sbv2-archive { max-width: 760px; margin: 0 auto; }
+.post-content .sbv2-archive__list { list-style: none !important; margin: 1.5rem 0 0 !important; padding: 0 !important; }
+.post-content .sbv2-archive__item {
+  padding: 1.5rem 0 !important;
+  border-bottom: 1px solid var(--sbv2-line);
+}
+.post-content .sbv2-archive__date {
+  font-family: var(--sbv2-ui) !important;
+  font-size: 0.68rem !important;
+  letter-spacing: 0.18em !important;
+  text-transform: uppercase !important;
+  color: var(--sbv2-gold) !important;
+  -webkit-text-fill-color: var(--sbv2-gold) !important;
+  margin: 0 0 0.5rem !important;
+}
+.post-content .sbv2-archive__title,
+.post-content .sbv2-archive .sbv2-archive__title {
+  font-family: var(--sbv2-serif) !important;
+  font-size: 1.35rem !important;
+  color: var(--sbv2-ivory) !important;
+  -webkit-text-fill-color: var(--sbv2-ivory) !important;
+  background: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  text-transform: none !important;
+  letter-spacing: 0.01em !important;
+  margin: 0 0 0.75rem !important;
+}
+.post-content .sbv2-archive__mantra {
+  font-style: italic;
+  font-size: 1rem !important;
+  line-height: 1.6 !important;
+  color: var(--sbv2-ivory) !important;
+  -webkit-text-fill-color: var(--sbv2-ivory) !important;
+  margin: 0 0 0.85rem !important;
+}
+.post-content .sbv2-archive__viz {
+  font-size: 0.96rem !important;
+  line-height: 1.62 !important;
+  color: var(--sbv2-ivory-dim) !important;
+  -webkit-text-fill-color: var(--sbv2-ivory-dim) !important;
+  margin: 0 0 0.85rem !important;
+}
+.post-content .sbv2-archive__prompts {
+  font-family: var(--sbv2-ui) !important;
+  font-size: 0.8rem !important;
+  color: var(--sbv2-ivory-dim) !important;
+  margin: 0 !important;
+}
+.post-content .sbv2-archive__prompts span {
+  color: var(--sbv2-gold) !important;
+  -webkit-text-fill-color: var(--sbv2-gold) !important;
+  font-family: var(--sbv2-ui) !important;
+}
+.post-content .sbv2-archive__prompts em {
+  font-family: var(--sbv2-serif) !important;
+  color: var(--sbv2-ivory) !important;
+  -webkit-text-fill-color: var(--sbv2-ivory) !important;
+}
+.post-content .sbv2-archive__empty { font-size: 0.95rem !important; color: var(--sbv2-ivory-dim) !important; }
+.post-content .sbv2-archive__back { margin-top: 1.75rem !important; }
+.post-content .sbv2-archive__back a {
+  color: var(--sbv2-gold) !important;
+  -webkit-text-fill-color: var(--sbv2-gold) !important;
+  text-decoration: none !important;
+  border-bottom: 1px solid rgba(233, 199, 133, 0.45);
+}
+
+/* Archive links: id beats the sitewide :not() link rule */
+#mb-archive a, #mb-archive a:visited {
+  color: var(--sbv2-gold) !important;
+  -webkit-text-fill-color: var(--sbv2-gold) !important;
+  text-decoration: none !important;
+  box-shadow: none !important;
+  border-bottom: 1px solid rgba(233, 199, 133, 0.45);
+}
+#mb-archive a:hover, #mb-archive a:focus {
+  color: var(--sbv2-ivory) !important;
+  -webkit-text-fill-color: var(--sbv2-ivory) !important;
+  border-bottom-color: rgba(248, 241, 220, 0.6);
+}
+#mb-archive a::after { display: none !important; content: none !important; }

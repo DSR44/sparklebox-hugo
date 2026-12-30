@@ -1,0 +1,19 @@
+{{- $items := .Site.Data.musebox_history -}}
+<div class="sbv2 sbv2-archive" id="mb-archive">
+{{- if $items }}
+<ul class="sbv2-archive__list">
+{{- range $items }}
+<li class="sbv2-archive__item">
+<p class="sbv2-archive__date">{{ .label }}</p>
+<h3 class="sbv2-archive__title">{{ .title }}</h3>
+{{- with .mantra }}<p class="sbv2-archive__mantra">&ldquo;{{ . }}&rdquo;</p>{{ end }}
+{{- with .viz }}<p class="sbv2-archive__viz">{{ . }}</p>{{ end }}
+{{- with .prompts }}<p class="sbv2-archive__prompts"><span>Two dream prompts:</span> {{ range $i, $p := . }}{{ if $i }} &middot; {{ end }}<em>{{ $p }}</em>{{ end }}</p>{{ end }}
+</li>
+{{- end }}
+</ul>
+{{- else }}
+<p class="sbv2-archive__empty">No archived drops yet — the first ones land in the coming days.</p>
+{{- end }}
+<p class="sbv2-archive__back"><a href="/musebox-dreams/">Today&rsquo;s MuseBox &rarr;</a></p>
+</div>

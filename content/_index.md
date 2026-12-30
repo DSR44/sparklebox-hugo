@@ -42,7 +42,7 @@ hideSignup: true
 <p class="sbv2-musebox__prompts"><span>Two dream prompts today:</span> <em>Bridge of Woven Moonlight</em> &middot; <em>The Constellation Loom</em></p>
 <p class="sbv2-card__links">
 <a class="sbv2-card__cta" href="/musebox-dreams/">Open today&rsquo;s MuseBox &rarr;</a>
-<a class="sbv2-card__sub" href="/musebox-dreams/">Yesterday&rsquo;s MuseBox</a>
+<a class="sbv2-card__sub" href="/musebox-archive/">Yesterday&rsquo;s MuseBox</a>
 </p>
 <!-- sb-musebox:end -->
 </article>

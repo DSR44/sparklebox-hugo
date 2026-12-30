@@ -66,16 +66,16 @@ title: "Welcome to the Sparklebox Sanctuary"
 <div class="sb-affirmation__scanlines" aria-hidden="true"></div>
 <div class="affirmation-header">
 <span class="sb-affirmation__eyebrow">Daily Nervous System Check-In</span>
-<h2>Tuesday Neck Drop</h2>
-<span class="date">December 29, 2026</span>
+<h2>The Mid-Week Scan Your Eyes Do Without You</h2>
+<span class="date">December 30, 2026</span>
 </div>
 <div class="sb-checkin__body">
-<p class="sb-checkin__hook">There&#x27;s a spot at the base of your skull where your head has been quietly gripping all morning. Notice how it resists when you let your head tip forward even slightly.</p>
+<p class="sb-checkin__hook">Your eyes are scanning the room right now—quick, jerky little movements you didn&#x27;t authorize. That&#x27;s your nervous system hunting for threat before you&#x27;ve even finished your coffee.</p>
 <p class="sb-checkin__label">What your nervous system is doing</p>
-<p class="sb-checkin__science">Your vagus nerve runs right through that area—it&#x27;s the main branch of your parasympathetic system, the one that slows your heart rate and tells your body the threat has passed. When it&#x27;s compressed or tense, your body keeps a low-grade alarm running even when nothing&#x27;s wrong. Gentle pressure there is one of the fastest forms of nervous system regulation available.</p>
+<p class="sb-checkin__science">It&#x27;s called orienting, and it&#x27;s the oldest survival reflex you have. Your brain checks every new space for danger before it lets you settle. Problem is, in a week like this—half work, half holiday fog—your eyes never get the &quot;all clear&quot; signal, so your body stays braced for a Wednesday that isn&#x27;t actually attacking you.</p>
 <p class="sb-checkin__label">The reset · 60 seconds</p>
-<div class="sb-checkin__reset">Keep your eyes open and soften your gaze. Let your chin drop toward your chest, then let your head get heavy—no pushing, just gravity. Interlace your fingers and rest them behind your head so the weight hangs into your hands. Breathe out slowly through a hummed &quot;hmm&quot; for a 5-second exhale, then breathe in for 4. Do this for 6 rounds. You&#x27;ll feel the base of the skull widen a little. That&#x27;s the signal.</div>
-<p class="sb-checkin__close">Your vagus nerve carries more information from your body to your brain than the other way around—give it a better message and your brain recalculates.</p>
+<div class="sb-checkin__reset">Let your eyes move slowly, deliberately. First, soften your gaze. Then name—out loud or in your head—five things you can see. Take one with each: the edge of your desk, a shadow on the wall, the grain of the wood. Now four things you can feel: chair against your thighs, socks on your feet, air on your hands. Three things you can hear. Keep it under 90 seconds. The slow pace matters more than the count—rushed scanning reads as threat, slow scanning reads as safety.</div>
+<p class="sb-checkin__close">Every deliberate eye movement tells your vagus nerve the room has already been checked—and a checked room means your heart rate can drop without asking permission.</p>
 </div>
 </div>
 

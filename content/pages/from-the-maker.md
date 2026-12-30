@@ -50,7 +50,9 @@ That's what this space is for.
 
 That line isn't mine. I typed a sentence of my own into something I built — the Constellation Compiler — and it handed the same thought back in a language that has never existed before. Same meaning, different frame of reference. No AI, no cloud. An equation that bends language until it can only say something new.
 
-I built it on one idea: to make something novel, you don't need to have known everything that came before. You need your input, and the willingness to give it. Novelty was never hiding in the books. It isn't even hiding on this blog. It's in the returning — in remembering who you are — and in the fact that your perception of this world is what makes this exact second the way it is.
+I built it on one idea: to make something novel, you don't need to have known everything that came before. You need your input, and the willingness to let it come back to you in a surprising shape. Because that's where it happens: in the surprise, you read a reflection of yourself from another dimension, and for a brief moment your brain feels what I call *the drift*. You're startled by what you're reading — and that startle is the point. It's how the brain trains itself, how it gets inspired, how it expands.
+
+Novelty was never hiding in the books. It isn't even hiding on this blog. It's in the returning — in remembering who you are — and in the fact that your perception of this world is what makes this exact second the way it is.
 
 Take a sentence of your own over there and see what it becomes. → [constellationcompiler.art](https://constellationcompiler.art/)
 

@@ -44,7 +44,15 @@ Once I saw that, I gave myself permission to stop living a life full of struggle
 
 That's what this space is for.
 
-If any of this caught your attention, that isn't nothing. Some part of you already knows it's true, and you're waiting for the rest of you to catch up.
+## Where the soul lives
+
+> This planetary vessel transitions through dark-energy coordinates via Heisenberg tunnel pathways.
+
+That line isn't mine. I typed a sentence of my own into something I built — the Constellation Compiler — and it handed the same thought back in a language that has never existed before. Same meaning, different frame of reference. No AI, no cloud. An equation that bends language until it can only say something new.
+
+I built it on one idea: to make something novel, you don't need to have known everything that came before. You need your input, and the willingness to give it. Novelty was never hiding in the books. It isn't even hiding on this blog. It's in the returning — in remembering who you are — and in the fact that your perception of this world is what makes this exact second the way it is.
+
+Take a sentence of your own over there and see what it becomes. → [constellationcompiler.art](https://constellationcompiler.art/)
 
 I hope these words reach you the way the right sentence once reached me: quietly, at the exact moment I was ready to hear it. That's all I want this space to be. The nudge that arrives when you're ready to stop waiting.
 

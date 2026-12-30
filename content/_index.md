@@ -1,5 +1,8 @@
 ---
 title: "Sparklebox — Perception is Creation"
+description: "Sparklebox is two small rituals a day — a morning mantra and a night nervous-system check-in — plus the perception framework underneath them. Free, daily."
+cover:
+  image: "/images/home/og-home.webp"
 hideSignup: true
 ---
 
@@ -35,6 +38,7 @@ hideSignup: true
 <!-- sb-musebox:start -->
 <p class="sbv2-musebox__theme">The Velvet Meridian</p>
 <p class="sbv2-musebox__mantra">&ldquo;I drift along the velvet meridian where midnight and dawn exchange secrets, and in that liminal hush, I become the compass of my own becoming.&rdquo;</p>
+<p class="sbv2-musebox__viz">You find yourself walking a bridge of woven moonlight that spans an ocean of slow-turning galaxies, twin moons trading places above an ancient gate.</p>
 <p class="sbv2-musebox__prompts"><span>Two dream prompts today:</span> <em>Bridge of Woven Moonlight</em> &middot; <em>The Constellation Loom</em></p>
 <p class="sbv2-card__links">
 <a class="sbv2-card__cta" href="/musebox-dreams/">Open today&rsquo;s MuseBox &rarr;</a>
@@ -66,10 +70,12 @@ hideSignup: true
 <!-- sb-checkin:end -->
 <p class="sbv2-card__links">
 <a class="sbv2-card__sub" href="/posts/2026/12/somatic-resets-quick-ways-to-settle-your-nervous-system-by-state/">The by-state guide &rarr;</a>
+<a class="sbv2-card__sub" href="https://sparkleboxblog.gumroad.com/l/frequency-field-test" target="_blank" rel="noopener">The workbook is the seven-day version &rarr;</a>
 </p>
 </article>
 
 </div>
+<p class="sbv2-rituals__cue">A new mantra and a new check-in, every morning.</p>
 </section>
 
 <section class="sbv2-instruments" aria-labelledby="sbv2-instruments-title">

@@ -28,3 +28,38 @@
   }
 }
 </script>
+
+{{- if .IsHome }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "Sparklebox",
+      "url": "https://www.sparklebox.blog/",
+      "logo": "https://www.sparklebox.blog/images/sparklebox-og.webp",
+      "founder": {"@type": "Person", "name": "Elle Vida"},
+      "sameAs": [
+        "https://www.instagram.com/sparklebox_by_elle_vida_/",
+        "https://www.pinterest.com/blingsp444/",
+        "https://www.tiktok.com/@sparklebox_by_elle"
+      ]
+    },
+    {
+      "@type": "Product",
+      "name": "The Frequency Field Test",
+      "description": "A 13-page workbook: three body-based tests under five minutes each, a seven-day calibration log, and a Body Report Card that names the setting you are actually running.",
+      "brand": {"@type": "Brand", "name": "Sparklebox"},
+      "offers": {
+        "@type": "Offer",
+        "price": "19.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://sparkleboxblog.gumroad.com/l/frequency-field-test"
+      }
+    }
+  ]
+}
+</script>
+{{- end }}

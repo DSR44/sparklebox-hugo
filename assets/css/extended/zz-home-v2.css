@@ -492,3 +492,22 @@ body.home main {
   margin: 0.25rem auto 0;
   color: var(--sbv2-ivory-dim, #cfc7ad) !important;
 }
+
+/* Musebox visualization line + return cue (polish pass) */
+.sbv2-musebox__viz {
+  font-family: var(--sbv2-serif) !important;
+  font-size: 0.96rem !important;
+  line-height: 1.62 !important;
+  color: var(--sbv2-ivory-dim) !important;
+  margin: 0 0 1.15rem !important;
+}
+.sbv2-rituals__cue {
+  margin: 1.5rem 0 0 !important;
+  text-align: center;
+  font-family: var(--sbv2-ui) !important;
+  font-size: 0.8rem !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+  color: var(--sbv2-ivory-dim) !important;
+  opacity: 0.85;
+}

@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-31",
+    "label": "December 31, 2026",
+    "title": "The Veiled Athenaeum of Echoing Stars",
+    "mantra": "I am the keeper of unwritten constellations, and as I turn each page of starlight, my soul remembers what the silence has always known — that I am both the question and the luminous answer.",
+    "viz": "You drift through a doorway woven from moon-thread and forgotten hymns, entering a library whose shelves spiral into infinity. Each book hums with a heartbeat, and when you open one, the words rise like fireflies, rearranging into maps of your own becoming. Somewhere in the hush, a constellation clears its throat and begins to tell your story back to you.",
+    "prompts": [
+      "The Archive of Breathing Light",
+      "The Cartographer's Fountain of Unwritten Worlds"
+    ]
+  },
+  {
     "date": "2026-12-30",
     "label": "December 30, 2026",
     "title": "The Velvet Meridian",

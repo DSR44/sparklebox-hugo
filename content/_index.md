@@ -36,13 +36,13 @@ hideSignup: true
 <article class="sbv2-card sbv2-card--musebox">
 <p class="sbv2-card__eyebrow">Today&rsquo;s MuseBox</p>
 <!-- sb-musebox:start -->
-<p class="sbv2-musebox__theme">The Velvet Meridian</p>
-<p class="sbv2-musebox__mantra">&ldquo;I drift along the velvet meridian where midnight and dawn exchange secrets, and in that liminal hush, I become the compass of my own becoming.&rdquo;</p>
-<p class="sbv2-musebox__viz">You find yourself walking a bridge of woven moonlight that spans an ocean of slow-turning galaxies, twin moons trading places above an ancient gate.</p>
-<p class="sbv2-musebox__prompts"><span>Two dream prompts today:</span> <em>Bridge of Woven Moonlight</em> &middot; <em>The Constellation Loom</em></p>
+<p class="sbv2-musebox__theme">The Veiled Athenaeum of Echoing Stars</p>
+<p class="sbv2-musebox__mantra">&ldquo;I am the keeper of unwritten constellations, and as I turn each page of starlight, my soul remembers what the silence has always known — that I am both the question and the luminous answer.&rdquo;</p>
+<p class="sbv2-musebox__viz">You drift through a doorway woven from moon-thread and forgotten hymns, entering a library whose shelves spiral into infinity. Each book hums with a heartbeat, and when you open one, the words rise like fireflies, rearranging into maps of your own becoming. Somewhere in the hush, a constellation clears its throat and begins to tell your story back to you.</p>
+<p class="sbv2-musebox__prompts"><span>Two dream prompts today:</span> <em>The Archive of Breathing Light</em> &middot; <em>The Cartographer&#x27;s Fountain of Unwritten Worlds</em></p>
 <p class="sbv2-card__links">
 <a class="sbv2-card__cta" href="/musebox-dreams/">Open today&rsquo;s MuseBox &rarr;</a>
-<a class="sbv2-card__sub" href="/musebox-archive/">Yesterday&rsquo;s MuseBox</a>
+<a class="sbv2-card__sub" href="/musebox-dreams/">Yesterday&rsquo;s MuseBox</a>
 </p>
 <!-- sb-musebox:end -->
 </article>
@@ -55,16 +55,16 @@ hideSignup: true
 <div class="sb-affirmation__scanlines" aria-hidden="true"></div>
 <div class="affirmation-header">
 <span class="sb-affirmation__eyebrow">Daily Nervous System Check-In</span>
-<h2>The Mid-Week Scan Your Eyes Do Without You</h2>
-<span class="date">December 30, 2026</span>
+<h2>The Sigh You&#x27;ve Been Holding Since 2026 Started</h2>
+<span class="date">December 31, 2026</span>
 </div>
 <div class="sb-checkin__body">
-<p class="sb-checkin__hook">Your eyes are scanning the room right now—quick, jerky little movements you didn&#x27;t authorize. That&#x27;s your nervous system hunting for threat before you&#x27;ve even finished your coffee.</p>
+<p class="sb-checkin__hook">There&#x27;s a band of tension across your upper belly right now—the spot that tightens when you&#x27;re bracing for something you can&#x27;t name. Notice it before you do anything else.</p>
 <p class="sb-checkin__label">What your nervous system is doing</p>
-<p class="sb-checkin__science">It&#x27;s called orienting, and it&#x27;s the oldest survival reflex you have. Your brain checks every new space for danger before it lets you settle. Problem is, in a week like this—half work, half holiday fog—your eyes never get the &quot;all clear&quot; signal, so your body stays braced for a Wednesday that isn&#x27;t actually attacking you.</p>
+<p class="sb-checkin__science">Your diaphragm doesn&#x27;t just move air; it&#x27;s wired directly into your vagus nerve, the main line of communication between your body and brain. When your breathing goes shallow and your belly locks, your brain reads that as &quot;something&#x27;s wrong&quot; and keeps your stress chemistry running—even if nothing is actually wrong. Releasing the belly tells the brain the threat has passed. This is the body-first logic behind somatic healing: change the physical signal, and the mental one follows.</p>
 <p class="sb-checkin__label">The reset · 60 seconds</p>
-<div class="sb-checkin__reset">Let your eyes move slowly, deliberately. First, soften your gaze. Then name—out loud or in your head—five things you can see. Take one with each: the edge of your desk, a shadow on the wall, the grain of the wood. Now four things you can feel: chair against your thighs, socks on your feet, air on your hands. Three things you can hear. Keep it under 90 seconds. The slow pace matters more than the count—rushed scanning reads as threat, slow scanning reads as safety.</div>
-<p class="sb-checkin__close">Every deliberate eye movement tells your vagus nerve the room has already been checked—and a checked room means your heart rate can drop without asking permission.</p>
+<div class="sb-checkin__reset">Soften your gaze. Press your palms gently into your lower belly, just below your navel. Inhale through your nose for about 4 counts, letting your hands get pushed outward—no lifting your chest. Then exhale hard through your mouth with a long &quot;whoosh&quot; for 8 counts, feeling your hands sink back in. Do that twice more, and on the final inhale, take one short top-up sip of air before the long exhale. That double-inhale pops open collapsed air sacs in the lungs and dumps carbon dioxide faster, which is why the exhale that follows feels like your body finally putting something down.</div>
+<p class="sb-checkin__close">Your vagus nerve carries more signals from body to brain than brain to body—roughly 80% of its traffic is upward. Your hands on your belly weren&#x27;t a gesture. They were a report.</p>
 </div>
 </div>
 <!-- sb-checkin:end -->

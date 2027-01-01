@@ -36,10 +36,10 @@ hideSignup: true
 <article class="sbv2-card sbv2-card--musebox">
 <p class="sbv2-card__eyebrow">Today&rsquo;s MuseBox</p>
 <!-- sb-musebox:start -->
-<p class="sbv2-musebox__theme">The Veiled Athenaeum of Echoing Stars</p>
-<p class="sbv2-musebox__mantra">&ldquo;I am the keeper of unwritten constellations, and as I turn each page of starlight, my soul remembers what the silence has always known — that I am both the question and the luminous answer.&rdquo;</p>
-<p class="sbv2-musebox__viz">You drift through a doorway woven from moon-thread and forgotten hymns, entering a library whose shelves spiral into infinity. Each book hums with a heartbeat, and when you open one, the words rise like fireflies, rearranging into maps of your own becoming. Somewhere in the hush, a constellation clears its throat and begins to tell your story back to you.</p>
-<p class="sbv2-musebox__prompts"><span>Two dream prompts today:</span> <em>The Archive of Breathing Light</em> &middot; <em>The Cartographer&#x27;s Fountain of Unwritten Worlds</em></p>
+<p class="sbv2-musebox__theme">The Oracle of Floating Gardens</p>
+<p class="sbv2-musebox__mantra">&ldquo;I am the seed that remembers the flower it will become, unfurling my soul through gardens suspended between worlds. Every breath I take plants another constellation in the soil of my becoming.&rdquo;</p>
+<p class="sbv2-musebox__viz">Close your eyes and rise, weightless, into a sky where ancient stone gardens drift like sleeping islands, their roots trailing stardust into violet clouds. Waterfalls of liquid moonlight cascade upward from their edges, and as you step onto the moss of the nearest island, you feel it hum beneath your feet — a greeting, ancient and warm. Lanterns shaped like open lotus blossoms float past you, each one carrying a whispered memory of who you are becoming.</p>
+<p class="sbv2-musebox__prompts"><span>Two dream prompts today:</span> <em>The Ascent of the Moonroot Isles</em> &middot; <em>The Lantern of Becoming</em></p>
 <p class="sbv2-card__links">
 <a class="sbv2-card__cta" href="/musebox-dreams/">Open today&rsquo;s MuseBox &rarr;</a>
 <a class="sbv2-card__sub" href="/musebox-dreams/">Yesterday&rsquo;s MuseBox</a>
@@ -55,16 +55,16 @@ hideSignup: true
 <div class="sb-affirmation__scanlines" aria-hidden="true"></div>
 <div class="affirmation-header">
 <span class="sb-affirmation__eyebrow">Daily Nervous System Check-In</span>
-<h2>The Sigh You&#x27;ve Been Holding Since 2026 Started</h2>
-<span class="date">December 31, 2026</span>
+<h2>Shake It Loose</h2>
+<span class="date">January 1, 2027</span>
 </div>
 <div class="sb-checkin__body">
-<p class="sb-checkin__hook">There&#x27;s a band of tension across your upper belly right now—the spot that tightens when you&#x27;re bracing for something you can&#x27;t name. Notice it before you do anything else.</p>
+<p class="sb-checkin__hook">Your calves are holding more tension than they need to right now—most people carry their unprocessed stress straight down into their legs and never notice.</p>
 <p class="sb-checkin__label">What your nervous system is doing</p>
-<p class="sb-checkin__science">Your diaphragm doesn&#x27;t just move air; it&#x27;s wired directly into your vagus nerve, the main line of communication between your body and brain. When your breathing goes shallow and your belly locks, your brain reads that as &quot;something&#x27;s wrong&quot; and keeps your stress chemistry running—even if nothing is actually wrong. Releasing the belly tells the brain the threat has passed. This is the body-first logic behind somatic healing: change the physical signal, and the mental one follows.</p>
+<p class="sb-checkin__science">Your nervous system discharges stress through movement—that&#x27;s why animals literally shake after a threat passes. Humans suppress this reflex, so the activation stays stuck in your muscles as low-grade static. Shaking manually restarts the discharge.</p>
 <p class="sb-checkin__label">The reset · 60 seconds</p>
-<div class="sb-checkin__reset">Soften your gaze. Press your palms gently into your lower belly, just below your navel. Inhale through your nose for about 4 counts, letting your hands get pushed outward—no lifting your chest. Then exhale hard through your mouth with a long &quot;whoosh&quot; for 8 counts, feeling your hands sink back in. Do that twice more, and on the final inhale, take one short top-up sip of air before the long exhale. That double-inhale pops open collapsed air sacs in the lungs and dumps carbon dioxide faster, which is why the exhale that follows feels like your body finally putting something down.</div>
-<p class="sb-checkin__close">Your vagus nerve carries more signals from body to brain than brain to body—roughly 80% of its traffic is upward. Your hands on your belly weren&#x27;t a gesture. They were a report.</p>
+<div class="sb-checkin__reset">Stand up and soften your gaze. Set a timer for 60 seconds. Start bouncing gently on your heels, then let the shake travel—loosen your knees, then your hips, let your arms dangle and jiggle. Don&#x27;t perform it; let it be ugly and uncoordinated. Breathe out longer than you breathe in. When the timer ends, stand still for 15 seconds and notice the hum—that&#x27;s your vagus nerve coming back online.</div>
+<p class="sb-checkin__close">Your muscles literally flush stress hormones when they move—lymph doesn&#x27;t flow unless you do.</p>
 </div>
 </div>
 <!-- sb-checkin:end -->

@@ -1,5 +1,16 @@
 [
   {
+    "date": "2027-01-01",
+    "label": "January 1, 2027",
+    "title": "The Oracle of Floating Gardens",
+    "mantra": "I am the seed that remembers the flower it will become, unfurling my soul through gardens suspended between worlds. Every breath I take plants another constellation in the soil of my becoming.",
+    "viz": "Close your eyes and rise, weightless, into a sky where ancient stone gardens drift like sleeping islands, their roots trailing stardust into violet clouds. Waterfalls of liquid moonlight cascade upward from their edges, and as you step onto the moss of the nearest island, you feel it hum beneath your feet — a greeting, ancient and warm. Lanterns shaped like open lotus blossoms float past you, each one carrying a whispered memory of who you are becoming.",
+    "prompts": [
+      "The Ascent of the Moonroot Isles",
+      "The Lantern of Becoming"
+    ]
+  },
+  {
     "date": "2026-12-31",
     "label": "December 31, 2026",
     "title": "The Veiled Athenaeum of Echoing Stars",

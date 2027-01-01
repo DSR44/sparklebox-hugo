@@ -33,7 +33,7 @@ slug: "the-money-youre-already-magneticizing-but-pretending-not-to-notice"
 ---
 Something strange happens when you check your bank balance at 2 AM. The numbers don't change, but the story you're telling about them does. And here's the part nobody mentions: you're the author of that story, the narrator, and the only reader who matters. The rest is just static.
 
-## The Quiet Conversation Happening Below Zero
+## What is the quiet conversation happening below zero?
 
 We treat wealth like it's external—something we need to "attract" or "manifest" or "build." But watch what happens when you reverse the polarity. The wealth you can't stop thinking about isn't missing; it's displaced. Like matter that exists simultaneously in two locations, your money is already present in the life you're living while you're busy scanning for the life you think you should have.
 
@@ -41,7 +41,7 @@ The magnetic hack isn't about pulling something toward you. It's about recognizi
 
 What's actually happening: you're speaking to money in the dialect of denial, and it's responding with perfect fluency.
 
-## The Inverse Equation Nobody Tests
+## What is the inverse equation that nobody tests?
 
 Here's where it gets uncomfortable. The standard advice says track every dollar, build budgets, cut expenses. But the people who do this religiously often stay broke anyway. Meanwhile, someone else blows twice that amount on what looks like nonsense and somehow ends up ahead. The mathematics feel broken until you realize we're measuring the wrong currency.
 

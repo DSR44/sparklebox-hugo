@@ -101,3 +101,9 @@ The lights just changed outside my window. Perfect timing.
 - mathematical anchor for frequency work
 - [brain's reality tolerance explained](/adaptation-protocol/)
 - thinking as a tuned instrument
+
+## What changed when the author recalibrated their frequency?  
+The texture of reality softened, time folded, and everyday experiences like conversations or smells held deeper significance, even though the external world remained unchanged.
+
+## Why does pain still exist after frequency recalibration?  
+The upgrade doesn't make you immune to pain; it makes you porous, allowing pain to pass through differently without sticking to the places where shame used to be stored.

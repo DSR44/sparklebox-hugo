@@ -21,7 +21,7 @@ keywords:
   - "consciousness"
   - "transformation"
 
-lastmod: 2026-12-29
+lastmod: 2027-01-01
 faqs:
   - q: "What does it mean to embody a frequency?"
     a: "Embodying a frequency means you stop trying to feel a certain way and start practicing being that way. It's the difference between visualizing a calm ocean and actually breathing like someone who is calm. You're not just thinking about joy; you're moving through your morning with the posture and pace of someone who feels it. Your body becomes the instrument, and your daily actions are how you tune"

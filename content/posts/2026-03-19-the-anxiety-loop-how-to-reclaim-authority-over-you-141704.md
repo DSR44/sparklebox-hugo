@@ -22,6 +22,11 @@ keywords:
   - "transformation"
 slug: "the-anxiety-loop-how-to-reclaim-authority-over-your-own-perception"
 lastmod: 2026-12-25
+faqs:
+  - q: "How Does the Anxiety Loop Work, and How Can We Break It?"
+    a: "A 2005 study by Proksch et al. found that mindfulness practices can significantly reduce activity in the brain’s default mode network (DMN), which is responsible for rumination and self-referential thinking. When the DMN quiets down, the nervous system shifts from high alert to calm, breaking the cycle of anxiety."
+  - q: "What Practices Can Help Break the Anxiety Loop?"
+    a: "Mindfulness meditation and journaling are effective practices. Mindfulness involves observing thoughts with curiosity and kindness, calming the nervous system, while journaling helps process and release anxious thoughts through cognitive reframing."
 ---
 
 **How Does the Anxiety Loop Work, and How Can We Break It?**

@@ -43,7 +43,7 @@ The turn for me was embarrassingly small. I stopped trying to calm down and star
 
 Those are not the same thing. Calming down is a war against your nervous system — *settle, settle, stop it, settle*. Coming back is an invitation. And the nervous system, it turns out, responds to invitation and ignores command. That's not poetry — the vagus nerve answers to physical signals, not to instruction. You cannot argue your way into the room. But you can be lured back in.
 
-## Easy grounding techniques for anxiety
+## What are some easy grounding techniques for anxiety?
 
 Five of them. None take more than five minutes. None require anyone noticing you doing them.
 

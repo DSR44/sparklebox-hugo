@@ -16,6 +16,11 @@ cover:
 draft: false
 params:
   quiet_hour_id: "qh-02-bowl"
+faqs:
+  - q: "What does the frosted quartz singing bowl sound like?"
+    a: "The frosted quartz singing bowl has a slightly grainier, softer voice than polished crystal, described as less bell-like and more breath-like, inviting presence rather than startling it."
+  - q: "How does the singing bowl affect the room's atmosphere?"
+    a: "When struck, the bowl's tone fills the room like warm water filling a bath, creating a center of gravity where other noises either harmonize or fall away, allowing the listener to become the room's center too."
 ---
 There's a bowl on my shelf I forget about until I need it.
 

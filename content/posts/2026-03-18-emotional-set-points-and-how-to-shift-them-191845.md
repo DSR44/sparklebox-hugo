@@ -101,3 +101,9 @@ Yes, by consciously adjusting your emotional set point through perceptive shifts
 - [High Performers Shift Reality Processing Beyond Meditation](https://www.sparklebox.blog/posts/2026/04/the-frequency-upgrade-how-high-performers-process-reality/)  
 
 © 2026 Sparklebox | Written by Elle Vida
+
+## What are emotional set points?  
+Emotional set points are the default settings of our emotional responses, shaped by our perceptions, beliefs, and memories, acting as an internal thermostat for our feelings.  
+
+## Can emotional set points change?  
+Yes, emotional set points can shift over time through intentional practices like mindfulness and cognitive reframing, as demonstrated by a 2010 study on loving-kindness meditation.

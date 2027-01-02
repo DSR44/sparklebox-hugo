@@ -36,10 +36,10 @@ hideSignup: true
 <article class="sbv2-card sbv2-card--musebox">
 <p class="sbv2-card__eyebrow">Today&rsquo;s MuseBox</p>
 <!-- sb-musebox:start -->
-<p class="sbv2-musebox__theme">The Oracle of Floating Gardens</p>
-<p class="sbv2-musebox__mantra">&ldquo;I am the seed that remembers the flower it will become, unfurling my soul through gardens suspended between worlds. Every breath I take plants another constellation in the soil of my becoming.&rdquo;</p>
-<p class="sbv2-musebox__viz">Close your eyes and rise, weightless, into a sky where ancient stone gardens drift like sleeping islands, their roots trailing stardust into violet clouds. Waterfalls of liquid moonlight cascade upward from their edges, and as you step onto the moss of the nearest island, you feel it hum beneath your feet — a greeting, ancient and warm. Lanterns shaped like open lotus blossoms float past you, each one carrying a whispered memory of who you are becoming.</p>
-<p class="sbv2-musebox__prompts"><span>Two dream prompts today:</span> <em>The Ascent of the Moonroot Isles</em> &middot; <em>The Lantern of Becoming</em></p>
+<p class="sbv2-musebox__theme">The Veil of Whispering Amber</p>
+<p class="sbv2-musebox__mantra">&ldquo;I dissolve into the golden breath between worlds, where every memory becomes honey and every silence sings. I am the temple and the tide, forever unfolding into my own luminous becoming.&rdquo;</p>
+<p class="sbv2-musebox__viz">You step through a curtain of drifting amber light, and the air turns thick with the scent of ancient myrrh and stardust. Beneath your feet, floors of translucent resin reveal galaxies suspended in golden sap, and somewhere far above, bells made of frozen twilight ring notes you feel in your bones. A thousand moths with wings of stained glass spiral around you, each one whispering a truth you once forgot.</p>
+<p class="sbv2-musebox__prompts"><span>Two dream prompts today:</span> <em>The Amber Cathedral of Forgotten Stars</em> &middot; <em>The Honeyed Sea of Becoming</em></p>
 <p class="sbv2-card__links">
 <a class="sbv2-card__cta" href="/musebox-dreams/">Open today&rsquo;s MuseBox &rarr;</a>
 <a class="sbv2-card__sub" href="/musebox-dreams/">Yesterday&rsquo;s MuseBox</a>
@@ -55,16 +55,16 @@ hideSignup: true
 <div class="sb-affirmation__scanlines" aria-hidden="true"></div>
 <div class="affirmation-header">
 <span class="sb-affirmation__eyebrow">Daily Nervous System Check-In</span>
-<h2>Shake It Loose</h2>
-<span class="date">January 1, 2027</span>
+<h2>The Saturday Exhale</h2>
+<span class="date">January 2, 2027</span>
 </div>
 <div class="sb-checkin__body">
-<p class="sb-checkin__hook">Your calves are holding more tension than they need to right now—most people carry their unprocessed stress straight down into their legs and never notice.</p>
+<p class="sb-checkin__hook">Your jaw is probably doing that thing where the back molars barely touch—holding just enough pressure that you don&#x27;t notice until someone names it. Saturday morning, and your body is still running at weekday speed.</p>
 <p class="sb-checkin__label">What your nervous system is doing</p>
-<p class="sb-checkin__science">Your nervous system discharges stress through movement—that&#x27;s why animals literally shake after a threat passes. Humans suppress this reflex, so the activation stays stuck in your muscles as low-grade static. Shaking manually restarts the discharge.</p>
+<p class="sb-checkin__science">Here&#x27;s a quirk of the vagus nerve: it&#x27;s a two-lane road between your brain and your gut, and the slow lane runs one direction—your body telling your brain &quot;we&#x27;re safe.&quot; Long exhales activate that lane through a reflex called respiratory sinus arrhythmia, which literally nudges your heart rate down with every out-breath. Your exhale is a remote control.</p>
 <p class="sb-checkin__label">The reset · 60 seconds</p>
-<div class="sb-checkin__reset">Stand up and soften your gaze. Set a timer for 60 seconds. Start bouncing gently on your heels, then let the shake travel—loosen your knees, then your hips, let your arms dangle and jiggle. Don&#x27;t perform it; let it be ugly and uncoordinated. Breathe out longer than you breathe in. When the timer ends, stand still for 15 seconds and notice the hum—that&#x27;s your vagus nerve coming back online.</div>
-<p class="sb-checkin__close">Your muscles literally flush stress hormones when they move—lymph doesn&#x27;t flow unless you do.</p>
+<div class="sb-checkin__reset">Start by softening your gaze at something mid-distance. Now inhale through your nose for a count of four, then exhale slow and steady for a count of eight—long enough that the last bit of air feels like it&#x27;s being poured out, not pushed. Do five rounds. On round three, let your jaw hang slightly open on the exhale. If you get a small sigh or swallow somewhere in there, that&#x27;s the vagus nerve responding—don&#x27;t fight it, follow it.</div>
+<p class="sb-checkin__close">Your heart rate drops a little more with each extended exhale—that&#x27;s measurable, not hopeful. Five rounds in, your body is already operating on different instructions than it was a minute ago.</p>
 </div>
 </div>
 <!-- sb-checkin:end -->
